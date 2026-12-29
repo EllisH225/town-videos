@@ -10,7 +10,7 @@
 import sys,json,os,shutil,subprocess as sp,time
 U='https://github.com/EllisH225/town-videos';D='/home/claude/town-queue';RAW='https://raw.githubusercontent.com/EllisH225/town-videos/videos/'
 def g(*a,ok=False):
-    r=sp.run(['git','-C',D,*a],capture_output=True,text=True)
+    r=sp.run(['git','-c','user.name=Claude','-c','user.email=noreply@anthropic.com','-C',D,*a],capture_output=True,text=True)
     if r.returncode and not ok:sys.exit('git '+' '.join(a)+': '+r.stderr[-400:])
     return r
 def fetch():

@@ -44,5 +44,7 @@ Look for: a prop or the caption (at 73% height) covering a face, signs cut off (
 Write `items.json`: `[{"path":"/home/claude/ten/out/F.mp4","title":"…","caption":"…"}]`, best one first, then `python3 maker/q.py add YYYY-MM-DD items.json`.
 Caption: one short line that makes people comment (a question works), then 3-5 tags, always #inthistown and #roblox, plus #animation #storytime or what fits. No promises, no fake claims, no other people's names.
 
+Top up the queue to 7 ready videos (5 for the day and 2 spare), never more than 5 new ones in one run. Put anything tied to a date first, and don't queue a themed video that would go out after its day.
+
 ## 8. Save what you learned
 Add each video to `maker/log.json` ({date,name,title,premise,twist}), copy new or changed engine and story files back into `maker/` (keep only the 12 newest stories), commit to the `maker` branch and push.
