@@ -4,118 +4,152 @@
   "name": "lights",
   "title": "Every street light has a number",
   "premise": "street lights are numbered",
-  "twist": "-"
+  "twist": "-",
+  "type": "other",
+  "len": 102
  },
  {
   "date": "2026-12-29",
   "name": "ducks",
   "title": "Every mistake gives you a duck",
   "premise": "one duck per mistake",
-  "twist": "-"
+  "twist": "-",
+  "type": "counter",
+  "len": 62
  },
  {
   "date": "2026-12-29",
   "name": "hair",
   "title": "Your haircut decides your job",
   "premise": "haircut = job",
-  "twist": "-"
+  "twist": "-",
+  "type": "other",
+  "len": 67
  },
  {
   "date": "2026-12-29",
   "name": "lies",
   "title": "Every lie makes you shorter",
   "premise": "lying shrinks you",
-  "twist": "-"
+  "twist": "-",
+  "type": "counter",
+  "len": 70
  },
  {
   "date": "2026-12-29",
   "name": "sleep",
   "title": "You get paid to sleep",
   "premise": "sleep is the job; the mayor is a cat",
-  "twist": "-"
+  "twist": "-",
+  "type": "other",
+  "len": 74
  },
  {
   "date": "2026-12-29",
   "name": "hundred",
   "title": "There are always exactly 100 people",
   "premise": "population is always 100",
-  "twist": "-"
+  "twist": "-",
+  "type": "missing",
+  "len": 84
  },
  {
   "date": "2026-12-29",
   "name": "rewind",
   "title": "Everyone can rewind five seconds",
   "premise": "one 5-second rewind a day; the dog",
-  "twist": "-"
+  "twist": "-",
+  "type": "loophole",
+  "len": 76
  },
  {
   "date": "2026-12-29",
   "name": "batt",
   "title": "Everybody has a battery",
   "premise": "batteries over heads; gran in low power mode",
-  "twist": "gran street races"
+  "twist": "gran street races",
+  "type": "counter",
+  "len": 70
  },
  {
   "date": "2026-12-29",
   "name": "mirror",
   "title": "Your reflection is two seconds late",
   "premise": "reflection swaps places with you",
-  "twist": "narrator is the reflection"
+  "twist": "narrator is the reflection",
+  "type": "forbidden",
+  "len": 72
  },
  {
   "date": "2026-12-29",
   "name": "ball",
   "title": "Every balloon comes back with an answer",
   "premise": "balloon questions answered 10 years later",
-  "twist": "note says turn around: lost dad"
+  "twist": "note says turn around: lost dad",
+  "type": "missing",
+  "len": 78
  },
  {
   "date": "2026-12-29",
   "name": "sorry",
   "title": "Saying sorry costs $100",
   "premise": "nobody apologises",
-  "twist": "mayor: sorry, not sorry = $50"
+  "twist": "mayor: sorry, not sorry = $50",
+  "type": "loophole",
+  "len": 80
  },
  {
   "date": "2026-12-30",
   "name": "mid",
   "title": "Whatever you're doing at midnight, you do all year",
   "premise": "New Year's Eve moment repeats all year",
-  "twist": "mom interrupts the pizza plan; both stuck"
+  "twist": "mom interrupts the pizza plan; both stuck",
+  "type": "other",
+  "len": 26
  },
  {
   "date": "2026-12-30",
   "name": "reso",
   "title": "Your New Year's resolution is the law",
   "premise": "break it = jail",
-  "twist": "resolution was zero exercise; getting up = a push-up"
+  "twist": "resolution was zero exercise; getting up = a push-up",
+  "type": "loophole",
+  "len": 32
  },
  {
   "date": "2026-12-30",
   "name": "dadj",
   "title": "Dad jokes are illegal",
   "premise": "three strikes = jail",
-  "twist": "dad says see you next year; then pros and cons"
+  "twist": "dad says see you next year; then pros and cons",
+  "type": "other",
+  "len": 31
  },
  {
   "date": "2026-12-30",
   "name": "rent",
   "title": "The monster under your bed pays rent",
   "premise": "kicked him out",
-  "twist": "he was guarding me; now I pay him in socks"
+  "twist": "he was guarding me; now I pay him in socks",
+  "type": "weakness",
+  "len": 31
  },
  {
   "date": "2026-12-30",
   "name": "hide",
   "title": "One game of hide and seek never ended",
   "premise": "game since 1987, nobody knows the seeker",
-  "twist": "narrator is the seeker; I can see you holding your phone"
+  "twist": "narrator is the seeker; I can see you holding your phone",
+  "type": "missing",
+  "len": 34
  },
  {
   "date": "2026-12-30",
   "name": "warn",
   "title": "Everybody gets a warning except me",
   "premise": "red ! over your head 3 s before something bad; Benny never gets one and copies Grandma",
-  "twist": "the whole town's warning was his driving test; his first own mark = a sheep lands on him"
+  "twist": "the whole town's warning was his driving test; his first own mark = a sheep lands on him",
+  "type": "except-me",
+  "len": 64
  }
 ]

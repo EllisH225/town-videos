@@ -1,0 +1,29 @@
+# What we know about what works
+Newest first. Keep this under 150 lines: merge, correct and delete rather than pile up. Facts from outside carry their source and date. Most sources sell tools or courses, so treat their numbers as claims.
+
+## 29 Dec 2026
+**The trend is ageing.** The "everybody goes out partying except me" version is marked fading; new spin-offs keep appearing (virlo.ai, 28 Dec). So use the format, but build our own world (Benny, Grandma, the sheep, "Nope, nope, nope") that can outlive it.
+
+**What broke out for tiny accounts** (note.com/plattypuus, 192 stories over 30k views, read 27 Dec). Accounts that normally got 400-2,100 views had one story reach 250k-1M. Best kinds of rule, in order:
+1. A weakness that everybody laughs at saves the town (tear-jerker): up to 1.8M
+2. A forbidden rule or a thing you must never do (chilling): up to 2.8M
+3. A loophole in the rule: about 1.5M
+4. A children's game or a town where somebody goes missing: up to 1M
+5. One very strange rule, often with a counter (steps, coins): 250k-590k
+Winners had ONE emotional core (a promise, a family secret), planted a small clue early and paid it off at the end, and left something unsaid so people asked in the comments. Copying only the look did not work. The rule has to fit in one sentence. Length mattered less: 47 s and 3 min both worked.
+
+**Rules in the biggest ones** are about danger, money or a number that climbs (atlascloud.ai, 18 Dec).
+
+**The bar for watch time.** One channel shows 4-15M view videos with 31-44 s average watch time (blockstorydojo.com, 29 Dec).
+
+**Our own numbers so far** (13 videos, only 60-96 views each, so a hint and no more): average watch 13-25 s. Longest: every balloon comes back 25 s, rewind 25 s, lies 22 s. Shortest: midnight 13 s of 26 (but 45% finished it), sorry 13 s. The two with a real heart held people longest.
+
+**TikTok rules.** The AI label does not cut reach by itself; unoriginal or low-effort content is kept off the For You feed (community guidelines, via relaystudio.ai, creatorpolicylog.com). Creator Rewards needs 10,000 followers and videos over a minute, and sources disagree on whether fully AI-made videos can earn. Never promise Ellis money.
+
+## Tests running now
+Give every video a `type` (weakness, forbidden, loophole, missing, counter, except-me, other) and `len` in log.json. Compare only videos that are 3 or more days old, and don't call a winner before each group has 5 videos.
+- Length: about 30 s, about 47 s and about 62 s
+- Type: which of the five kinds holds people longest (average seconds watched, then finish rate, then shares)
+
+## Dates coming up
+Jan 4-6 back to school | Jan 15 National Hat Day (Benny's hat!) | Jan 17 Ditch Your Resolutions Day | Jan 18 Blue Monday | Jan 21 Hugging Day | Jan 25 Opposite Day | Feb 2 Groundhog Day | Feb 9 Pancake Day (UK) | Feb 14 Valentine's | Mar 14 clocks change (US) | Mar 28 clocks change (UK), Easter | Apr 1 April Fools

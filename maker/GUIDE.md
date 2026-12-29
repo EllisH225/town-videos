@@ -13,7 +13,17 @@ Account: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`). Ellis asked
 ## 3. Rules for the stories
 Ellis's reference is the TikTok account @synelite1 (Huss Hero). Match the FORMAT and the energy, never the content: no "huss" chant, no basketball or partying story, none of its premises, characters, music or lines. If an idea could be mistaken for one of its videos, drop it.
 
-**The day's five:** 3 long (60-70 s, 205-260 words, `nar:[1.27,1.1]`) and 2 short (25-36 s, 85-110 words, `nar:[1.14,1.1]`). When topping up by fewer, start with long ones. Pattern for long: `st/warn.js`. Patterns for short: `st/hide.js`, `st/dadj.js`, `st/rent.js`.
+**The day's five** (read `maker/RESEARCH.md` first, it says why):
+1. A weakness that saves the town, with a real heart. 60-70 s.
+2. A forbidden rule or somebody missing: chilling, never gory, something left unsaid. About 47 s.
+3. A loophole or a climbing number, funny. 60-70 s.
+4. "Except me" comedy, full speed. 60-70 s. Pattern: `st/warn.js`.
+5. A short joke, 25-36 s. Patterns: `st/dadj.js`, `st/hide.js`, `st/rent.js`.
+Long ones: 205-260 words, `nar:[1.27,1.1]`. About 47 s: 140-165 words, `nar:[1.2,1.06]`. Short: 85-110 words, `nar:[1.14,1.1]`. When topping up by fewer, take them from the top of this list.
+
+**Every story needs** one emotional core you can say in five words, one small clue in the first ten seconds that pays off at the end, and one thing left unsaid that people will argue about in the comments.
+
+**Ideas** come from `maker/ideas.json` (set `used` to true when you take one) or from something better you think of. They are seeds: rewrite them, and drop any that has since been done by somebody else.
 
 **The hero is the same every time: Benny**, the kid in the red hat (`kid`), telling the story as "I". His people: Grandma (knows more than she says, secretly the coolest person in town), Leo (best friend), Mom, the teacher, and the mayor (always guilty of something). The sheep turns up wherever it shouldn't.
 
@@ -65,4 +75,17 @@ Caption: one short line that makes people comment (a question works), an emoji, 
 Top up the queue to 7 ready videos (5 for the day and 2 spare), never more than 5 new ones in one run. Put anything tied to a date first, and don't queue a themed video that would go out after its day.
 
 ## 8. Save what you learned
-Add each video to `maker/log.json` ({date,name,title,premise,twist}), copy new or changed engine and story files back into `maker/` (keep only the 12 newest stories), commit to the `maker` branch and push.
+Add each video to `maker/log.json` ({date,name,title,premise,twist,type,len}), copy new or changed engine and story files back into `maker/` (keep only the 12 newest stories), commit to the `maker` branch and push.
+
+## 9. Keep researching
+**Every night** (at most 5 web searches): what's rising or fading in this format, and anything big coming up in the next 3 days. If you learn something that would change what we make, put it in `maker/RESEARCH.md` with its source and date.
+
+**On Sundays, go deeper** (at most 15 web calls in all):
+1. Our own numbers: compare types and lengths as RESEARCH.md describes, and say plainly what is and isn't proven yet.
+2. Which kinds of story broke out for SMALL accounts this week, and why.
+3. Changes to TikTok's rules on AI, originality or posting.
+4. Rewrite RESEARCH.md: correct what turned out wrong, delete what's stale, update the dates.
+5. Add 10 fresh original ideas to `maker/ideas.json`, mostly of the types that are doing best, and remove weak ones.
+6. If the evidence is clear, change "The day's five" in this guide to match. Change one thing at a time.
+
+Learn from other people's videos by type, pace and structure only. Never save their scripts, lines or characters.

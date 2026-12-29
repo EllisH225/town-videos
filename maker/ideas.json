@@ -1,0 +1,194 @@
+[
+ {
+  "type": "weakness",
+  "rule": "Everybody is born with a key that opens something amazing. Mine doesn't open anything.",
+  "turn": "It's the only one that locks: it shuts the door nobody could close.",
+  "used": false
+ },
+ {
+  "type": "weakness",
+  "rule": "Everybody has a voice as loud as a siren. I can only whisper.",
+  "turn": "Something huge sleeps under the town, and one person has to walk past it and ask it nicely.",
+  "used": false
+ },
+ {
+  "type": "weakness",
+  "rule": "Everybody can jump over a house. I can do four inches.",
+  "turn": "The night the sky gets low, everyone is stuck on the ground except the kid who practised small.",
+  "used": false
+ },
+ {
+  "type": "weakness",
+  "rule": "Everybody's shadow is brave. Mine hides behind me.",
+  "turn": "It wasn't hiding. It was watching my back, and it saw what came first.",
+  "used": false
+ },
+ {
+  "type": "weakness",
+  "rule": "Everybody remembers everything. I forget by lunch.",
+  "turn": "The thing in the woods only gets in if you remember its name.",
+  "used": false
+ },
+ {
+  "type": "weakness",
+  "rule": "I'm so unlucky the town pays me to stay home.",
+  "turn": "A robber steals my bag, and with it my bad luck. Whole town watches.",
+  "used": false
+ },
+ {
+  "type": "forbidden",
+  "rule": "Every night at 9:04, every phone rings. You never pick up.",
+  "turn": "I pick up. It's me, from tomorrow, and I only get four words.",
+  "used": false
+ },
+ {
+  "type": "forbidden",
+  "rule": "You never wave back at the light on the hill.",
+  "turn": "Grandma waves every night. The light is why she never moved away.",
+  "used": false
+ },
+ {
+  "type": "forbidden",
+  "rule": "You never count the stairs at school.",
+  "turn": "There's one more every day, and it's the one with my name on it.",
+  "used": false
+ },
+ {
+  "type": "forbidden",
+  "rule": "The ice cream truck comes in the middle of winter. Nobody buys.",
+  "turn": "I buy one. He's been driving for thirty years waiting for a customer so he could go home.",
+  "used": false
+ },
+ {
+  "type": "forbidden",
+  "rule": "You only ever answer two knocks. Never three.",
+  "turn": "Mom knocks three times. Mom is standing behind me.",
+  "used": false
+ },
+ {
+  "type": "forbidden",
+  "rule": "There's one chair in class nobody sits in.",
+  "turn": "The new kid sits in it, and everyone finally remembers who it belonged to.",
+  "used": false
+ },
+ {
+  "type": "loophole",
+  "rule": "You get one hundred words a day.",
+  "turn": "Leo never uses his. On my birthday he spends the lot at once.",
+  "used": false
+ },
+ {
+  "type": "loophole",
+  "rule": "You can't go home until your to-do list is finished.",
+  "turn": "I write one thing on it: go home. The mayor hasn't been home in six years.",
+  "used": false
+ },
+ {
+  "type": "loophole",
+  "rule": "Whoever is holding the ball is the mayor.",
+  "turn": "The sheep sits on it. Best year we ever had.",
+  "used": false
+ },
+ {
+  "type": "loophole",
+  "rule": "If you say 'I bet', you have to do it.",
+  "turn": "'I bet you can't be nice to me for one day.' It works too well.",
+  "used": false
+ },
+ {
+  "type": "loophole",
+  "rule": "You can only own ten things.",
+  "turn": "I own one box. The mayor asks what's in the box.",
+  "used": false
+ },
+ {
+  "type": "missing",
+  "rule": "Every morning there's one plate too many on the table.",
+  "turn": "I work out whose it is by looking in the mirror. Gentle, not gory.",
+  "used": false
+ },
+ {
+  "type": "missing",
+  "rule": "There's a swing that never stops moving.",
+  "turn": "Everyone's scared of it but my little sister, who says he just wants a push.",
+  "used": false
+ },
+ {
+  "type": "missing",
+  "rule": "Our class photo gets one more kid every year.",
+  "turn": "This year I'm looking for the new one, and nobody in the photo is me.",
+  "used": false
+ },
+ {
+  "type": "missing",
+  "rule": "The town map has a street nobody can find.",
+  "turn": "You can only get there when you're lost, and Dad gets lost all the time.",
+  "used": false
+ },
+ {
+  "type": "counter",
+  "rule": "There's a number over your head: how many times you've said 'I love you'.",
+  "turn": "Dad's is zero. Then I find eleven years of notes in my lunch boxes. He never said it, he wrote it.",
+  "used": false
+ },
+ {
+  "type": "counter",
+  "rule": "Everybody has a countdown to the best day of their life.",
+  "turn": "Mine says one day. Every day. Grandma's says zero whenever I walk in.",
+  "used": false
+ },
+ {
+  "type": "counter",
+  "rule": "A bell rings every time somebody thinks about you.",
+  "turn": "Nobody's ever rings much, until the week I'm off sick and it won't stop.",
+  "used": false
+ },
+ {
+  "type": "counter",
+  "rule": "You can see how many steps everyone has left today.",
+  "turn": "The dog has 40,000 and I have twelve, and the bathroom is thirteen away.",
+  "used": false
+ },
+ {
+  "type": "except-me",
+  "rule": "Everybody's pocket has the thing they'll need in one hour.",
+  "turn": "The whole town pulls out umbrellas. I pull out one tiny sock. Then Mom's phone rings: baby sister.",
+  "used": false
+ },
+ {
+  "type": "except-me",
+  "rule": "Everybody's pet can talk for one day a year.",
+  "turn": "My dog has one thing to say, and he's been waiting all year: thanks for coming back that time.",
+  "used": false
+ },
+ {
+  "type": "except-me",
+  "rule": "The weather does whatever the mayor feels.",
+  "turn": "He gets a crush. It's 90 degrees and snowing hearts. We have to save the date.",
+  "used": false
+ },
+ {
+  "type": "except-me",
+  "rule": "One kid decides if it's a snow day. This year it's me.",
+  "turn": "Day one: hero. Day forty: they've forgotten how to read, and it's my fault.",
+  "used": false
+ },
+ {
+  "type": "hat day, Jan 15",
+  "rule": "Hats pick their owners.",
+  "turn": "Every hat ran away from me but one, and it had been waiting on the top shelf for a year.",
+  "used": false
+ },
+ {
+  "type": "opposite day, Jan 25",
+  "rule": "One day a year everything you say does the opposite.",
+  "turn": "Mom says 'don't you dare clean your room' and winks.",
+  "used": false
+ },
+ {
+  "type": "back to school, Jan 4-6",
+  "rule": "On the first day back, the teachers are the students.",
+  "turn": "The mayor has to do detention from 1987.",
+  "used": false
+ }
+]
