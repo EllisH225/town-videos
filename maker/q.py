@@ -6,6 +6,9 @@
   q.py posted FILE [ID]      mark it done and delete the video file
   q.py ready FILE            put it back (only when you have checked it did NOT go out)
   q.py failed FILE "why"     give up on it
+  q.py drop FILE             take it out of the queue unposted
+  q.py caption FILE "text"   change the caption of a video that is still waiting
+Videos of 61 seconds or less are refused: Ellis wants every video over a minute.
   q.py show                  print the whole queue"""
 import sys,json,os,shutil,subprocess as sp,time
 U='https://github.com/EllisH225/town-videos';D='/home/claude/town-queue';RAW='https://raw.githubusercontent.com/EllisH225/town-videos/videos/'
@@ -30,6 +33,8 @@ def save(q,msg):
         if r.returncode==0:return
         time.sleep(6)
     sys.exit('push failed: '+r.stderr[-300:])
+def secs(p):
+    return float(sp.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout or 0)
 def find(q,f):
     for i in q['items']:
         if i['file']==f:return i
@@ -40,6 +45,8 @@ if c=='add':
     for i in json.load(open(sys.argv[3])):
         f=f"{sys.argv[2]}_{os.path.basename(i['path'])}"
         if any(k['file']==f for k in q['items']):print('already there',f);continue
+        d=secs(i['path'])
+        if d<=61:print('REFUSED, only %.1f s:'%d,f);continue
         shutil.copy(i['path'],f'{D}/{f}');keep.append(dict(file=f,title=i['title'],caption=i['caption'],status='ready',added=sys.argv[2]))
     q['items']=done+keep;save(q,'Queue '+sys.argv[2]);print('queued; ready:',sum(i['status']=='ready' for i in q['items']))
 elif c=='next':
@@ -53,4 +60,11 @@ elif c in('posting','ready','posted','failed'):
         try:os.remove(f"{D}/{i['file']}")
         except FileNotFoundError:pass
     save(q,f"{c} {i['file']}");print(c,i['file'],'| ready left:',sum(k['status']=='ready' for k in q['items']))
+elif c=='caption':
+    i=find(q,sys.argv[2]);assert i['status']=='ready','already going out';i['caption']=sys.argv[3];save(q,'caption '+i['file']);print('caption changed',i['file'],len(i['caption']),'characters')
+elif c=='drop':
+    i=find(q,sys.argv[2]);q['items'].remove(i)
+    try:os.remove(f"{D}/{i['file']}")
+    except FileNotFoundError:pass
+    save(q,'drop '+i['file']);print('dropped',i['file'],'| ready left:',sum(k['status']=='ready' for k in q['items']))
 else:print(json.dumps(q,ensure_ascii=False,indent=1))

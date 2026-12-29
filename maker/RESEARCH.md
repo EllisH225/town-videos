@@ -1,6 +1,15 @@
 # What we know about what works
 Newest first. Keep this under 150 lines: merge, correct and delete rather than pile up. Facts from outside carry their source and date. Most sources sell tools or courses, so treat their numbers as claims.
 
+## Money: what Ellis is working towards (29 Dec 2026)
+TikTok Creator Rewards: 18+, UK account, personal account, **10,000 followers**, **100,000 views in the last 30 days**, videos **over 1 minute**, original work. Paid only on qualified For You views, and only for videos posted after joining. Real risk: fully AI-made videos may be turned down, so original stories and our own characters matter. Never promise him money.
+Start on 29 Dec: 1 follower, about 940 views in total. The nightly run tracks both numbers in `numbers.json` and tells him once at 1,000 / 5,000 / 8,000 / 10,000 followers and at 50,000 / 100,000 views in 30 days.
+
+## Captions (29 Dec 2026)
+- Metricool's 2026 study (2.3M posts, via tikfuel.com and insights.ttsvibes.com): a question in the caption, about 26% more comments; asking for a comment, about 14% more; asking for likes, about 60% fewer likes.
+- A smaller study (5,030 videos, thecontentlabs.app) found 150-300 characters best for views, but captions with a question slightly worse (0.96x against 1.08x) and no hashtags slightly better. So questions seem to help comments and may not help views. We test it.
+- Bait for likes, follows or gifts is kept off the For You feed (TikTok community guidelines from 24 Sep 2026, via creatortribune.com, viryze.com).
+
 ## 29 Dec 2026
 **The trend is ageing.** The "everybody goes out partying except me" version is marked fading; new spin-offs keep appearing (virlo.ai, 28 Dec). So use the format, but build our own world (Benny, Grandma, the sheep, "Nope, nope, nope") that can outlive it.
 
@@ -22,7 +31,8 @@ Winners had ONE emotional core (a promise, a family secret), planted a small clu
 
 ## Tests running now
 Give every video a `type` (weakness, forbidden, loophole, missing, counter, except-me, other) and `len` in log.json. Compare only videos that are 3 or more days old, and don't call a winner before each group has 5 videos.
-- Length: about 30 s, about 47 s and about 62 s
+- Length: about 62-68 s against about 80-95 s (the twelve Ellis posted himself on 29 Dec ran 62-102 s; the midnight one, 26 s, was the only short one)
+- Caption: with a question against without one (comments, then views)
 - Type: which of the five kinds holds people longest (average seconds watched, then finish rate, then shares)
 
 ## Dates coming up

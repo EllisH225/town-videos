@@ -1,6 +1,6 @@
 # How to make the daily "In this town…" shorts
 
-Account: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`). Ellis asked for 5 new videos a day, fully automatic, AI label on.
+Account: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`). Ellis asked for 5 new videos a day, fully automatic, AI label on, **every video over a minute** (his rule since 29 Dec 2026: `q.py add` refuses anything of 61 seconds or less), and captions that get people commenting.
 
 ## 1. Set up (about 5 minutes)
 `bash maker/setup.sh` rebuilds everything in `/home/claude/ten` and downloads the voices. It must end with READY. Work in `/home/claude/ten` from then on.
@@ -8,18 +8,19 @@ Account: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`). Ellis asked
 ## 2. Look before you write
 1. Read `maker/log.json`: every idea already used. Never repeat a premise, a punchline or a twist.
 2. Pull the account's numbers (Windsor `get_data`, `tiktok_organic`, `last_28dT`: video_create_datetime, video_caption, video_views_count, video_likes, video_shares, video_comments, video_average_time_watched, video_full_watched_rate, video_duration). Make more of what holds people longest; small numbers prove nothing, so don't swing on one video.
-3. Up to 5 web searches: what "in this town" / Roblox-story videos and TikTok trends are up this week, and what day or season is coming in the next 3 days. Use trends as a THEME only.
+3. **Money tracker.** Pull `date, total_followers_count, video_views` for `last_30dT`. Followers = the newest value above 0. 30-day views = the sum of `video_views` (today's is empty until tomorrow). Add `{date, followers, views30}` to `maker/numbers.json`. When a mark is crossed for the first time (followers 1,000 / 5,000 / 8,000 / 10,000; views 50,000 / 100,000), add it to `told` there and put it FIRST in the final message. With both 10,000 followers and 100,000 views, tell Ellis plainly that he can apply now: TikTok app, Creator Rewards, and that TikTok decides.
+4. Up to 5 web searches: what "in this town" / Roblox-story videos and TikTok trends are up this week, and what day or season is coming in the next 3 days. Use trends as a THEME only.
 
 ## 3. Rules for the stories
 Ellis's reference is the TikTok account @synelite1 (Huss Hero). Match the FORMAT and the energy, never the content: no "huss" chant, no basketball or partying story, none of its premises, characters, music or lines. If an idea could be mistaken for one of its videos, drop it.
 
 **The day's five** (read `maker/RESEARCH.md` first, it says why):
-1. A weakness that saves the town, with a real heart. 60-70 s.
-2. A forbidden rule or somebody missing: chilling, never gory, something left unsaid. About 47 s.
-3. A loophole or a climbing number, funny. 60-70 s.
-4. "Except me" comedy, full speed. 60-70 s. Pattern: `st/warn.js`.
-5. A short joke, 25-36 s. Patterns: `st/dadj.js`, `st/hide.js`, `st/rent.js`.
-Long ones: 205-260 words, `nar:[1.27,1.1]`. About 47 s: 140-165 words, `nar:[1.2,1.06]`. Short: 85-110 words, `nar:[1.14,1.1]`. When topping up by fewer, take them from the top of this list.
+1. A weakness that saves the town, with a real heart.
+2. A forbidden rule or somebody missing: chilling, never gory, something left unsaid. Pattern: `st/hide2.js`.
+3. A loophole or a climbing number, funny. Pattern: `st/reso2.js`.
+4. "Except me" comedy, full speed. Pattern: `st/warn.js`.
+5. A silly law taken much too far, or a friendly monster. Patterns: `st/dadj2.js`, `st/rent2.js`.
+**Length: every one runs 62-75 s; make one of the five 80-95 s if the story can carry it.** Aim for 64 s or more so nothing lands under the line. Full speed (`nar:[1.27,1.1]`): 240-280 words. Calmer or creepy (`nar:[1.1,1.06]` to `[1.17,1.1]`): 195-230 words. `vo.py` prints the length: if it is short, add a new joke or a new turn, never slower talking, longer gaps or filler. When topping up by fewer, take them from the top of this list.
 
 **Every story needs** one emotional core you can say in five words, one small clue in the first ten seconds that pays off at the end, and one thing left unsaid that people will argue about in the comments.
 
@@ -27,9 +28,9 @@ Long ones: 205-260 words, `nar:[1.27,1.1]`. About 47 s: 140-165 words, `nar:[1.2
 
 **The hero is the same every time: Benny**, the kid in the red hat (`kid`), telling the story as "I". His people: Grandma (knows more than she says, secretly the coolest person in town), Leo (best friend), Mom, the teacher, and the mayor (always guilty of something). The sheep turns up wherever it shouldn't.
 
-**Our own running joke:** "Nope, nope, nope." said by whoever has just understood what is about to happen, while leaving. Use it in about half of the long ones, never more than twice in a video. The boat is the other one: things in this town are always losing a boat.
+**Our own running joke:** "Nope, nope, nope." said by whoever has just understood what is about to happen, while leaving. Use it in about half of the videos, never more than twice in a video. The boat is the other one: things in this town are always losing a boat.
 
-**Shape of a long one**
+**Shape of a story**
 1. First sentence: the rule, and the exception. "In this town, everybody [does or has X]. Except me." (Use "except me" in about 3 of the 5; vary the rest.)
 2. What the rule looks like, in one line, with a sight gag.
 3. Three fast examples: neighbor, teacher, mayor. Each one sillier.
@@ -61,21 +62,27 @@ Long ones: 205-260 words, `nar:[1.27,1.1]`. About 47 s: 140-165 words, `nar:[1.2
 - New props are welcome: add them to the end of `eng_cast.js` with `prop('name',g=>{…})`, sounds to `FX` in `audio.py`, then `bash build.sh`.
 
 ## 5. Make it
-For each name: `python3 vo.py NAME` (check the words) -> `ST=NAME python3 render.py m .7 > m.log 2>&1; bash sheet.sh NAME 9 280x498` -> LOOK at NAME.jpg -> fix -> `python3 audio.py NAME` (voice 8 dB or more over backing) -> `echo "NAME NN_short_title" >> q.txt`, with `nohup bash queue.sh &` running. About 5 minutes of rendering each; `done.log` says when. After changing only `meta` or `sfx`, run `python3 meta.py NAME` before audio.py. A long video takes about 7 minutes to render. To redo only some shots of a finished one: `python3 patch.py NAME NN_short_title 3,7-9` (shot numbers from 0, after `render.py m`).
+For each name: `python3 vo.py NAME` (check the words) -> `ST=NAME python3 render.py m .7 > m.log 2>&1; bash sheet.sh NAME 9 280x498` -> LOOK at NAME.jpg -> fix -> `python3 audio.py NAME` (voice 8 dB or more over backing) -> `echo "NAME NN_short_title" >> q.txt`, with `nohup bash queue.sh &` running. `done.log` says when each is finished. After changing only `meta` or `sfx`, run `python3 meta.py NAME` before audio.py. Each video takes about 7 minutes to render, so start the queue early and write the next story meanwhile. To redo only some shots of a finished one: `python3 patch.py NAME NN_short_title 3,7-9` (shot numbers from 0, after `render.py m`).
 
 Look for: a prop or the caption (at 73% height) covering a face, signs cut off (use 5 letters or fewer in close shots), pitch-dark characters, one prop used twice, shots longer than 2.5 s.
 
 ## 6. Check the finished file (never skip)
-`ffmpeg -v error -y -i out/F.mp4 -vf "fps=1.4,scale=200:-1,tile=9x6" -frames:v 1 c.jpg` and look; `ffprobe` must show h264 1080x1920 and aac, 24-40 s for a short one and 58-72 s for a long one. Drop a video that isn't good. Four good ones beat five with a bad one.
+`ffmpeg -v error -y -i out/F.mp4 -vf "fps=1.4,scale=200:-1,tile=9x6" -frames:v 1 c.jpg` and look; `ffprobe` must show h264 1080x1920 and aac, and **more than 61 seconds**. Drop a video that isn't good. Four good ones beat five with a bad one.
 
 ## 7. Queue it
 Write `items.json`: `[{"path":"/home/claude/ten/out/F.mp4","title":"…","caption":"…"}]`, best one first, then `python3 maker/q.py add YYYY-MM-DD items.json`.
-Caption: one short line that makes people comment (a question works), an emoji, then 3-5 tags: always #inthistown #roblox #robloxstory #robloxanimation, plus one that fits the theme. No promises, no fake claims, no other people's names.
+**Caption (the text under the video), 150-300 characters:**
+1. First line = the hook in words people search: "In this town, …" with the rule, and "Roblox story" where it reads naturally.
+2. One line that opens a gap without giving the ending away. Never spoil the twist.
+3. ONE question a 10-year-old can answer in a few words from their own life or by picking a side: "Pay him or kick him out?", "What would you go to jail for?" Not "What do you think?".
+4. 4-5 tags: #inthistown #roblox #robloxstory #robloxanimation and one for the theme. An emoji or two.
+Never write: like / follow / share / tag a friend for something, "part 2 if…", "comment X to get Y", a fake claim, a prize, a promise, or somebody's name. TikTok keeps that kind of bait off the For You feed, and asking for likes lowers them.
+Every fifth video, leave the question out (`"cap":"noq"` in log.json, otherwise `"cap":"q"`), so we can see what questions really do for us.
 
 Top up the queue to 7 ready videos (5 for the day and 2 spare), never more than 5 new ones in one run. Put anything tied to a date first, and don't queue a themed video that would go out after its day.
 
 ## 8. Save what you learned
-Add each video to `maker/log.json` ({date,name,title,premise,twist,type,len}), copy new or changed engine and story files back into `maker/` (keep only the 12 newest stories), commit to the `maker` branch and push.
+Add each video to `maker/log.json` ({date,name,title,premise,twist,type,len,cap}), copy new or changed engine and story files back into `maker/` (keep only the 12 newest stories), commit to the `maker` branch and push.
 
 ## 9. Keep researching
 **Every night** (at most 5 web searches): what's rising or fading in this format, and anything big coming up in the next 3 days. If you learn something that would change what we make, put it in `maker/RESEARCH.md` with its source and date.
