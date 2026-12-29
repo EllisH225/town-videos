@@ -109,39 +109,43 @@
  },
  {
   "date": "2026-12-30",
-  "name": "reso",
+  "name": "reso2",
   "title": "Your New Year's resolution is the law",
   "premise": "break it = jail",
   "twist": "resolution was zero exercise; getting up = a push-up",
   "type": "loophole",
-  "len": 32
+  "len": 63,
+  "cap": "q"
  },
  {
   "date": "2026-12-30",
-  "name": "dadj",
+  "name": "dadj2",
   "title": "Dad jokes are illegal",
   "premise": "three strikes = jail",
   "twist": "dad says see you next year; then pros and cons",
   "type": "other",
-  "len": 31
+  "len": 62,
+  "cap": "q"
  },
  {
   "date": "2026-12-30",
-  "name": "rent",
+  "name": "rent2",
   "title": "The monster under your bed pays rent",
   "premise": "kicked him out",
   "twist": "he was guarding me; now I pay him in socks",
   "type": "weakness",
-  "len": 31
+  "len": 62,
+  "cap": "q"
  },
  {
   "date": "2026-12-30",
-  "name": "hide",
+  "name": "hide2",
   "title": "One game of hide and seek never ended",
   "premise": "game since 1987, nobody knows the seeker",
   "twist": "narrator is the seeker; I can see you holding your phone",
   "type": "missing",
-  "len": 34
+  "len": 62,
+  "cap": "q"
  },
  {
   "date": "2026-12-30",
@@ -150,6 +154,7 @@
   "premise": "red ! over your head 3 s before something bad; Benny never gets one and copies Grandma",
   "twist": "the whole town's warning was his driving test; his first own mark = a sheep lands on him",
   "type": "except-me",
-  "len": 64
+  "len": 64,
+  "cap": "q"
  }
 ]

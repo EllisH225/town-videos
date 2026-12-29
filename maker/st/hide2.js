@@ -8,7 +8,8 @@ export const SH=X=>{const{sin,cos,PI,rnd,put,PR,tag,big,FX,place,crowd,S,mix,wt,
 const eyes=(cx,y,z,t,look=0)=>{const b=(t*.9%2)<.12?.1:1;[-.17,.17].forEach(d=>{X.orb(cx+d,y,z,.28,.34*b,'#ffffff');X.orb(cx+d+look*.07,y-.02,z+.06,.14,.2*b,'#1a1228')})};
 const tree=(cx,z)=>{X.pt(cx,2.2,z,1,'#6b4226',0,1.1,4.6,1.0);put('bush',cx,3.9,z+.3,{k:1.15})};
 const NF={fl:[1.5,4.5,5,0xb8c8ff,20]};
-return[...E.shots(X),
+return[...E.shots(X).filter(([q])=>q[0]!=m[6]),
+[[m[6],0],{s:'bed',e:'inN',fl:[1.2,3.4,3.2,0xffc890,14],fn:(u,t)=>{const k=back(cl((t-wt(m[6],4)+.05)/.25));place('kid',[0,.8,k>0?'hold':'stand','neu|down|flat',{hx:.14}],u,t);if(k>0)X.pt(.3,mix(1.5,2.15,k),2.3,1,'#fffbe8',.16,.62,.44,.03)},cam:['fs',[0,.1,.9],{d:7.4,ly:1.9}]}],
 [[x.a,0],{s:'yard',fn:(u,t)=>{put('bush',.8,0,1.2,{k:.95});place('leo',[.8,.6,'stand','side',{y:-.2}],u,t);place('f2',[-1.2,1.6,'point','joy',{yaw:.8}],u,t);tag([-1.1,5,1.5],'FOUND YOU!','gold',{pop:u-.35,z:100})},cam:['fs',[0,.1,1.2],{d:8.8,ly:1.95}]}],
 [[x.a,7],{s:'yard',flash:1,fn:(u,t)=>{place('leo',[0,1.3,'shrug','wor|side|flat',{hz:.1*sin(t*3)}],u,t);tag([0,5.0,1.2],'?','white',{pop:u-.1,z:200})},cam:['ms','leo',{d:7.4}]}],
 [[x.b,0],{s:'shop',fn:(u,t)=>{place('bro',[0,.8,'stand','neu|side|flat',{ao:-.1,bo:-.1,nohat:1}],u,t);put('cake',0,3.25,.8,{k:.95});tag([0,2.35,2.4],'$2 A SLICE','red',{pop:t-wt(x.b,6),z:100})},cam:['fs',[0,.3,.8],{d:8.6,ly:2.15}]}],

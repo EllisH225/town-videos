@@ -48,6 +48,7 @@ Ellis's reference is the TikTok account @synelite1 (Huss Hero). Match the FORMAT
 - No real people, brands, real Roblox avatars or logos, known characters, politics, religion, tragedies, sex, slurs, drugs, weapons or self-harm. Safe for a 10-year-old. Nothing dangerous kids could copy.
 
 ## 4. Files for one video: `st/<name>.js` (copy a pattern file)
+- The `…2.js` stories were stretched from shorter ones with `st/_x.js`, so keep the file they import. Write new ones in one piece, like `st/warn.js`.
 - `meta`: title, `who:{}`, `nar:[speed,pitch]`, `hl` = CAPS words drawn big, `music:[[line,style,word?],…]` (comedy soft heart scary epic party none), `tail` .5-.8.
 - `L`: `[voice,text,gap?]`, `{.2}` = pause. Voices: N narrator, K kid, P girl, M mom, D dad/mayor, G gran, B British man, Y other man. Write numbers as words.
 - `sfx`: `[line,word(-1=last),name,gain,offset]`. Names: siren achoo quack ducks pop ding cash coin uncoin boing thud whoosh scratch boom beep down up heli truck horn bark cheer glass door knock rewind sparkle heart fail meow baa neigh snore wind storm tick splat shrink grow alarm buzz steps runs write sting click water bubble crash fanfare. Keep siren/crash under .5.
