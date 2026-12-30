@@ -71,6 +71,16 @@ def music(st,a,b,put):
             for k,n in enumerate((81,80,76)):
                 if a+i*3.2+k*.8<b-.1:put(mbox(n,2,.5),a+i*3.2+k*.8,.05,.3*np.sin(i+k),.6)
             i+=1
+    elif st in('dark','tense'):
+        # quiet: a low hum, air, and one far-off note now and then. 'tense' adds a slow pulse
+        d=b-a;t=T(d);f=m2f(28);x=(np.sin(2*np.pi*f*t)+.6*np.sin(2*np.pi*f*1.5*t+1)+.35*np.sin(2*np.pi*f*2.01*t))*(1+.35*np.sin(2*np.pi*.13*t));put(fade(x,1.0,.4),a,.13)
+        put(fade(filt(filt(noise(d),700,'lowpass'),180,'highpass')*(1+.6*np.sin(2*np.pi*.09*t+1)),1.2,.5),a,.035,0,.3)
+        i=0
+        while a+1.6+i*5.3<b-1:
+            put(piano([64,63,59,63][i%4],3,1.2),a+1.6+i*5.3,.07,.35*(-1)**i,.9);i+=1
+        if st=='tense':
+            i=0
+            while a+i*.92<b-.3:put(env(sweep(74,40,.3,.5),.006,.1),a+i*.92,.42);put(env(sweep(66,38,.28,.5),.006,.08),a+i*.92+.2,.26);i+=1
     elif st in('epic','party'):
         bpm=140 if st=='epic' else 128;q=60/bpm/2;i=0
         while a+i*q<b-.05:

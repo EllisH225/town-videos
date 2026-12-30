@@ -40,13 +40,20 @@ Winners had ONE emotional core (a promise, a family secret), planted a small clu
 
 **TikTok rules.** The AI label does not cut reach by itself; unoriginal or low-effort content is kept off the For You feed (community guidelines, via relaystudio.ai, creatorpolicylog.com). Creator Rewards needs 10,000 followers and videos over a minute, and sources disagree on whether fully AI-made videos can earn. Never promise Ellis money.
 
-## First day of the new style (30 Dec 2026, read at 21:56, still early)
+## The new reference: @bellhollow.stories (30 Dec 2026)
+From public search results and an analysis page (postana.app, about 7 Dec): 80.8K followers with 57 videos, 30 a week, middle video 138.8K views, 10.7% engagement. Biggest: 3.8M, 1.9M and 1.7M views; two of the three are a Part 2. Videos run about 173 s. "Roblox-style animated horror stories" told in parts: one stark rule or threat, a personal or family crisis, then the viewer is asked to judge a choice or spot a detail. Captions: "In this town, ..." with the threat, one emoji, a two-sided question, (Title, Part 1), #inthistown #robloxstory #robloxanimation #storytime #horrorstory.
+What it means for us: it backs up what our own first day showed. A personal problem at once, then story, beats a list of jokes.
+**From Ellis's screen recording (30 Dec, 21:58):** 169K followers and 14.4M likes now. Views on the profile: The Posters part 1 14.3M, part 2 4.8M, part 3 911K; full stories in one video ("Parts 1-3") 808K, 741K, 617K, 340K, 247K, 164K, 114K, 35K. The lottery video itself: 658K likes, 939 comments, 32K saves, 28K shares. So part 1s can go huge, parts 2 and 3 lose people, and they have now moved to whole stories in one video.
+The picture: night, muted colours, textured floors, doors and streets, one lamp, chunky hair and clothes, small plain faces, low camera. Cuts at 1-3 s: crowd, the thing on the floor from above, face, the thing again. Captions two or three words at a time in heavy white capitals, the spoken word yellow. About 210 words a minute with real pauses. Every video has a cover: a lit face on black with a two-line order or threat ("NEVER WAKE UP AT NIGHT").
+
+## First day of the joke-list style (30 Dec 2026, read at 21:56, still early)
 Average seconds watched / views / likes: no warning 9.6 / 189 / 1, dad jokes 13.0 / 49 / 0, resolution 11.5 / 27 / 0, monster rent 8.3 / 13 / 0 (17 minutes old), hide and seek 3.3 / 3 / 0 (4 hours old, hardly shown to anyone).
 The eleven Ellis posted on 29 Dec: 12.6-22.9 s, 63-136 views, 2-11 likes. Best held: balloon 22.9, rewind 22.7, lies 22.6, battery 20.5. Those talk more slowly and make it personal sooner.
 Careful: different days, different posting (he posted those by hand), few views, and only `warn` was written from scratch in the new style; the other four were older stories stretched past a minute. The first proper ones are `lock` and `call` on 31 Dec.
 If the new style still holds people for fewer seconds than those eleven once five of its videos are 3 days old, say so plainly to Ellis and suggest going back to slower, story-led ones for part of the day. He chose this style, so it is his call.
 
 ## Tests running now
+- **The cinema look and tense whole stories (from 31 Dec) against the bright joke lists (29-30 Dec):** seconds watched first, then comments and shares. `"look":"cine"` in log.json. `lock` and `call` are joke-era scripts in the new look, `lost` is the first proper one.
 Give every video a `type` (weakness, forbidden, loophole, missing, counter, except-me, other) and `len` in log.json. Compare only videos that are 3 or more days old, and don't call a winner before each group has 5 videos.
 - Length: about 62-68 s against about 80-95 s (the twelve Ellis posted himself on 29 Dec ran 62-102 s; the midnight one, 26 s, was the only short one)
 - Caption: with a question against without one (comments, then views)

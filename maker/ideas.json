@@ -190,5 +190,65 @@
   "rule": "On the first day back, the teachers are the students.",
   "turn": "The mayor has to do detention from 1987.",
   "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "The class photo is taken every year. Every year there's one extra kid in the back row, one row closer.",
+  "turn": "This year he's next to Benny, with a hand on his shoulder. He isn't creeping up: he's been trying to get to the front, because nobody ever remembered his name.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "Every night the porch lights go off, one house at a time, moving down the street. Tonight it's ours.",
+  "turn": "The lights aren't being put out. The houses are hiding, and ours is the only one still lit.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "Every house gets a letter in its own handwriting, one day before something goes wrong. Benny's is blank.",
+  "turn": "It isn't blank. It's the only one waiting for him to write it.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "Our stairs have thirteen steps. Everybody counts them out loud. Last night there were fourteen.",
+  "turn": "Somebody has been standing on them, very still, waiting for one person to say goodnight.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "The school bus always has one more seat than kids. Nobody sits in it. Today it's the only seat left.",
+  "turn": "It's not empty, it's saved. The driver has been saving it for his own son.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "Every afternoon at 3:15 the whole town stops talking for exactly one minute. Today his little sister laughed.",
+  "turn": "The minute is for listening. Something under the town has been asking the same question every day.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "The snow falls on every house in town except one. This winter, it's ours.",
+  "turn": "The snow only falls on houses somebody is coming home to.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "Every mirror in town is covered on the last night of the month. Nobody covered ours.",
+  "turn": "The reflection isn't trying to get out. It's holding the door shut.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "There's a house with your name already on the mailbox. You move in when you're ready. The door opened today.",
+  "turn": "Grandma's name is on it too. She has been keeping the kettle warm.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "The town siren tests every Wednesday at noon. Today is Tuesday.",
+  "turn": "It isn't a test and it isn't a warning. It's somebody lost, finding their way back by the sound.",
+  "used": false
  }
 ]

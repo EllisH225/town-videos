@@ -7,6 +7,7 @@
   q.py ready FILE            put it back (only when you have checked it did NOT go out)
   q.py failed FILE "why"     give up on it
   q.py swap FILE NEW.mp4     replace a waiting video with a better version, same place in the queue
+  q.py first FILE            make a waiting video the next one to go out
   q.py drop FILE             take it out of the queue unposted
   q.py caption FILE "text"   change the caption of a video that is still waiting
 Videos of 61 seconds or less are refused: Ellis wants every video over a minute.
@@ -63,6 +64,8 @@ elif c in('posting','ready','posted','failed'):
     save(q,f"{c} {i['file']}");print(c,i['file'],'| ready left:',sum(k['status']=='ready' for k in q['items']))
 elif c=='caption':
     i=find(q,sys.argv[2]);assert i['status']=='ready','already going out';i['caption']=sys.argv[3];save(q,'caption '+i['file']);print('caption changed',i['file'],len(i['caption']),'characters')
+elif c=='first':
+    i=find(q,sys.argv[2]);assert i['status']=='ready','already going out';q['items'].remove(i);n=next((k for k,v in enumerate(q['items']) if v['status']=='ready'),len(q['items']));q['items'].insert(n,i);save(q,'first '+i['file']);print('next out:',i['file'])
 elif c=='swap':
     i=find(q,sys.argv[2]);assert i['status']=='ready','already going out';d=secs(sys.argv[3]);assert d>61,'too short: %.1f s'%d
     shutil.copy(sys.argv[3],f"{D}/{i['file']}");save(q,'swap '+i['file']);print('swapped',i['file'],'%.1f s'%d)

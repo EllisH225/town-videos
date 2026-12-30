@@ -1,4 +1,4 @@
-export const meta={title:"In this town, everybody's key opens something amazing. Except mine",who:{},nar:[1.2,1.1],hl:"KEY EXCEPT ME AMAZING FRIDAY SNOW FRIDGE CLICK SANDWICH BATHROOM MARCH GRANDMA EIGHTY FOUR DOOR HILL WIND SHEEP BOAT WIDER NOPE LOCKS WARM SEVEN MAYOR MINE CLOSED",tail:1.3,music:[[0,'comedy'],[12,'scary'],[14,'epic'],[19,'none'],[21,'heart'],[24,'none'],[25,'heart'],[30,'comedy'],[31,'none']]};
+export const meta={look:'cine',cover:{t:['MY KEY OPENS', 'NOTHING'],tag:'THE KEY',who:'kid',face:'wor|wide|flat',pose:'stand',rim:0x8a5cff},title:"In this town, everybody's key opens something amazing. Except mine",who:{},nar:[1.2,1.1],hl:"KEY EXCEPT ME AMAZING FRIDAY SNOW FRIDGE CLICK SANDWICH BATHROOM MARCH GRANDMA EIGHTY FOUR DOOR HILL WIND SHEEP BOAT WIDER NOPE LOCKS WARM SEVEN MAYOR MINE CLOSED",tail:1.3,music:[[0,'comedy'],[12,'scary'],[14,'epic'],[19,'none'],[21,'heart'],[24,'none'],[25,'heart'],[30,'comedy'],[31,'none']]};
 export const L=[
 ['N',"In this town, everybody is born with a key that opens something amazing. {.05} Except me."],//0
 ['N',"My neighbor's key opens a room where it's always Friday.",.08],//1

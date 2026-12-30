@@ -1,4 +1,4 @@
-export const meta={title:"In this town, every phone rings at 9:04 and you never pick up",who:{},nar:[1.14,1.08],hl:"NEVER EVER NINE OH FOUR RINGS BANANA DRILLS SIXTY WRONG NUMBER BOAT GRANDMA GREEN QUIET BREATHING TOMORROW WORDS CLICK LATE HOUR SHEEP MINE NOBODY'S ME",tail:1.2,music:[[0,'scary'],[1,'comedy'],[5,'scary'],[9,'none'],[15,'scary'],[19,'heart'],[23,'scary'],[25,'comedy'],[26,'none']]};
+export const meta={look:'cine',cover:{t:['NEVER ANSWER', 'AT 9:04'],tag:'THE 9:04 CALL',who:'kid',face:'wor|wide|o',pose:'stand',rim:0xff3a24},title:"In this town, every phone rings at 9:04 and you never pick up",who:{},nar:[1.14,1.08],hl:"NEVER EVER NINE OH FOUR RINGS BANANA DRILLS SIXTY WRONG NUMBER BOAT GRANDMA GREEN QUIET BREATHING TOMORROW WORDS CLICK LATE HOUR SHEEP MINE NOBODY'S ME",tail:1.2,music:[[0,'scary'],[1,'comedy'],[5,'scary'],[9,'none'],[15,'scary'],[19,'heart'],[23,'scary'],[25,'comedy'],[26,'none']]};
 export const L=[
 ['N',"In this town, every phone rings at nine oh four at night. {.1} And you never, ever pick up."],//0
 ['N',"It's not just the phones that work. Broken phones ring. Toy phones ring. {.1} My neighbor's banana rang.",.15],//1

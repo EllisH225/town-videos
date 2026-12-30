@@ -14,13 +14,41 @@ Account: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`). Ellis asked
 ## 3. Rules for the stories
 Ellis's reference is the TikTok account @synelite1 (Huss Hero). Match the FORMAT and the energy, never the content: no "huss" chant, no basketball or partying story, none of its premises, characters, music or lines. If an idea could be mistaken for one of its videos, drop it.
 
-**The day's five** (read `maker/RESEARCH.md` first, it says why):
-1. A weakness that saves the town, with a real heart.
-2. A forbidden rule or somebody missing: chilling, never gory, something left unsaid. Pattern: `st/hide2.js`.
-3. A loophole or a climbing number, funny. Pattern: `st/reso2.js`.
-4. "Except me" comedy, full speed. Pattern: `st/warn.js`.
-5. A silly law taken much too far, or a friendly monster. Patterns: `st/dadj2.js`, `st/rent2.js`.
-**Length: every one runs 62-75 s; make one of the five 80-95 s if the story can carry it.** Aim for 64 s or more so nothing lands under the line. Full speed (`nar:[1.27,1.1]`): 240-280 words. Calmer or creepy (`nar:[1.1,1.06]` to `[1.17,1.1]`): 195-230 words. `vo.py` prints the length: if it is short, add a new joke or a new turn, never slower talking, longer gaps or filler. When topping up by fewer, take them from the top of this list.
+**THE STYLE FROM 30 DEC 2026. Ellis sent a clip of @bellhollow.stories and said "I want our videos to look like that".** Night-time, real-looking, tense stories. Every new video uses the cinema look (`look:'cine'` in `meta`). **Pattern to copy for everything: `st/lost.js`** (script, shots, light, sound). `RESEARCH.md` has the facts about that account.
+
+**The day's five:** five complete stories, one per video. (Their newest videos put all the parts of a story into one; we have hardly any followers yet, so nobody would find a Part 2.)
+
+**Shape of a story**
+1. First sentence: the rule, with something wrong in it. Second: it has just become Benny's problem. Both inside 6 seconds. "In this town, the lost and found has things you haven't lost yet. This morning, it had my hat."
+2. Two or three small, exact, ordinary details that make it feel real. The grown-ups act as if it's normal. That is the scary bit.
+3. It gets closer: his things, then his family, then him.
+4. A warning from somebody who knows more than they say. A clock running.
+5. The worst minute: alone, quiet, lights going, one sound.
+6. He works it out from something the viewer has seen all along (the sign says lost AND FOUND), and does the thing nobody has ever done. Brave and kind beats clever.
+7. Calm. Everything is fixed, except one thing only he notices.
+8. A last line of ten words or fewer that opens it all up again, and one second of silence.
+One dry, funny line per story at most, said straight.
+
+**The look (from the clip)**
+- Night, dusk or a dim room. One lamp or window lights the scene from the side; the rest falls into dark. `e:'inN'` or `'in'` indoors, `'night'`, `'dread'` or `'sunset'` outside. Avoid `'day'`.
+- Shots of 1-3 s. In turn: a wide shot with somebody small in it, a thing seen from above and slightly tilted (`down(...)` in `lost.js`), Benny's face straight on, and back. Low camera, slow push in. A new picture for every new fact.
+- Faces hold still: `neu`, `wor`, `half`, `wide`, small eye moves. No waving about.
+- Nothing floats over heads: no `tag`, `big`, confetti or hearts. Words only where they'd really be: a sign, a clock, a note, a photo.
+- Captions, grain, shadows, cloth and hair come by themselves.
+- `key:[side,height,colour,strength,width]` moves the main lamp for one shot (side -1..1, strength about 1, width .2-.95), `rim` / `rimI` the light behind, `amb` lifts the dark parts (1.5-2 if a sheet looks black), `fl` adds a small lamp in the scene, `br` and `sat` the whole picture.
+- New places and things: `s:'hall'` (school hallway, `hall(n)` = how many ceiling lights are on), `s:'void'` (black), `lbox`, `clock(x,y,z,hour,minute,second)`, `photo(O)` in `post` for an old photo, `pcam(from,to,lookAt,zoom)` for a moving camera. Build new ones in `eng_cine.js`: real-looking, plain colours.
+- Keep signs out of the caption band (the middle of the caption is two thirds of the way down).
+- **Look at the sheet for black shots.** If you can't tell in half a second what a shot shows, light it or reframe it.
+
+**The cover.** `cover:{t:['IT HAS YOUR','THINGS FIRST'],tag:'THE LOST AND FOUND',face:'wor|wide|o',rim:0xff3a24}` in `meta` draws the first two frames as a cover card, so TikTok shows it on the profile. Line one white, line two yellow, 2-3 short words each, a threat or an order. `rim` is the colour of the light behind him; change it from video to video. `who` can be another character.
+
+**Sound:** `music` `'dark'` (a hum and one far note), `'tense'` (adds a slow pulse), `'none'` just before the worst moment and for the last line. Small real sounds: `steps`, `click`, `tick`, `door`, `wind`, `breath`, `heart`. `nar:[1.1,1.02]`, natural and calm.
+
+**Length:** 90-130 s (300-400 words). Theirs run nearly three minutes; go longer once ours hold people. About 12-15 minutes to render each, so queue each one as soon as it is ready and write the next meanwhile. If time gets short, make four good ones, not five rushed ones.
+
+**Never copy theirs.** Their stories so far, all off limits: the man in the long coat, seven nails, the lottery family being hunted, missing posters with your face, the midnight alert with a price, playing dead at ten, digging in your sleep, the family word at the door, the edge of the world, the hole and the army, the gate and the siren, the cracked dome, houses that stand up, the upside-down town, the face in the window, parents hunting kids, the Checker on the porch, the second family in the house, the wooden clock men, the parade, masks, staring, smiles, "don't look away", the bridge and the fog, the burning, the election, the call from your own room, the season, "Bell Hollow". Nor their orange-haired boy in the green hoodie, or their yellow label on the cover. Same feeling, our own ideas, Benny's town.
+
+**Scary for a 10-year-old, never cruel:** waiting, rules, empty places, things slightly wrong. Nobody is shown dying or being hurt, no blood, no weapons, no hunting or shooting people, no grown-up harming a child, nothing dangerous to copy. It ends with someone safe, even if something is still out there.
 
 **Every story needs** one emotional core you can say in five words, one small clue in the first ten seconds that pays off at the end, and one thing left unsaid that people will argue about in the comments.
 
@@ -28,23 +56,13 @@ Ellis's reference is the TikTok account @synelite1 (Huss Hero). Match the FORMAT
 
 **The hero is the same every time: Benny**, the kid in the red hat (`kid`), telling the story as "I". His people: Grandma (knows more than she says, secretly the coolest person in town), Leo (best friend), Mom, the teacher, and the mayor (always guilty of something). The sheep turns up wherever it shouldn't.
 
-**Our own running joke:** "Nope, nope, nope." said by whoever has just understood what is about to happen, while leaving. Use it in about half of the videos, never more than twice in a video. The boat is the other one: things in this town are always losing a boat.
+**Our own running joke (at most once a day now, and only where it is funny in a tense moment):** "Nope, nope, nope." said by whoever has just understood what is about to happen, while leaving. The boat is the other one: things in this town are always losing a boat.
 
-**Shape of a story**
-1. First sentence: the rule, and the exception. "In this town, everybody [does or has X]. Except me." (Use "except me" in about 3 of the 5; vary the rest.)
-2. What the rule looks like, in one line, with a sight gag.
-3. **Benny's own problem, before second 8** (added 30 Dec, because people were leaving at 8-13 seconds, in the middle of the example jokes): one line that makes you need to know what happens, such as "Tonight it's my turn." or "And yesterday, mine stopped." Don't explain it yet. Mark these videos `"hook":"early"` in log.json.
-4. Three fast examples: neighbor, teacher, mayor. Each one sillier. No more than three before the story moves.
-5. Me: how the exception ruins my life, as a rapid list of single words, a cut on every word.
-6. A plan. It works. "Best week of my life."
-7. The turn: the whole town changes at once, music drops, everybody looks at me.
-8. A quiet beat, then the answer, which is smaller and funnier than the fear.
-9. A callback to two earlier jokes, then a last line of 8 words or fewer that flips the first sentence. End on the hit, not after it.
-
+<!-- The joke-list shape used up to 30 Dec is in git history, commit d34e6f5. -->
 **Rules for all of them**
 - The town takes the rule as far as it can go. Keep asking "and then what?".
-- A big word or symbol on screen in the first second. A cut every 1.2-1.8 s. Short sentences, plain words, American spelling (Mom), deadpan voice.
-- Mix the day: mostly funny, 1 creepy (never gory), 1 with a real heart. Different sets and problems across the five.
+- Something wrong in the picture in the first second. Short sentences, plain words, American spelling (Mom), calm deadpan voice.
+- Mix the day: different places, times and problems across the stories.
 - Original scripts, characters and jokes every time. Never copy a script, lyric, sound or catchphrase.
 - No real people, brands, real Roblox avatars or logos, known characters, politics, religion, tragedies, sex, slurs, drugs, weapons or self-harm. Safe for a 10-year-old. Nothing dangerous kids could copy.
 
@@ -85,7 +103,9 @@ Write `items.json`: `[{"path":"/home/claude/ten/out/F.mp4","title":"…","captio
 1. First line = the hook in words people search: "In this town, …" with the rule, and "Roblox story" where it reads naturally.
 2. One line that opens a gap without giving the ending away. Never spoil the twist.
 3. ONE question a 10-year-old can answer in a few words from their own life or by picking a side: "Pay him or kick him out?", "What would you go to jail for?" Not "What do you think?".
-4. 4-5 tags: #inthistown #roblox #robloxstory #robloxanimation and one for the theme. An emoji or two.
+4. The story's name in brackets: (The Lost and Found).
+5. 5 tags: #inthistown #robloxstory #robloxanimation #storytime #scarystory. One emoji.
+The best questions here are a hard choice with two sides: "Would you leave the hat there, or take it home?"
 Never write: like / follow / share / tag a friend for something, "part 2 if…", "comment X to get Y", a fake claim, a prize, a promise, or somebody's name. TikTok keeps that kind of bait off the For You feed, and asking for likes lowers them.
 Every fifth video, leave the question out (`"cap":"noq"` in log.json, otherwise `"cap":"q"`), so we can see what questions really do for us.
 
