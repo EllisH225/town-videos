@@ -68,6 +68,13 @@ For each name: `python3 vo.py NAME` (check the words) -> `ST=NAME python3 render
 
 Look for: a prop or the caption (at 73% height) covering a face, signs cut off (use 5 letters or fewer in close shots), pitch-dark characters, one prop used twice, shots longer than 2.5 s.
 
+**The narrator (30 Dec 2026: Ellis said some words sound weird).** `vo.py` now takes its sounds from the dictionary the voice was trained on (`say.py`), talks 8% slower than the `nar` speed in the story, and two recognisers listen to every line, clean and over noise, and take it again if words are misheard. It ends with `SOUNDS WRONG?`:
+- `nothing`, or only homophones ("pros / prose", "OK / O K", numbers as digits): fine.
+- Anything else: reword the line (another word, or not two unstressed words together, like "They're our"), or add the word to `FIX` in `say.py` with its sounds, then run `vo.py` again. Never queue a video with a real misheard word left in.
+- One-word lines ("Click.") go wrong most. Prefer three words or more.
+- Never go back to a faster pace: tested over noise, the faster takes were misheard clearly more often.
+You can't hear it yourself, so never claim that it sounds good, only what the checks said.
+
 ## 6. Check the finished file (never skip)
 `ffmpeg -v error -y -i out/F.mp4 -vf "fps=1.4,scale=200:-1,tile=9x6" -frames:v 1 c.jpg` and look; `ffprobe` must show h264 1080x1920 and aac, and **more than 61 seconds**. Drop a video that isn't good. Four good ones beat five with a bad one.
 

@@ -5,6 +5,10 @@ Newest first. Keep this under 150 lines: merge, correct and delete rather than p
 TikTok Creator Rewards: 18+, UK account, personal account, **10,000 followers**, **100,000 views in the last 30 days**, videos **over 1 minute**, original work. Paid only on qualified For You views, and only for videos posted after joining. Real risk: fully AI-made videos may be turned down, so original stories and our own characters matter. Never promise him money.
 Start on 29 Dec: 1 follower, about 940 views in total. The nightly run tracks both numbers in `numbers.json` and tells him once at 1,000 / 5,000 / 8,000 / 10,000 followers and at 50,000 / 100,000 views in 30 days.
 
+## Voice (30 Dec 2026)
+Tested on 3 scripts with noise added (letters misheard, two recognisers): old voice 7.2% / 12.3% in 181 s; slowed and time-stretched to 168 s 11.8% / 16.9%; the same 8% slower 9.3% / 12.8%. So pace matters more than anything else we tried, and stretching the sound afterwards makes it worse. The old way also said some words wrong (banana as "bananer", monster, vegetable).
+ElevenLabs is connected on Ellis's free plan: 10,000 credits a month, 1 credit a letter, a video is about 1,000-1,650 letters, no commercial licence. Don't use it for posted videos unless the guide says he has upgraded.
+
 ## Captions (29 Dec 2026)
 - Metricool's 2026 study (2.3M posts, via tikfuel.com and insights.ttsvibes.com): a question in the caption, about 26% more comments; asking for a comment, about 14% more; asking for likes, about 60% fewer likes.
 - A smaller study (5,030 videos, thecontentlabs.app) found 150-300 characters best for views, but captions with a question slightly worse (0.96x against 1.08x) and no hashtags slightly better. So questions seem to help comments and may not help views. We test it.

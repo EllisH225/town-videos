@@ -1,7 +1,7 @@
 export const meta={title:"In this town, the monster under your bed pays rent",who:{},nar:[1.14,1.1],hl:"MONSTER RENT SOCKS JOB NIGHTS FOUR HUNDRED DOLLARS WINDOW TWO EYES NINE ARMS CURTAIN NEVER LEFT GUARDING",tail:.6,music:[[0,'comedy'],[4,'scary'],[7,'heart']]};
 export const L=[
 ['N',"In this town, the monster under your bed has to pay rent."],
-['N',"My sister's pays in socks. {.1} They're our socks.",.15],
+['N',"My sister's pays in socks. {.1} Our socks.",.15],
 ['N',"My friend's monster got a job. {.1} He works nights.",.15],
 ['N',"Mine never paid. {.1} He owed me four hundred dollars. So I kicked him out.",.25],
 ['N',"That night, something tapped on my window. {.2} I said, go away. You still owe me."],

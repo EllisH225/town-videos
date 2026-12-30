@@ -4,7 +4,7 @@ export const L=[
 ['N',"My neighbor's key opens a room where it's always Friday.",.08],//1
 ['N',"My teacher's opens a closet full of snow days. She won't share.",.08],//2
 ['N',"The mayor's opens everybody else's fridge. He says it's for safety.",.15],//3
-['N',"And me? I've tried mine on everything."],//4
+['N',"But me? I've tried mine on everything."],//4
 ['N',"Doors. Gates. Cars. A boat. {.1} A sandwich.",.15],//5
 ['N',"It never opens anything. It just goes, click.",.15],//6
 ['N',"I tried it on the bathroom once. Mom hasn't been able to get in since March.",.12],//7
