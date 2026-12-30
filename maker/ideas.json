@@ -3,7 +3,7 @@
   "type": "weakness",
   "rule": "Everybody is born with a key that opens something amazing. Mine doesn't open anything.",
   "turn": "It's the only one that locks: it shuts the door nobody could close.",
-  "used": false
+  "used": true
  },
  {
   "type": "weakness",
@@ -39,7 +39,7 @@
   "type": "forbidden",
   "rule": "Every night at 9:04, every phone rings. You never pick up.",
   "turn": "I pick up. It's me, from tomorrow, and I only get four words.",
-  "used": false
+  "used": true
  },
  {
   "type": "forbidden",

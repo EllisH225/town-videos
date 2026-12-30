@@ -60,6 +60,7 @@ Ellis's reference is the TikTok account @synelite1 (Huss Hero). Match the FORMAT
 - Props, ONE of each per shot: `put(name,x,y,z,{rx,ry,rz,k})`: ball cake splat sand toast mug book button pancakes heli truck car bike boat balloon note money bill trophy medal batt tooth sweater cup mic chair bench crib baby umb sub fire toilet pizza slice cop mon shade bush mailb grill broom case. `noteT(PR.note,'TEXT',bg,fg)`; `jbars(y,z)` = jail bars that miss the face; `pcat('dog|cat|sheep|pony|squir',[x,y,z],{yaw,t,k})`; `reach('armA',[from],[to])`; `orb(x,y,z,w,h,color)` glowing eyes; `X.pt(x,y,z,s,color,rot,sx,sy,sz)` flat box.
 - Text: `big('TEXT',y,size,color,{k})` centred (y 290-340), `tag(who|[x,y,z],'TEXT',color,{pop,z})`, `gauge(who,percent)`.
 - Cameras: `[cu|ms|fs|low|hi|ws, who|[x,y,z], {d,h,ly,a,push}]`. Distances that work: cu 4.9-5.4, ms 6.4-7.4, fs 7.6-10, ws 11.6-12.6.
+- Added 30 Dec: `door(x,y,z,open,{c,v,t,k})` = a door in its own frame, `open` in radians, `v` the light behind it, `t` a number plate; `key(x,y,z,{c,e,t,k})`; `cell(x,y,z,'TEXT',bg,{fg,k})` = mobile phone; props `dial` (old phone, handset `.h`) and `banana`; sounds `ring lock breath`. Portrait frames are narrow: two people side by side need `fs` d 9 or more, and doors in `home` go at z .4 or more (the table is at -1.6). In `class`, stand people at z 4.7 to keep the desks out of the way. A phone at the ear: `af:2.05,ao:-.12`.
 - New props are welcome: add them to the end of `eng_cast.js` with `prop('name',g=>{…})`, sounds to `FX` in `audio.py`, then `bash build.sh`.
 
 ## 5. Make it

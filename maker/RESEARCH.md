@@ -10,6 +10,13 @@ Start on 29 Dec: 1 follower, about 940 views in total. The nightly run tracks bo
 - A smaller study (5,030 videos, thecontentlabs.app) found 150-300 characters best for views, but captions with a question slightly worse (0.96x against 1.08x) and no hashtags slightly better. So questions seem to help comments and may not help views. We test it.
 - Bait for likes, follows or gifts is kept off the For You feed (TikTok community guidelines from 24 Sep 2026, via creatortribune.com, viryze.com).
 
+## 30 Dec 2026
+- The format is not dead: "In this town" is the largest group in one tracker of 2,600 Roblox story videos (82 videos, marked "steady"; virlo.ai, page updated 3 Dec). An older note below calls the party version fading. Both can be true: the format lives, one plot is worn out.
+- The biggest single hook there was a thank-you to Mom (72.5M). Parent and grandparent stories travel, which fits our Grandma thread. Betrayal, mystery and a final unanswered question are listed as comment drivers.
+- A rule works best when you can SEE its consequence, like a balloon over a liar's head (kapwing.com, 23 Dec). Kapwing advises 30-45 s; we stay over a minute because Ellis wants it and Creator Rewards needs it.
+- Windsor's daily `video_views` still showed 0 for 29 Dec, so `views30` for now is the sum of the views on each video. Go back to the daily sum when it fills in.
+- Our 13 videos after one day: 63-105 views each, nothing proven. Longest average watch: balloon 24 s, rewind/battery group 19-24 s. Only the midnight short (26 s) was finished by many (45%); the long ones by 7-23%.
+
 ## 29 Dec 2026
 **The trend is ageing.** The "everybody goes out partying except me" version is marked fading; new spin-offs keep appearing (virlo.ai, 28 Dec). So use the format, but build our own world (Benny, Grandma, the sheep, "Nope, nope, nope") that can outlive it.
 

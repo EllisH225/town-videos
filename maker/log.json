@@ -156,5 +156,25 @@
   "type": "except-me",
   "len": 64,
   "cap": "q"
+ },
+ {
+  "date": "2026-12-30",
+  "name": "lock",
+  "title": "Everybody's key opens something amazing. Except mine",
+  "premise": "everyone is born with a key; Benny's only goes click",
+  "twist": "his key is the only one that locks: he shuts the door on the hill that Grandma opened 84 years ago; a knock from inside at the end",
+  "type": "weakness",
+  "len": 89,
+  "cap": "q"
+ },
+ {
+  "date": "2026-12-30",
+  "name": "call",
+  "title": "Every phone rings at 9:04 and you never pick up",
+  "premise": "nightly 9:04 calls; Benny picks up by accident and it is himself from tomorrow with four words",
+  "twist": "'Let Grandma answer hers'; who called her is never said; then his phone rings and it isn't him",
+  "type": "forbidden",
+  "len": 88,
+  "cap": "noq"
  }
 ]
