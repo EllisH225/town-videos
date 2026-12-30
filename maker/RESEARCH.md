@@ -40,10 +40,17 @@ Winners had ONE emotional core (a promise, a family secret), planted a small clu
 
 **TikTok rules.** The AI label does not cut reach by itself; unoriginal or low-effort content is kept off the For You feed (community guidelines, via relaystudio.ai, creatorpolicylog.com). Creator Rewards needs 10,000 followers and videos over a minute, and sources disagree on whether fully AI-made videos can earn. Never promise Ellis money.
 
+## First day of the new style (30 Dec 2026, read at 21:56, still early)
+Average seconds watched / views / likes: no warning 9.6 / 189 / 1, dad jokes 13.0 / 49 / 0, resolution 11.5 / 27 / 0, monster rent 8.3 / 13 / 0 (17 minutes old), hide and seek 3.3 / 3 / 0 (4 hours old, hardly shown to anyone).
+The eleven Ellis posted on 29 Dec: 12.6-22.9 s, 63-136 views, 2-11 likes. Best held: balloon 22.9, rewind 22.7, lies 22.6, battery 20.5. Those talk more slowly and make it personal sooner.
+Careful: different days, different posting (he posted those by hand), few views, and only `warn` was written from scratch in the new style; the other four were older stories stretched past a minute. The first proper ones are `lock` and `call` on 31 Dec.
+If the new style still holds people for fewer seconds than those eleven once five of its videos are 3 days old, say so plainly to Ellis and suggest going back to slower, story-led ones for part of the day. He chose this style, so it is his call.
+
 ## Tests running now
 Give every video a `type` (weakness, forbidden, loophole, missing, counter, except-me, other) and `len` in log.json. Compare only videos that are 3 or more days old, and don't call a winner before each group has 5 videos.
 - Length: about 62-68 s against about 80-95 s (the twelve Ellis posted himself on 29 Dec ran 62-102 s; the midnight one, 26 s, was the only short one)
 - Caption: with a question against without one (comments, then views)
+- Hook: Benny's own problem before second 8 (`"hook":"early"`) against the example jokes first (everything up to 30 Dec)
 - Type: which of the five kinds holds people longest (average seconds watched, then finish rate, then shares)
 
 ## Dates coming up

@@ -33,12 +33,13 @@ Ellis's reference is the TikTok account @synelite1 (Huss Hero). Match the FORMAT
 **Shape of a story**
 1. First sentence: the rule, and the exception. "In this town, everybody [does or has X]. Except me." (Use "except me" in about 3 of the 5; vary the rest.)
 2. What the rule looks like, in one line, with a sight gag.
-3. Three fast examples: neighbor, teacher, mayor. Each one sillier.
-4. Me: how the exception ruins my life, as a rapid list of single words, a cut on every word.
-5. A plan. It works. "Best week of my life."
-6. The turn: the whole town changes at once, music drops, everybody looks at me.
-7. A quiet beat, then the answer, which is smaller and funnier than the fear.
-8. A callback to two earlier jokes, then a last line of 8 words or fewer that flips the first sentence. End on the hit, not after it.
+3. **Benny's own problem, before second 8** (added 30 Dec, because people were leaving at 8-13 seconds, in the middle of the example jokes): one line that makes you need to know what happens, such as "Tonight it's my turn." or "And yesterday, mine stopped." Don't explain it yet. Mark these videos `"hook":"early"` in log.json.
+4. Three fast examples: neighbor, teacher, mayor. Each one sillier. No more than three before the story moves.
+5. Me: how the exception ruins my life, as a rapid list of single words, a cut on every word.
+6. A plan. It works. "Best week of my life."
+7. The turn: the whole town changes at once, music drops, everybody looks at me.
+8. A quiet beat, then the answer, which is smaller and funnier than the fear.
+9. A callback to two earlier jokes, then a last line of 8 words or fewer that flips the first sentence. End on the hit, not after it.
 
 **Rules for all of them**
 - The town takes the rule as far as it can go. Keep asking "and then what?".
