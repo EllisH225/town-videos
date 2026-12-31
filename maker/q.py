@@ -3,7 +3,8 @@
   q.py add DATE items.json   put a day's videos in the queue (items: [{"path","caption","title"}])
   q.py next                  print the next video to post, or NONE
   q.py posting FILE          mark it before calling TikTok
-  q.py posted FILE [ID]      mark it done and delete the video file
+  q.py sent FILE APP ID      it is up on that app (tiktok, youtube, instagram); the file stays for the other apps
+  q.py posted FILE [ID]      mark it done and delete the video file: only when every app has had its turn
   q.py ready FILE            put it back (only when you have checked it did NOT go out)
   q.py failed FILE "why"     give up on it
   q.py swap FILE NEW.mp4     replace a waiting video with a better version, same place in the queue
@@ -41,6 +42,8 @@ def find(q,f):
     for i in q['items']:
         if i['file']==f:return i
     sys.exit('no such file in the queue: '+f)
+def yt(i):
+    return {'youtube_title':i['title'][:90].strip()+' #shorts','youtube_description':i['caption']+'\n\nAn original cartoon story made with AI.'}
 c=sys.argv[1];q=fetch()
 if c=='add':
     keep=[i for i in q['items'] if i['status'] in('ready','posting')];done=[i for i in q['items'] if i['status'] not in('ready','posting')][-40:]
@@ -54,7 +57,7 @@ if c=='add':
 elif c=='next':
     s=[i for i in q['items'] if i['status']=='posting']
     if s:print('CHECK FIRST: an earlier run stopped while posting',json.dumps(s))
-    r=[i for i in q['items'] if i['status']=='ready'];print(json.dumps({**r[0],'video_url':RAW+r[0]['file'],'left_after_this':len(r)-1},ensure_ascii=False,indent=1) if r else 'NONE')
+    r=[i for i in q['items'] if i['status']=='ready'];print(json.dumps({**r[0],'video_url':RAW+r[0]['file'],**yt(r[0]),'left_after_this':len(r)-1},ensure_ascii=False,indent=1) if r else 'NONE')
 elif c in('posting','ready','posted','failed'):
     i=find(q,sys.argv[2]);i['status']=c;i['at']=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())
     if len(sys.argv)>3:i['note']=sys.argv[3]
@@ -62,6 +65,9 @@ elif c in('posting','ready','posted','failed'):
         try:os.remove(f"{D}/{i['file']}")
         except FileNotFoundError:pass
     save(q,f"{c} {i['file']}");print(c,i['file'],'| ready left:',sum(k['status']=='ready' for k in q['items']))
+elif c=='sent':
+    i=find(q,sys.argv[2]);a=sys.argv[3];assert a in('tiktok','youtube','instagram'),'which app?'
+    i.setdefault('sent',{})[a]=sys.argv[4];save(q,f"sent {a} {i['file']}");print(i['file'],'is up on',', '.join(i['sent']))
 elif c=='caption':
     i=find(q,sys.argv[2]);assert i['status']=='ready','already going out';i['caption']=sys.argv[3];save(q,'caption '+i['file']);print('caption changed',i['file'],len(i['caption']),'characters')
 elif c=='first':
