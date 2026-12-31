@@ -176,5 +176,65 @@
   "type": "forbidden",
   "len": 88,
   "cap": "noq"
+ },
+ {
+  "date": "2026-12-31",
+  "cap": "q",
+  "look": "cine",
+  "hook": "early",
+  "name": "lost",
+  "title": "The lost and found has things you haven't lost yet",
+  "premise": "lost and found box shows your things before you lose them; it is after Benny",
+  "twist": "nobody reads the word found: he reaches in and pulls out Tom, a boy from long ago; then the whole school is in the box",
+  "type": "missing",
+  "len": 117
+ },
+ {
+  "date": "2026-12-31",
+  "cap": "q",
+  "look": "cine",
+  "hook": "early",
+  "name": "quiet",
+  "title": "At 3:15 every day, nobody makes a sound for one minute",
+  "premise": "Benny sneezes in the quiet minute and sounds vanish around him",
+  "twist": "a voice in the brass pipe only wanted an answer for 100 years; then it asks who is behind you",
+  "type": "forbidden",
+  "len": 127
+ },
+ {
+  "date": "2026-12-31",
+  "cap": "q",
+  "look": "cine",
+  "hook": "early",
+  "name": "bus",
+  "title": "The school bus makes one stop where nobody gets on",
+  "premise": "an invisible passenger sits next to Benny and counts down on the foggy window",
+  "twist": "he was trying to get off: Benny presses the red button; then the bus waits outside Benny's house while he is on it",
+  "type": "forbidden",
+  "len": 127
+ },
+ {
+  "date": "2026-12-31",
+  "cap": "q",
+  "look": "cine",
+  "hook": "early",
+  "name": "name",
+  "title": "Nobody ever forgets anything. Except me",
+  "premise": "a visitor grows with everyone who knows his name; Benny forgets it",
+  "twist": "he shrinks and only wanted to be remembered: renamed Pip; the notes show it happened nine times before",
+  "type": "weakness",
+  "len": 123
+ },
+ {
+  "date": "2026-12-31",
+  "cap": "noq",
+  "look": "cine",
+  "hook": "early",
+  "name": "snow",
+  "title": "It snows on every house except one",
+  "premise": "the dry house is where nobody waits any more; Dad is four days late",
+  "twist": "Benny puts the lamp back in the window; footprints with no owner; Dad comes home, but there are two sets of prints",
+  "type": "except-me",
+  "len": 130
  }
 ]

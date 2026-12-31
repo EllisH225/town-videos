@@ -1,6 +1,6 @@
 // It snows on every house except ours: one lamp in one window
 export const meta={look:'cine',title:"It snows on every house except one",who:{G:'gran'},nar:[1.1,1.02],tail:1,
-cover:{t:['IT WON\'T SNOW','ON OUR HOUSE'],tag:'THE DRY HOUSE',who:'kid',face:'wor|up|flat',pose:'stand',rim:0x5aa8ff},
+cover:{t:['IT WON\'T SNOW','ON OUR HOUSE'],tag:'THE DRY HOUSE',who:'kid',face:'wor|up|flat',pose:'stand',rim:0x5aa8ff,fn:X=>{for(let i=0;i<70;i++){const x=(X.rnd(i)-.5)*6;X.pt(x,1+X.rnd(i+3)*4,-2+X.rnd(i+5)*1.5,1,'#dfe9f8',i,.05,.05,.03)}}},
 music:[[0,'dark'],[8,'none'],[10,'dark'],[13,'dark'],[15,'soft'],[17,'tense'],[20,'none',14],[22,'none'],[23,'heart'],[27,'dark'],[28,'none']]};
 export const L=[
 ['N',"In this town, it snows on every house except one.",.3],

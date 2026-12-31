@@ -1,6 +1,6 @@
 // Nobody ever forgets anything, except Benny: the visitor who needs everyone to know his name
 export const meta={look:'cine',title:"In this town, nobody ever forgets anything. Except me",who:{K:'kid',M:'teach'},nar:[1.1,1.02],tail:1,
-cover:{t:['NEVER LEARN','HIS NAME'],tag:'THE VISITOR',who:'kid',face:'wor|up|o',pose:'stand',rim:0xffe14a},
+cover:{t:['NEVER LEARN','HIS NAME'],tag:'THE VISITOR',who:'kid',face:'wor|wide|flat',pose:'stand',rim:0xffe14a,o:{},cam:{a:.02,dx:.32,d:5.9},fn:X=>X.tall(1.13,-2.2,.72,{hz:.14,hy:-.2})},
 music:[[0,'dark'],[5,'none'],[6,'dark'],[8,'tense'],[13,'none'],[15,'none'],[17,'tense'],[19,'dark'],[22,'none'],[24,'soft'],[26,'dark'],[27,'none']]};
 export const L=[
 ['N',"In this town, nobody ever forgets anything. {.2} Except me.",.35],
