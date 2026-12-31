@@ -27,7 +27,7 @@
   "type": "weakness",
   "rule": "Everybody remembers everything. I forget by lunch.",
   "turn": "The thing in the woods only gets in if you remember its name.",
-  "used": false
+  "used": true
  },
  {
   "type": "weakness",
@@ -219,19 +219,19 @@
   "type": "cine",
   "rule": "The school bus always has one more seat than kids. Nobody sits in it. Today it's the only seat left.",
   "turn": "It's not empty, it's saved. The driver has been saving it for his own son.",
-  "used": false
+  "used": true
  },
  {
   "type": "cine",
   "rule": "Every afternoon at 3:15 the whole town stops talking for exactly one minute. Today his little sister laughed.",
   "turn": "The minute is for listening. Something under the town has been asking the same question every day.",
-  "used": false
+  "used": true
  },
  {
   "type": "cine",
   "rule": "The snow falls on every house in town except one. This winter, it's ours.",
   "turn": "The snow only falls on houses somebody is coming home to.",
-  "used": false
+  "used": true
  },
  {
   "type": "cine",
@@ -249,6 +249,24 @@
   "type": "cine",
   "rule": "The town siren tests every Wednesday at noon. Today is Tuesday.",
   "turn": "It isn't a test and it isn't a warning. It's somebody lost, finding their way back by the sound.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "The elevator in the library has a button with no number. Everybody says it's broken. Today it was already lit.",
+  "turn": "It goes to the floor where the town keeps the days nobody wanted to remember. Benny's is a good one.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "Every night one house swaps its front door with another. You have to check whose home you're walking into.",
+  "turn": "Benny's door opens into Grandma's kitchen, sixty years ago, and she has been waiting for a boy in a red hat.",
+  "used": false
+ },
+ {
+  "type": "weakness",
+  "rule": "Everybody in town can hold their breath for an hour. I can do nine seconds.",
+  "turn": "The thing that comes with the frost follows people who don't breathe out. Nine seconds saves everyone.",
   "used": false
  }
 ]

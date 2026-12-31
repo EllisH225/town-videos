@@ -14,11 +14,16 @@ ElevenLabs is connected on Ellis's free plan: 10,000 credits a month, 1 credit a
 - A smaller study (5,030 videos, thecontentlabs.app) found 150-300 characters best for views, but captions with a question slightly worse (0.96x against 1.08x) and no hashtags slightly better. So questions seem to help comments and may not help views. We test it.
 - Bait for likes, follows or gifts is kept off the For You feed (TikTok community guidelines from 24 Sep 2026, via creatortribune.com, viryze.com).
 
+## 31 Dec 2026
+- **The copy version is dying.** virlo.ai now marks its "in this town roblox story" group as fading and archived (28 Dec): 2 creators in the last 7 days against 85 the week before, top video about 130-200K. Keep the opening words, put the weight on our own town and characters.
+- TikTok's own 2027 forecast (tubefilter.com, 10 Dec) backs long sagas with their own lore. Fits Benny's town. Let small things return (the brass pipe, the empty stop, Pip in the laundry basket) without needing Part 1.
+- Our numbers (03:00): the five of 30 Dec: rent 16.1 s / 75 views, dad jokes 13.0 / 49, resolution 11.4 / 27, no warning 9.4 / 197, hide and seek 2.7 / 3. The thirteen of 29 Dec: 12-23 s, 63-137 views. Still too little to prove anything. Hide and seek stayed at 3 views for 9 hours: watch whether other videos get stuck like that.
+- Windsor's daily `video_views` has begun to fill in (1,098 for 29 Dec, 0 so far for 30 Dec). `views30` is still the sum over the videos (1,431).
+
 ## 30 Dec 2026
 - The format is not dead: "In this town" is the largest group in one tracker of 2,600 Roblox story videos (82 videos, marked "steady"; virlo.ai, page updated 3 Dec). An older note below calls the party version fading. Both can be true: the format lives, one plot is worn out.
 - The biggest single hook there was a thank-you to Mom (72.5M). Parent and grandparent stories travel, which fits our Grandma thread. Betrayal, mystery and a final unanswered question are listed as comment drivers.
 - A rule works best when you can SEE its consequence, like a balloon over a liar's head (kapwing.com, 23 Dec). Kapwing advises 30-45 s; we stay over a minute because Ellis wants it and Creator Rewards needs it.
-- Windsor's daily `video_views` still showed 0 for 29 Dec, so `views30` for now is the sum of the views on each video. Go back to the daily sum when it fills in.
 - Our 13 videos after one day: 63-105 views each, nothing proven. Longest average watch: balloon 24 s, rewind/battery group 19-24 s. Only the midnight short (26 s) was finished by many (45%); the long ones by 7-23%.
 
 ## 29 Dec 2026
@@ -53,7 +58,7 @@ Careful: different days, different posting (he posted those by hand), few views,
 If the new style still holds people for fewer seconds than those eleven once five of its videos are 3 days old, say so plainly to Ellis and suggest going back to slower, story-led ones for part of the day. He chose this style, so it is his call.
 
 ## Tests running now
-- **The cinema look and tense whole stories (from 31 Dec) against the bright joke lists (29-30 Dec):** seconds watched first, then comments and shares. `"look":"cine"` in log.json. `lock` and `call` are joke-era scripts in the new look, `lost` is the first proper one.
+- **The cinema look and tense whole stories (from 31 Dec) against the bright joke lists (29-30 Dec):** seconds watched first, then comments and shares. `"look":"cine"` in log.json. `lock` and `call` are joke-era scripts in the new look; `lost`, `quiet`, `bus`, `name` and `snow` (all made 31 Dec, 117-131 s) are the first five proper ones.
 Give every video a `type` (weakness, forbidden, loophole, missing, counter, except-me, other) and `len` in log.json. Compare only videos that are 3 or more days old, and don't call a winner before each group has 5 videos.
 - Length: about 62-68 s against about 80-95 s (the twelve Ellis posted himself on 29 Dec ran 62-102 s; the midnight one, 26 s, was the only short one)
 - Caption: with a question against without one (comments, then views)

@@ -23,7 +23,7 @@ with sync_playwright() as p:
         print('s/frame',(time.time()-s)/len(sys.argv[2:]))
     else:
         a,z=int(sys.argv[2]),int(sys.argv[3]);out=f'{os.environ["ST"]}_{a:04d}.mp4'
-        ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','18','-preset','veryfast','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','seg/tmp_'+out],stdin=subprocess.PIPE)
+        ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-crf','19','-maxrate','4500k','-bufsize','9000k','-preset','veryfast','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','seg/tmp_'+out],stdin=subprocess.PIPE)
         for i in range(a,z):ff.stdin.write(fr(i/30))
         ff.stdin.close();assert ff.wait()==0;os.rename('seg/tmp_'+out,'seg/'+out)
     b.close()

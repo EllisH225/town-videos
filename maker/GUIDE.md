@@ -80,6 +80,8 @@ One dry, funny line per story at most, said straight.
 - Text: `big('TEXT',y,size,color,{k})` centred (y 290-340), `tag(who|[x,y,z],'TEXT',color,{pop,z})`, `gauge(who,percent)`.
 - Cameras: `[cu|ms|fs|low|hi|ws, who|[x,y,z], {d,h,ly,a,push}]`. Distances that work: cu 4.9-5.4, ms 6.4-7.4, fs 7.6-10, ws 11.6-12.6.
 - Added 30 Dec: `door(x,y,z,open,{c,v,t,k})` = a door in its own frame, `open` in radians, `v` the light behind it, `t` a number plate; `key(x,y,z,{c,e,t,k})`; `cell(x,y,z,'TEXT',bg,{fg,k})` = mobile phone; props `dial` (old phone, handset `.h`) and `banana`; sounds `ring lock breath`. Portrait frames are narrow: two people side by side need `fs` d 9 or more, and doors in `home` go at z .4 or more (the table is at -1.6). In `class`, stand people at z 4.7 to keep the desks out of the way. A phone at the ear: `af:2.05,ao:-.12`.
+- Added 31 Dec, all in the cinema look (see `st/bus.js`, `quiet.js`, `snow.js`, `name.js`): sets `bus` (inside a school bus, front is +z; `bus({door,sink,on})`, `busOut(t)` = lights going by), `snowst` and `lane` (snowy streets; `lamps(us,others)`, `ourS(1)` = snow on Benny's house, `snowf(t,{gap})`, `print1` = one footprint), `sill` (looking in through a window); props `xbus pole rbtn fingr pipe tube boots soup lamp basket sneak`; `fogw('HELLO',letters)` = writing on a foggy window; `tall(x,z,size,{bend})` = the dark visitor; `one('TEXT')`, `nwall` = sticky notes. Bus driver = `grandpa` with `C.grandpa.cap.visible=true`.
+- `mk.sh NAME` joins `parts2/NAME.L` (script) and `parts2/NAME.S` (shots), refreshes the meta and draws the sheet. Write all the scripts first and let `vo.py` run through them while you write shots. Put a `door` in front of a house in `yard` at z -6.55. Signs and notes: about 60% of the width at most, and above the caption.
 - New props are welcome: add them to the end of `eng_cast.js` with `prop('name',g=>{…})`, sounds to `FX` in `audio.py`, then `bash build.sh`.
 
 ## 5. Make it
@@ -96,6 +98,8 @@ You can't hear it yourself, so never claim that it sounds good, only what the ch
 
 ## 6. Check the finished file (never skip)
 `ffmpeg -v error -y -i out/F.mp4 -vf "fps=1.4,scale=200:-1,tile=9x6" -frames:v 1 c.jpg` and look; `ffprobe` must show h264 1080x1920 and aac, and **more than 61 seconds**. Drop a video that isn't good. Four good ones beat five with a bad one.
+
+Files must stay under GitHub's 100 MB: `render.py` caps the bitrate now; `bash small.sh out/F.mp4` shrinks a big one.
 
 ## 7. Queue it
 Write `items.json`: `[{"path":"/home/claude/ten/out/F.mp4","title":"…","caption":"…"}]`, best one first, then `python3 maker/q.py add YYYY-MM-DD items.json`.
