@@ -21,9 +21,9 @@ ElevenLabs is connected on Ellis's free plan: 10,000 credits a month, 1 credit a
 - Windsor's daily `video_views` has begun to fill in (1,098 for 29 Dec, 0 so far for 30 Dec). `views30` is still the sum over the videos (1,431).
 
 ## Where people leave (31 Dec 2026, 12:35, TikTok's second-by-second numbers, 19 videos, 1,568 views)
-- Still watching at 3 s: 48% on average for the twelve story videos of over a minute from 29 Dec, 39% for the joke lists of 30 Dec, 36% for the first one of 31 Dec (old look). At 10 s: 32%, 21%, 20%. After about 15 s the line is nearly flat: whoever stays that long mostly stays. **So the opening is the problem, not the middle.**
+- Still watching at 3 s: 48% on average for the twelve story videos of over a minute from 29 Dec, 39% for the joke lists of 30 Dec, 36% for the first one of 31 Dec (old look). At 10 s: 32%, 21%, 20%. After that people leave far more slowly, but they do keep leaving (29 Dec: 28% at 15 s, 21% at 30 s, 11% at 60 s). **So fix the opening first, then the middle.**
 - Watched to the end: 6-22% of the ones over a minute, 42% of the 26 s one. Blogs repeat a 70% bar for going viral; TikTok has never published one. Treat it as a direction.
-- For You showed each video to about 40-95 people and stopped (one got 136): that is the first test batch, and none has got past it yet.
+- For You gave most videos 40-95 views and stopped (one got 136, two got under 30): that is the first test batch, and none has got past it yet.
 - Search brought 17% of all views, and over half for `warn` (61%) and hide and seek (75% of 6 views, meaningless).
 - No cinema-look video had been posted when this was read.
 - Posting more: Buffer's 11.4M posts say the middle video does not gain from more posts, only the chance of a big one. If views per video don't move by 10 Jan, suggest three better videos a day to Ellis.
