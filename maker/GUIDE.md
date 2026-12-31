@@ -1,6 +1,6 @@
 # How to make the daily "In this town…" shorts
 
-Account: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`). Ellis asked for 5 new videos a day, fully automatic, AI label on, **every video over a minute** (his rule since 29 Dec 2026: `q.py add` refuses anything of 61 seconds or less), and captions that get people commenting.
+Accounts, all Ellis's own and all fed from the same queue since 31 Dec 2026: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`), YouTube channel DoomscrollingVideos (`youtube`, account 306149) and Instagram @doomscrollingvideos (`instagram`, account 17841432153079268). Ellis asked for 5 new videos a day, fully automatic, AI label on, **every video over a minute** (his rule since 29 Dec 2026: `q.py add` refuses anything of 61 seconds or less), and captions that get people commenting.
 
 ## 1. Set up (about 5 minutes)
 `bash maker/setup.sh` rebuilds everything in `/home/claude/ten` and downloads the voices. It must end with READY. Work in `/home/claude/ten` from then on.
@@ -8,6 +8,7 @@ Account: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`). Ellis asked
 ## 2. Look before you write
 1. Read `maker/log.json`: every idea already used. Never repeat a premise, a punchline or a twist.
 2. Pull the account's numbers (Windsor `get_data`, `tiktok_organic`, `last_28dT`: video_create_datetime, video_caption, video_views_count, video_likes, video_shares, video_comments, video_average_time_watched, video_full_watched_rate, video_duration). Make more of what holds people longest; small numbers prove nothing, so don't swing on one video.
+   **The other two apps** (note what differs, never mix their numbers with TikTok's): YouTube `video, video_title, published_at, video_view_count, video_like_count, average_view_duration, average_view_percentage`; Instagram `media_id, media_caption, timestamp, media_views, media_like_count, media_reel_avg_watch_time` (milliseconds) and `media_reel_skip_rate` (share who left in the first 3 seconds: the same question as TikTok's 3-second number).
    **Then see where people leave** (`last_7dT`, saved to files): `video_id, video_view_retention_second, video_view_retention_percentage` for `python3 maker/ret.py retention.json names.json`, and `video_id, video_impression_sources_impression_source, video_impression_sources_percentage` for where views came from. The number to beat is **how many are still there at 3 seconds**: 45% over the first 19 videos (29-31 Dec). If a curve has a cliff later on, find the shot at that second and learn what was wrong with it.
 3. **Money tracker.** Pull `date, total_followers_count, video_views` for `last_30dT`. Followers = the newest value above 0. 30-day views = the sum of `video_views` (today's is empty until tomorrow). Add `{date, followers, views30}` to `maker/numbers.json`. When a mark is crossed for the first time (followers 1,000 / 5,000 / 8,000 / 10,000; views 50,000 / 100,000), add it to `told` there and put it FIRST in the final message. With both 10,000 followers and 100,000 views, tell Ellis plainly that he can apply now: TikTok app, Creator Rewards, and that TikTok decides.
 4. Up to 5 web searches: what "in this town" / Roblox-story videos and TikTok trends are up this week, and what day or season is coming in the next 3 days. Use trends as a THEME only.
@@ -108,6 +109,8 @@ You can't hear it yourself, so never claim that it sounds good, only what the ch
 Files must stay under GitHub's 100 MB: `render.py` caps the bitrate now; `bash small.sh out/F.mp4` shrinks a big one.
 
 ## 7. Queue it
+One caption and one file serve all three apps, so no TikTok-only words ("on my TikTok", "For You"). The `title` is the YouTube title: 90 characters or fewer, the hook in plain words, no clickbait that the story doesn't deliver. Every file must be under 100 MB and under 3 minutes (YouTube Shorts and Instagram both stop there).
+**YouTube audience setting.** The videos are written to suit a 10-year-old, so they go up as "made for kids" (comments and personalised ads off). Ellis was asked on 31 Dec whether to aim at teens and up instead and has not chosen yet. Only he can change this, and it changes the writing as well as the setting. Never switch the setting alone.
 Write `items.json`: `[{"path":"/home/claude/ten/out/F.mp4","title":"…","caption":"…"}]`, best one first, then `python3 maker/q.py add YYYY-MM-DD items.json`.
 **Caption (the text under the video), 150-300 characters:**
 0. Search already brings about 1 view in 6, and over half on two videos, so write the plain words a kid would type ("in this town roblox story", "scary roblox story", the thing the story is about), once each and never as a list.

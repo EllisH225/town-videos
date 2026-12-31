@@ -20,6 +20,9 @@ ElevenLabs is connected on Ellis's free plan: 10,000 credits a month, 1 credit a
 - Our numbers (03:00): the five of 30 Dec: rent 16.1 s / 75 views, dad jokes 13.0 / 49, resolution 11.4 / 27, no warning 9.4 / 197, hide and seek 2.7 / 3. The thirteen of 29 Dec: 12-23 s, 63-137 views. Still too little to prove anything. Hide and seek stayed at 3 views for 9 hours: watch whether other videos get stuck like that.
 - Windsor's daily `video_views` has begun to fill in (1,098 for 29 Dec, 0 so far for 30 Dec). `views30` is still the sum over the videos (1,431).
 
+## Three apps from 31 Dec 2026
+YouTube Shorts and Instagram Reels started empty at 12:57 on 31 Dec with `lost`. Only cinema-look videos go there; the older ones were not re-posted. Windsor.ai is on its free trial: after 30 days the free plan drops to one app and one account, and three apps need a paid plan (Basic, about $19-23 a month; windsor.ai/documentation, read 31 Dec). Remind Ellis once around 20 January.
+
 ## Where people leave (31 Dec 2026, 12:35, TikTok's second-by-second numbers, 19 videos, 1,568 views)
 - Still watching at 3 s: 48% on average for the twelve story videos of over a minute from 29 Dec, 39% for the joke lists of 30 Dec, 36% for the first one of 31 Dec (old look). At 10 s: 32%, 21%, 20%. After that people leave far more slowly, but they do keep leaving (29 Dec: 28% at 15 s, 21% at 30 s, 11% at 60 s). **So fix the opening first, then the middle.**
 - Watched to the end: 6-22% of the ones over a minute, 42% of the 26 s one. Blogs repeat a 70% bar for going viral; TikTok has never published one. Treat it as a direction.
