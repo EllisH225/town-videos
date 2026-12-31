@@ -43,7 +43,7 @@ def find(q,f):
         if i['file']==f:return i
     sys.exit('no such file in the queue: '+f)
 def yt(i):
-    return {'youtube_title':i['title'][:90].strip()+' #shorts','youtube_description':i['caption']+'\n\nAn original cartoon story made with AI.'}
+    return {'youtube_title':i['title'][:90].strip()+' #shorts','youtube_description':i['caption']}
 c=sys.argv[1];q=fetch()
 if c=='add':
     keep=[i for i in q['items'] if i['status'] in('ready','posting')];done=[i for i in q['items'] if i['status'] not in('ready','posting')][-40:]

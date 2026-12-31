@@ -30,7 +30,7 @@ YouTube Shorts and Instagram Reels started empty at 12:57 on 31 Dec with `lost`.
 - Search brought 17% of all views, and over half for `warn` (61%) and hide and seek (75% of 6 views, meaningless).
 - No cinema-look video had been posted when this was read.
 - Posting more: Buffer's 11.4M posts say the middle video does not gain from more posts, only the chance of a big one. If views per video don't move by 10 Jan, suggest three better videos a day to Ellis.
-- AI label: TikTok says it does not change reach; two outside samples found fewer likes or views on labelled videos. It stays on, always.
+- AI label: TikTok says it does not change reach; two outside samples found fewer likes or views on labelled videos. Off on TikTok and YouTube from the afternoon of 31 Dec, on for Instagram (see the guide). Sources read 31 Dec: support.tiktok.com AI-generated content page, hootsuite.com and relaystudio.ai on TikTok's exemptions (artistic styles, generic text-to-speech), help.instagram.com/761121959519495, support.google.com/youtube/answer/14328491.
 - The same clean file may go on YouTube Shorts and Instagram Reels (both allow 3 minutes). Only if Ellis connects them.
 
 ## 30 Dec 2026

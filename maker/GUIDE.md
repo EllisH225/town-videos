@@ -1,6 +1,8 @@
 # How to make the daily "In this town…" shorts
 
-Accounts, all Ellis's own and all fed from the same queue since 31 Dec 2026: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`), YouTube channel DoomscrollingVideos (`youtube`, account 306149) and Instagram @doomscrollingvideos (`instagram`, account 17841432153079268). Ellis asked for 5 new videos a day, fully automatic, AI label on, **every video over a minute** (his rule since 29 Dec 2026: `q.py add` refuses anything of 61 seconds or less), and captions that get people commenting.
+Accounts, all Ellis's own and all fed from the same queue since 31 Dec 2026: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`), YouTube channel DoomscrollingVideos (`youtube`, account 306149) and Instagram @doomscrollingvideos (`instagram`, account 17841432153079268). Ellis asked for 5 new videos a day, fully automatic, **every video over a minute** (his rule since 29 Dec 2026: `q.py add` refuses anything of 61 seconds or less), and captions that get people commenting.
+
+**AI labels (Ellis asked for them off, 31 Dec 2026).** Off on TikTok and nothing in the YouTube description: both apps ask for a label only on content that looks real, and these are cartoons with a generic computer voice. ON for Instagram: Meta requires it for realistic-sounding AI audio, and unlabelled posts lose their reach. So the pictures must stay clearly cartoon, the voice must never imitate a real person, and no caption may claim that a person drew, animated or voiced a video. If a video ever looks like real footage, it needs the label everywhere. Check these three rules on Sundays; if one changes, follow it and tell Ellis.
 
 ## 1. Set up (about 5 minutes)
 `bash maker/setup.sh` rebuilds everything in `/home/claude/ten` and downloads the voices. It must end with READY. Work in `/home/claude/ten` from then on.
