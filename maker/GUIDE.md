@@ -8,6 +8,7 @@ Account: TikTok @shorts4468 (Windsor.ai connector `tiktok_organic`). Ellis asked
 ## 2. Look before you write
 1. Read `maker/log.json`: every idea already used. Never repeat a premise, a punchline or a twist.
 2. Pull the account's numbers (Windsor `get_data`, `tiktok_organic`, `last_28dT`: video_create_datetime, video_caption, video_views_count, video_likes, video_shares, video_comments, video_average_time_watched, video_full_watched_rate, video_duration). Make more of what holds people longest; small numbers prove nothing, so don't swing on one video.
+   **Then see where people leave** (`last_7dT`, saved to files): `video_id, video_view_retention_second, video_view_retention_percentage` for `python3 maker/ret.py retention.json names.json`, and `video_id, video_impression_sources_impression_source, video_impression_sources_percentage` for where views came from. The number to beat is **how many are still there at 3 seconds**: 45% over the first 19 videos (29-31 Dec). If a curve has a cliff later on, find the shot at that second and learn what was wrong with it.
 3. **Money tracker.** Pull `date, total_followers_count, video_views` for `last_30dT`. Followers = the newest value above 0. 30-day views = the sum of `video_views` (today's is empty until tomorrow). Add `{date, followers, views30}` to `maker/numbers.json`. When a mark is crossed for the first time (followers 1,000 / 5,000 / 8,000 / 10,000; views 50,000 / 100,000), add it to `told` there and put it FIRST in the final message. With both 10,000 followers and 100,000 views, tell Ellis plainly that he can apply now: TikTok app, Creator Rewards, and that TikTok decides.
 4. Up to 5 web searches: what "in this town" / Roblox-story videos and TikTok trends are up this week, and what day or season is coming in the next 3 days. Use trends as a THEME only.
 
@@ -29,6 +30,11 @@ Ellis's reference is the TikTok account @synelite1 (Huss Hero). Match the FORMAT
 8. A last line of ten words or fewer that opens it all up again, and one second of silence.
 One dry, funny line per story at most, said straight.
 
+**The first three seconds (31 Dec 2026: this is where we lose more than half of everybody).** Two openings, tested against each other every day; put `"hook":"cold"` or `"hook":"rule"` in log.json.
+- `cold`, for three of the five: open ON the strangest picture of the story, already moving, close up, with a real sound on frame one (a phone ringing, a knock, a click). The first spoken words are the wrong thing itself, 8 words or fewer: "This box had my hat before I lost it." The rule comes second: "In this town, the lost and found gets things first."
+- `rule`, for the other two: "In this town, ..." first, as now, but never on a still or empty wide shot. Something moves toward us, or somebody is looking at us, in the first half second.
+- Both: a new picture by 1.2 s and another by 2.5 s, Benny's problem said by second 5, and no scenery shot before second 6. The first sheet picture must make sense with the sound off.
+
 **The look (from the clip)**
 - Night, dusk or a dim room. One lamp or window lights the scene from the side; the rest falls into dark. `e:'inN'` or `'in'` indoors, `'night'`, `'dread'` or `'sunset'` outside. Avoid `'day'`.
 - Shots of 1-3 s. In turn: a wide shot with somebody small in it, a thing seen from above and slightly tilted (`down(...)` in `lost.js`), Benny's face straight on, and back. Low camera, slow push in. A new picture for every new fact.
@@ -44,7 +50,7 @@ One dry, funny line per story at most, said straight.
 
 **Sound:** `music` `'dark'` (a hum and one far note), `'tense'` (adds a slow pulse), `'none'` just before the worst moment and for the last line. Small real sounds: `steps`, `click`, `tick`, `door`, `wind`, `breath`, `heart`. `nar:[1.1,1.02]`, natural and calm.
 
-**Length:** 90-130 s (300-400 words). Theirs run nearly three minutes; go longer once ours hold people. About 12-15 minutes to render each, so queue each one as soon as it is ready and write the next meanwhile. If time gets short, make four good ones, not five rushed ones.
+**Length:** three of the five 90-130 s (300-400 words), two of them 66-78 s (210-250 words, one place, one problem, no side story). So far people watch about 12-23 s whatever the length, so we test whether a tighter story gets finished more. Spread it: one of the short ones `cold`, one `rule`. Never 61 s or less. Theirs run nearly three minutes; go longer once ours hold people. About 12-15 minutes to render each, so queue each one as soon as it is ready and write the next meanwhile. If time gets short, make four good ones, not five rushed ones.
 
 **Never copy theirs.** Their stories so far, all off limits: the man in the long coat, seven nails, the lottery family being hunted, missing posters with your face, the midnight alert with a price, playing dead at ten, digging in your sleep, the family word at the door, the edge of the world, the hole and the army, the gate and the siren, the cracked dome, houses that stand up, the upside-down town, the face in the window, parents hunting kids, the Checker on the porch, the second family in the house, the wooden clock men, the parade, masks, staring, smiles, "don't look away", the bridge and the fog, the burning, the election, the call from your own room, the season, "Bell Hollow". Nor their orange-haired boy in the green hoodie, or their yellow label on the cover. Same feeling, our own ideas, Benny's town.
 
@@ -104,6 +110,7 @@ Files must stay under GitHub's 100 MB: `render.py` caps the bitrate now; `bash s
 ## 7. Queue it
 Write `items.json`: `[{"path":"/home/claude/ten/out/F.mp4","title":"…","caption":"…"}]`, best one first, then `python3 maker/q.py add YYYY-MM-DD items.json`.
 **Caption (the text under the video), 150-300 characters:**
+0. Search already brings about 1 view in 6, and over half on two videos, so write the plain words a kid would type ("in this town roblox story", "scary roblox story", the thing the story is about), once each and never as a list.
 1. First line = the hook in words people search: "In this town, …" with the rule, and "Roblox story" where it reads naturally.
 2. One line that opens a gap without giving the ending away. Never spoil the twist.
 3. ONE question a 10-year-old can answer in a few words from their own life or by picking a side: "Pay him or kick him out?", "What would you go to jail for?" Not "What do you think?".

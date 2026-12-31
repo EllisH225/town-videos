@@ -20,6 +20,16 @@ ElevenLabs is connected on Ellis's free plan: 10,000 credits a month, 1 credit a
 - Our numbers (03:00): the five of 30 Dec: rent 16.1 s / 75 views, dad jokes 13.0 / 49, resolution 11.4 / 27, no warning 9.4 / 197, hide and seek 2.7 / 3. The thirteen of 29 Dec: 12-23 s, 63-137 views. Still too little to prove anything. Hide and seek stayed at 3 views for 9 hours: watch whether other videos get stuck like that.
 - Windsor's daily `video_views` has begun to fill in (1,098 for 29 Dec, 0 so far for 30 Dec). `views30` is still the sum over the videos (1,431).
 
+## Where people leave (31 Dec 2026, 12:35, TikTok's second-by-second numbers, 19 videos, 1,568 views)
+- Still watching at 3 s: 48% on average for the twelve story videos of over a minute from 29 Dec, 39% for the joke lists of 30 Dec, 36% for the first one of 31 Dec (old look). At 10 s: 32%, 21%, 20%. After about 15 s the line is nearly flat: whoever stays that long mostly stays. **So the opening is the problem, not the middle.**
+- Watched to the end: 6-22% of the ones over a minute, 42% of the 26 s one. Blogs repeat a 70% bar for going viral; TikTok has never published one. Treat it as a direction.
+- For You showed each video to about 40-95 people and stopped (one got 136): that is the first test batch, and none has got past it yet.
+- Search brought 17% of all views, and over half for `warn` (61%) and hide and seek (75% of 6 views, meaningless).
+- No cinema-look video had been posted when this was read.
+- Posting more: Buffer's 11.4M posts say the middle video does not gain from more posts, only the chance of a big one. If views per video don't move by 10 Jan, suggest three better videos a day to Ellis.
+- AI label: TikTok says it does not change reach; two outside samples found fewer likes or views on labelled videos. It stays on, always.
+- The same clean file may go on YouTube Shorts and Instagram Reels (both allow 3 minutes). Only if Ellis connects them.
+
 ## 30 Dec 2026
 - The format is not dead: "In this town" is the largest group in one tracker of 2,600 Roblox story videos (82 videos, marked "steady"; virlo.ai, page updated 3 Dec). An older note below calls the party version fading. Both can be true: the format lives, one plot is worn out.
 - The biggest single hook there was a thank-you to Mom (72.5M). Parent and grandparent stories travel, which fits our Grandma thread. Betrayal, mystery and a final unanswered question are listed as comment drivers.
@@ -60,7 +70,9 @@ If the new style still holds people for fewer seconds than those eleven once fiv
 ## Tests running now
 - **The cinema look and tense whole stories (from 31 Dec) against the bright joke lists (29-30 Dec):** seconds watched first, then comments and shares. `"look":"cine"` in log.json. `lock` and `call` are joke-era scripts in the new look; `lost`, `quiet`, `bus`, `name` and `snow` (all made 31 Dec, 117-131 s) are the first five proper ones.
 Give every video a `type` (weakness, forbidden, loophole, missing, counter, except-me, other) and `len` in log.json. Compare only videos that are 3 or more days old, and don't call a winner before each group has 5 videos.
-- Length: about 62-68 s against about 80-95 s (the twelve Ellis posted himself on 29 Dec ran 62-102 s; the midnight one, 26 s, was the only short one)
+- **Opening, from 1 Jan:** `cold` against `rule`, judged on the share still watching at 3 s, then at 10 s
+- **Length, from 1 Jan:** 66-78 s against 90-130 s, judged on how many finish and on total seconds watched
+- Older length test: about 62-68 s against about 80-95 s (the twelve Ellis posted himself on 29 Dec ran 62-102 s; the midnight one, 26 s, was the only short one)
 - Caption: with a question against without one (comments, then views)
 - Hook: Benny's own problem before second 8 (`"hook":"early"`) against the example jokes first (everything up to 30 Dec)
 - Type: which of the five kinds holds people longest (average seconds watched, then finish rate, then shares)
