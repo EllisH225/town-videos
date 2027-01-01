@@ -1,6 +1,6 @@
 import sys,json,re,difflib,subprocess,os,numpy as np,sherpa_onnx
 from kokoro_onnx import Kokoro
-from scipy.signal import resample_poly
+from scipy.signal import resample_poly,butter,sosfilt
 from num2words import num2words
 from say import phon
 os.chdir('/home/claude/ten');T='/home/claude/tts/';P=T+'sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/';SR=48000
@@ -26,9 +26,11 @@ def listen(a,text):
         for e in EAR:
             st=e.create_stream();st.accept_waveform(16000,(x+NZ[:len(x)]*q).astype(np.float32));e.decode_stream(st);h=st.result.text;o.append((lev(ref,plain(h))/max(1,len(ref)),h))
     b=min(o[:2]);return b[0],(o[2][0]+o[3][0])/2,b[1]
+HP=butter(2,3200,'high',fs=SR,output='sos')
 PACE=.92 # slightly under the speed written in each story: words blur above it
-def say(text,vo,sp,pi,lg):
+def say(text,vo,sp,pi,lg,tone=None):
     gb=lg=='en-gb';ph,unk=phon(text,gb);best=None
+    if tone=='scared' and ph.endswith('.'):ph=ph[:-1]+'!'
     sh=len(text.split())<3;ex=ph.rstrip('.!?')
     # one or two words on their own come out odd most often, so give those more takes
     for f,p in((1,ph),(.94,ph),(1.05,ph),(.94,None))+(((.85,ex+'!'),(.85,ex+','),(.8,ph),(1.15,ph)) if sh else ()):
@@ -37,9 +39,13 @@ def say(text,vo,sp,pi,lg):
         if best[2]==0 and best[0]<.12:break
     return best[1],best[2],best[3],unk
 VO={'M':('af_sarah',1.0,1.0,'en-us'),'D':('am_onyx',1.05,1.0,'en-us'),'G':('bf_emma',.95,.96,'en-gb'),'K':('am_puck',1.1,1.24,'en-us'),'P':('af_bella',1.08,1.16,'en-us'),'B':('bm_george',1.15,1.0,'en-gb'),'Y':('am_michael',1.0,.92,'en-us')}
-# Who is telling the story: meta.narr picks one. (voice, speed, pitch, accent). Tested 1 Jan 2027, see RESEARCH.md.
-NARR={'benny':('am_fenrir',1.1,1.02,'en-us'),'benny2':('am_liam',1.08,1.04,'en-us'),'leo':('am_puck',1.1,1.12,'en-us'),'maya':('af_sarah',1.06,1.08,'en-us'),'junie':('af_heart',1.06,1.16,'en-us'),'mom':('af_heart',1.05,1.0,'en-us'),
- 'teach':('bf_isabella',1.04,1.0,'en-gb'),'gran':('bf_emma',1.0,.94,'en-gb'),'dad':('am_eric',1.04,.94,'en-us'),'driver':('am_michael',1.0,.95,'en-us'),'mayor':('bm_george',1.06,.98,'en-gb'),'monster':('am_eric',.98,.84,'en-us')}
+# Who is telling the story: meta.narr picks one. (voice, speed, pitch, accent). Always a man: Ellis doesn't want a woman narrating (1 Jan 2027).
+NARR={'benny':('am_fenrir',1.1,1.02,'en-us'),'benny2':('am_liam',1.08,1.04,'en-us'),'leo':('am_puck',1.1,1.04,'en-us'),'dad':('am_eric',1.04,.94,'en-us'),'mailman':('bm_george',1.03,.95,'en-gb'),'driver':('am_michael',1.0,.95,'en-us'),'mayor':('bm_lewis',1.04,.98,'en-gb'),'monster':('am_eric',.98,.84,'en-us')}
+# How a line is said: a little of a second voice mixed in, then (share, speed, pitch, loudness dB, breath)
+TONES={'calm':(None,0,1,1,0,0),'low':('am_michael',.4,.88,.94,-1,0),'hush':('af_nicole',.36,.93,.92,-2,.5),'tense':('am_eric',.4,1.07,1.02,.3,0),'scared':('am_puck',.45,1.12,1.05,1.2,0),'warm':('am_michael',.45,.93,.97,-.5,0),'dry':('am_liam',.4,1.0,.98,0,0),'big':('am_onyx',.3,.93,.98,1.8,0)}
+def toned(v,tone):
+    vo,sp,pi,lg=v;o,w,s,q,db,br=TONES[tone];vv=K.get_voice_style(vo)
+    return ((vv*(1-w)+K.get_voice_style(o)*w).astype(np.float32) if o and o!=vo else vv,sp*s,pi*q,lg),10**(db/20),br
 NUM=dict(zip('zero one two three four five six seven eight nine ten eleven twelve'.split(),map(str,range(13))))
 def nm(w):w=re.sub(r"[^\w']",'',w.lower());return NUM.get(w,w)
 def align(a,words):
@@ -66,14 +72,17 @@ for n in sys.argv[1:]:
     for k in 'KPMDGBY':
         if V[k][0]==V['N'][0] and k in {r[0] for r in ST['L']}:V[k]={'K':('am_liam',1.1,1.2,'en-us'),'P':('af_sarah',1.08,1.18,'en-us'),'M':('af_sarah',1.0,1.0,'en-us'),'D':('am_michael',1.0,.96,'en-us'),'G':('bf_isabella',.95,.92,'en-gb'),'B':('bm_lewis',1.05,.96,'en-gb'),'Y':('am_onyx',1.05,1.0,'en-us')}[k] # nobody in a story sounds like its teller
     t=.1;tl=[];buf=[];bad=[];ODD=[]
+    TO=(ST['meta'].get('tones') or '').split();assert not TO or len(TO)==len(ST['L']),f'{n}: {len(TO)} tones for {len(ST["L"])} lines'
     for i,row in enumerate(ST['L']):
-        v,tx=row[0],row[1];gap=row[2] if len(row)>2 else .16;vo,sp,pi,lg=V[v];pa={};W=[]
+        v,tx=row[0],row[1];gap=row[2] if len(row)>2 and row[2] is not None else .16;tone=row[3] if len(row)>3 else TO[i] if TO and TO[i]!='-' else None;(vo,sp,pi,lg),gn,br=toned(V[v],tone) if tone else (V[v],1,0);pa={};W=[]
         for w in tx.split():
             if w[0]=='{':pa[len(W)-1]=float(w[1:-1])
             else:W.append(w)
-        a,err,heard,unk=say(' '.join(W),vo,sp,pi,lg)
+        a,err,heard,unk=say(' '.join(W),vo,sp,pi,lg,tone)
         if err>.04 or unk:ODD.append((i,' '.join(W),heard,unk))
         e=np.abs(a);ix=np.where(e>.02*e.max())[0];a=a[max(0,ix[0]-600):ix[-1]+2000].copy();a[-1200:]*=np.linspace(1,0,1200);a=a/np.sqrt(np.mean(a[np.abs(a)>.02]**2))*.16
+        if br:a=a+br*sosfilt(HP,a)
+        a=np.clip(a*gn,-.98,.98)
         s,miss,hy=align(a,W)
         if miss:bad.append((i,miss,hy))
         H=240;en=np.array([np.sqrt(np.mean(a[k:k+H]**2)) for k in range(0,len(a),H)])

@@ -1,6 +1,6 @@
 // The button with no number: where the town keeps the days nobody wants
-export const meta={look:'cine',title:"The library elevator has one button with no number",who:{M:'f6'},nar:[1.1,1.02],tail:1,
-cover:{t:['DO NOT','PRESS THIS'],tag:'THE FLOOR BELOW',at:10.6,lay:'split',hue:'#ffe53b',tc:'#8a5a12'},
+export const meta={look:'cine',title:"The library elevator has one button with no number",who:{M:'f6'},narr:'benny',tones:'tense calm low hush low dry tense warm low - calm hush scared - tense big low warm dry warm big warm calm dry calm low hush',nar:[1.1,1.02],tail:1,
+cover:{t:['DO NOT','PRESS THIS'],tag:'THE FLOOR BELOW',at:[1,'lit',-.1],lay:'split',hue:'#ffe53b',tc:'#8a5a12'},
 music:[[0,'dark'],[1,'none'],[2,'dark'],[8,'none'],[9,'dark'],[13,'tense'],[15,'none'],[17,'heart'],[20,'tense'],[21,'heart'],[24,'dark'],[26,'none']]};
 export const L=[
 ['N',"The elevator opened before I pressed anything.",.4],

@@ -1,6 +1,6 @@
 // The front door that opened into the wrong kitchen
-export const meta={look:'cine',title:"One front door a night opens into the wrong house",who:{G:'gran',P:'gg'},nar:[1.1,1.02],tail:1.1,
-cover:{t:['IT WAS AT','THE WINDOW'],tag:'THE WRONG DOOR',at:66.5,shot:{br:1.5},lay:'low',hue:'#ff7a3c'},
+export const meta={look:'cine',title:"One front door a night opens into the wrong house",who:{G:'gran',P:'gg'},narr:'benny',tones:'low calm hush warm low calm - low tense hush scared hush - dry scared warm tense - big calm - warm low - warm hush -',nar:[1.1,1.02],tail:1.1,
+cover:{t:['IT WAS AT','THE WINDOW'],tag:'THE WRONG DOOR',at:[14,'louder',.1],shot:{br:1.5},lay:'low',hue:'#ff7a3c'},
 music:[[0,'dark'],[2,'none',3],[3,'dark'],[6,'none'],[8,'dark'],[10,'tense'],[16,'tense'],[18,'none'],[20,'soft'],[23,'heart'],[26,'none']]};
 export const L=[
 ['N',"This is my front door. That is not my kitchen.",.4],

@@ -9,7 +9,7 @@ Start on 29 Dec: 1 follower, about 940 views in total. The nightly run tracks bo
 Tested on 3 scripts with noise added (letters misheard, two recognisers): old voice 7.2% / 12.3% in 181 s; slowed and time-stretched to 168 s 11.8% / 16.9%; the same 8% slower 9.3% / 12.8%. So pace matters more than anything else we tried, and stretching the sound afterwards makes it worse. The old way also said some words wrong (banana as "bananer", monster, vegetable).
 ElevenLabs is connected on Ellis's free plan: 10,000 credits a month, 1 credit a letter, a video is about 1,000-1,650 letters, no commercial licence. Don't use it for posted videos unless the guide says he has upgraded.
 
-**Tellers' voices (1 Jan 2027, eight lines each, letters misheard by the better of two recognisers):** all 16 voices tested were 0% wrong clean. With noise like a phone in a room: bf_emma .8%, af_heart 1.1%, am_liam 2.4%, am_fenrir 3.5%, bf_isabella 4.0%, am_eric 4.3%, af_sarah 5.3%, am_puck 5.6%, bm_george 7.4%, af_kore 15%, am_michael 19%, af_aoede 21%; muddy: af_bella 31%, am_echo 32%, am_onyx 39%, af_nicole 41%. So main tellers use the first nine. The slow, low `monster` voice scores 19%: keep his sentences short. Nobody has listened to them by ear except Ellis.
+**Tellers' voices (1 Jan 2027, eight lines each, letters misheard by the better of two recognisers):** all 16 voices tested were 0% wrong clean. With noise like a phone in a room: bf_emma .8%, af_heart 1.1%, am_liam 2.4%, am_fenrir 3.5%, bf_isabella 4.0%, am_eric 4.3%, af_sarah 5.3%, am_puck 5.6%, bm_george 7.4%, af_kore 15%, am_michael 19%, af_aoede 21%; muddy: af_bella 31%, am_echo 32%, am_onyx 39%, af_nicole 41%. Tones (a second voice mixed in, plus pace and pitch) on `benny`: 0% wrong clean and 0-5% with noise for all eight; measured pitch stays 109-160 Hz, a man's range, and a voice-matching model puts every one of his tones closer to men than women. Since 1 Jan the narrator is always a man (Ellis). The slow, low `monster` voice scores 19%: keep his sentences short. Nobody has listened to them by ear except Ellis.
 
 ## Captions (29 Dec 2026)
 - Metricool's 2026 study (2.3M posts, via tikfuel.com and insights.ttsvibes.com): a question in the caption, about 26% more comments; asking for a comment, about 14% more; asking for likes, about 60% fewer likes.
@@ -88,7 +88,8 @@ If the new style still holds people for fewer seconds than those eleven once fiv
 ## Tests running now
 - **The cinema look and tense whole stories (from 31 Dec) against the bright joke lists (29-30 Dec):** seconds watched first, then comments and shares. `"look":"cine"` in log.json. `lock` and `call` are joke-era scripts in the new look; `lost`, `quiet`, `bus`, `name` and `snow` (all made 31 Dec, 117-131 s) are the first five proper ones.
 Give every video a `type` (weakness, forbidden, loophole, missing, counter, except-me, other) and `len` in log.json. Compare only videos that are 3 or more days old, and don't call a winner before each group has 5 videos.
-- **Teller, from 2 Jan:** who tells the story, judged on seconds watched on both apps (Benny against the rest)
+- **Tones, from 1 Jan 19:39:** the same man with his tone changing line by line, against the flat reading before it, judged on seconds watched and on what is left at 20 s
+- **Teller, from 2 Jan:** who tells the story, judged on seconds watched on both apps (`benny` against the other men)
 - **Cover, from 1 Jan 17:39:** a scene from the story instead of Benny on black, judged on profile visits and views after the first day
 - **Opening, from 1 Jan:** `cold` against `rule`, judged on the share still watching at 3 s, then at 10 s
 - **Length, from 1 Jan:** 66-78 s against 90-130 s, judged on how many finish and on total seconds watched
