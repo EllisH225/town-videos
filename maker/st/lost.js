@@ -1,6 +1,6 @@
 // PATTERN for the cinema look: one full story, quiet and tense
 export const meta={look:'cine',title:"In this town, the lost and found has things you haven't lost yet",who:{M:'teach',K:'tom'},nar:[1.1,1.02],tail:.9,
-cover:{t:['IT HAS YOUR','THINGS FIRST'],tag:'THE LOST AND FOUND',who:'kid',face:'wor|wide|o',pose:'stand',rim:0xff3a24},
+cover:{t:['IT HAS YOUR','THINGS FIRST'],tag:'THE LOST AND FOUND',at:[16,'morning',.3],shot:{br:1.4},lay:'low',hue:'#ff5a4a'},
 music:[[0,'dark'],[10,'none',5],[11,'dark'],[13,'tense'],[14,'none',9],[16,'dark'],[18,'tense'],[20,'none'],[21,'tense'],[22,'none',2],[25,'dark'],[29,'none']]};
 export const L=[
 ['N',"In this town, the lost and found has things you haven't lost yet.",.3],
