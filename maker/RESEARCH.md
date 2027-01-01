@@ -9,10 +9,18 @@ Start on 29 Dec: 1 follower, about 940 views in total. The nightly run tracks bo
 Tested on 3 scripts with noise added (letters misheard, two recognisers): old voice 7.2% / 12.3% in 181 s; slowed and time-stretched to 168 s 11.8% / 16.9%; the same 8% slower 9.3% / 12.8%. So pace matters more than anything else we tried, and stretching the sound afterwards makes it worse. The old way also said some words wrong (banana as "bananer", monster, vegetable).
 ElevenLabs is connected on Ellis's free plan: 10,000 credits a month, 1 credit a letter, a video is about 1,000-1,650 letters, no commercial licence. Don't use it for posted videos unless the guide says he has upgraded.
 
+**Tellers' voices (1 Jan 2027, eight lines each, letters misheard by the better of two recognisers):** all 16 voices tested were 0% wrong clean. With noise like a phone in a room: bf_emma .8%, af_heart 1.1%, am_liam 2.4%, am_fenrir 3.5%, bf_isabella 4.0%, am_eric 4.3%, af_sarah 5.3%, am_puck 5.6%, bm_george 7.4%, af_kore 15%, am_michael 19%, af_aoede 21%; muddy: af_bella 31%, am_echo 32%, am_onyx 39%, af_nicole 41%. So main tellers use the first nine. The slow, low `monster` voice scores 19%: keep his sentences short. Nobody has listened to them by ear except Ellis.
+
 ## Captions (29 Dec 2026)
 - Metricool's 2026 study (2.3M posts, via tikfuel.com and insights.ttsvibes.com): a question in the caption, about 26% more comments; asking for a comment, about 14% more; asking for likes, about 60% fewer likes.
 - A smaller study (5,030 videos, thecontentlabs.app) found 150-300 characters best for views, but captions with a question slightly worse (0.96x against 1.08x) and no hashtags slightly better. So questions seem to help comments and may not help views. We test it.
 - Bait for likes, follows or gifts is kept off the For You feed (TikTok community guidelines from 24 Sep 2026, via creatortribune.com, viryze.com).
+
+## 1 Jan 2027, evening (read at 17:40)
+- **Instagram is ahead.** The Dry House: 1,993 views, 73 likes, 3 shares, watched for 67 s. The Visitor 418 views / 44 s, quiet 322 / 42 s, bus 216 / 36 s, lost 175 / 39 s, call 144 / 23 s. Left in the first 3 s: 23% and 24% for the best two, 31-38% for the rest.
+- **TikTok agrees on the winners:** The Dry House 250 views, 24 likes, 27.9 s, 57% still there at 3 s; The Visitor 218 views, 12 likes, 21.3 s. The rest of the new look 50-98 views and 7-21 s. Both winners were also the only two posted on 1 January, so part of it may be the day.
+- What the two share is in the guide, section 3 ("What our best stories do").
+- YouTube: 1 and 0 views. Windsor's trial allows **one YouTube upload a day**, and the count resets at 08:00 London time, so only the 12:39 video gets there.
 
 ## 1 Jan 2027 (read at 02:40)
 - **First five in the cinema look, hours old (50-97 views each):** seconds watched / still there at 3 s: lost 20.7 / 51%, call 18.5 / 49%, bus 13.7 / 38%, key that clicks 13.5 / 31%, quiet minute 6.9 / 38%. All 23 videos: 44% at 3 s. The look by itself has not fixed the opening. Too few views and too young to call.
@@ -80,6 +88,8 @@ If the new style still holds people for fewer seconds than those eleven once fiv
 ## Tests running now
 - **The cinema look and tense whole stories (from 31 Dec) against the bright joke lists (29-30 Dec):** seconds watched first, then comments and shares. `"look":"cine"` in log.json. `lock` and `call` are joke-era scripts in the new look; `lost`, `quiet`, `bus`, `name` and `snow` (all made 31 Dec, 117-131 s) are the first five proper ones.
 Give every video a `type` (weakness, forbidden, loophole, missing, counter, except-me, other) and `len` in log.json. Compare only videos that are 3 or more days old, and don't call a winner before each group has 5 videos.
+- **Teller, from 2 Jan:** who tells the story, judged on seconds watched on both apps (Benny against the rest)
+- **Cover, from 1 Jan 17:39:** a scene from the story instead of Benny on black, judged on profile visits and views after the first day
 - **Opening, from 1 Jan:** `cold` against `rule`, judged on the share still watching at 3 s, then at 10 s
 - **Length, from 1 Jan:** 66-78 s against 90-130 s, judged on how many finish and on total seconds watched
 - Older length test: about 62-68 s against about 80-95 s (the twelve Ellis posted himself on 29 Dec ran 62-102 s; the midnight one, 26 s, was the only short one)

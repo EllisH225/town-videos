@@ -1,6 +1,6 @@
 // Every staircase has thirteen steps. Ours has fourteen
-export const meta={look:'cine',title:"Every staircase has thirteen steps. Last night, ours had fourteen",who:{G:'gran'},nar:[1.1,1.02],tail:1,
-cover:{t:['ONE STEP','TOO MANY'],tag:'THE FOURTEENTH STEP',who:'kid',face:'wor|up|o',pose:'stand',rim:0xffc23a},
+export const meta={look:'cine',title:"Every staircase has thirteen steps. Last night, ours had fourteen",who:{G:'gran'},narr:'benny2',nar:[1.1,1.02],tail:1,
+cover:{t:['ONE STEP','TOO MANY'],tag:'THE FOURTEENTH STEP',at:24,shot:{br:1.9,amb:1.5},lay:'tilt',hue:'#ffc23a',tc:'#7a2b1c'},
 music:[[0,'dark'],[2,'none',13],[3,'dark'],[6,'tense'],[9,'tense'],[11,'none'],[14,'heart'],[17,'dark'],[18,'none']]};
 export const L=[
 ['N',"In this town, every staircase has thirteen steps. {.2} Last night, ours had fourteen.",.4],

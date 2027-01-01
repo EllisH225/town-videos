@@ -1,6 +1,6 @@
 // The last night of the month: one mirror nobody covered
 export const meta={look:'cine',title:"My reflection shook its head at me",who:{},nar:[1.1,1.02],tail:1,
-cover:{t:['HE SAID NO.','I DIDN\'T MOVE'],tag:'THE UNCOVERED MIRROR',who:'kid2',face:'wor|wide|flat',pose:'stand',rim:0x38c8c0,o:{hy:.22}},
+cover:{t:['HE SAID NO.','I DIDN\'T MOVE'],tag:'THE UNCOVERED MIRROR',at:18,shot:{br:1.5,sat:1.1},lay:'split',hue:'#7df5e6',tc:'#0e6f78'},
 music:[[0,'dark'],[1,'none'],[2,'dark'],[6,'none',4],[7,'dark'],[10,'tense'],[14,'none'],[16,'soft'],[18,'none']]};
 export const L=[
 ['N',"My reflection just shook its head at me.",.4],

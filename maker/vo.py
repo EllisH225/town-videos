@@ -37,6 +37,9 @@ def say(text,vo,sp,pi,lg):
         if best[2]==0 and best[0]<.12:break
     return best[1],best[2],best[3],unk
 VO={'M':('af_sarah',1.0,1.0,'en-us'),'D':('am_onyx',1.05,1.0,'en-us'),'G':('bf_emma',.95,.96,'en-gb'),'K':('am_puck',1.1,1.24,'en-us'),'P':('af_bella',1.08,1.16,'en-us'),'B':('bm_george',1.15,1.0,'en-gb'),'Y':('am_michael',1.0,.92,'en-us')}
+# Who is telling the story: meta.narr picks one. (voice, speed, pitch, accent). Tested 1 Jan 2027, see RESEARCH.md.
+NARR={'benny':('am_fenrir',1.1,1.02,'en-us'),'benny2':('am_liam',1.08,1.04,'en-us'),'leo':('am_puck',1.1,1.12,'en-us'),'maya':('af_sarah',1.06,1.08,'en-us'),'junie':('af_heart',1.06,1.16,'en-us'),'mom':('af_heart',1.05,1.0,'en-us'),
+ 'teach':('bf_isabella',1.04,1.0,'en-gb'),'gran':('bf_emma',1.0,.94,'en-gb'),'dad':('am_eric',1.04,.94,'en-us'),'driver':('am_michael',1.0,.95,'en-us'),'mayor':('bm_george',1.06,.98,'en-gb'),'monster':('am_eric',.98,.84,'en-us')}
 NUM=dict(zip('zero one two three four five six seven eight nine ten eleven twelve'.split(),map(str,range(13))))
 def nm(w):w=re.sub(r"[^\w']",'',w.lower());return NUM.get(w,w)
 def align(a,words):
@@ -59,7 +62,9 @@ def align(a,words):
         i+=1
     return s,miss,r.text
 for n in sys.argv[1:]:
-    ST=json.loads(subprocess.check_output(['node','-e',f"import('./st/{n}.js').then(m=>console.log(JSON.stringify({{L:m.L,meta:m.meta,sfx:m.sfx||[]}})))"]));sp0,pi0=ST['meta'].get('nar',[1.14,1.1]);V={**VO,'N':('am_fenrir',sp0,pi0,'en-us')}
+    ST=json.loads(subprocess.check_output(['node','-e',f"import('./st/{n}.js').then(m=>console.log(JSON.stringify({{L:m.L,meta:m.meta,sfx:m.sfx||[]}})))"]));sp0,pi0=ST['meta'].get('nar',[1.14,1.1]);V={**VO,'N':NARR[ST['meta']['narr']] if ST['meta'].get('narr') else ('am_fenrir',sp0,pi0,'en-us')}
+    for k in 'KPMDGBY':
+        if V[k][0]==V['N'][0] and k in {r[0] for r in ST['L']}:V[k]={'K':('am_liam',1.1,1.2,'en-us'),'P':('af_sarah',1.08,1.18,'en-us'),'M':('af_sarah',1.0,1.0,'en-us'),'D':('am_michael',1.0,.96,'en-us'),'G':('bf_isabella',.95,.92,'en-gb'),'B':('bm_lewis',1.05,.96,'en-gb'),'Y':('am_onyx',1.05,1.0,'en-us')}[k] # nobody in a story sounds like its teller
     t=.1;tl=[];buf=[];bad=[];ODD=[]
     for i,row in enumerate(ST['L']):
         v,tx=row[0],row[1];gap=row[2] if len(row)>2 else .16;vo,sp,pi,lg=V[v];pa={};W=[]

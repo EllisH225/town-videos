@@ -49,7 +49,12 @@ One dry, funny line per story at most, said straight.
 - Keep signs out of the caption band (the middle of the caption is two thirds of the way down).
 - **Look at the sheet for black shots.** If you can't tell in half a second what a shot shows, light it or reframe it.
 
-**The cover.** `cover:{t:['IT HAS YOUR','THINGS FIRST'],tag:'THE LOST AND FOUND',face:'wor|wide|o',rim:0xff3a24}` in `meta` draws the first two frames as a cover card, so TikTok shows it on the profile. Line one white, line two yellow, 2-3 short words each, a threat or an order. `rim` is the colour of the light behind him; change it from video to video. `who` can be another character.
+**The cover (rewritten 1 Jan 2027: Ellis said they all looked the same).** A cover is a real moment of THIS story with words on it, never a portrait of Benny on black. In `meta`: `cover:{t:['IT WAS AT','THE WINDOW'],tag:'THE WRONG DOOR',at:66.5,shot:{br:1.5},lay:'low',hue:'#ff7a3c',tc:'#0b7a2c'}`.
+- `at` = the second of the video to draw (no caption on it). `shot` changes that shot for the cover only: `br` brighter (1.3-1.9 for dark scenes), `cam`, `rim`, `fn`. Choose the strangest thing you can see, big and simple: eyes at a window, a glowing button, an endless staircase, two sets of footprints.
+- `lay` = where the words go: `top`, `low`, `split` (first line above, second below), `tilt` (tilted, second line on a colour block), `stack` (one word a line down the left; `z` size, `w` width, `hi` = which word is coloured). `hue` = colour of the second line, `tc` = label colour.
+- **No two of the last six covers may share the same layout and colour, or the same main subject, and Benny's face is the subject of at most one in four.** Before queueing, put the new cover next to the last eight (`ffmpeg -frames:v 1` from each waiting file, older ones from `st/*.js`) and look at them together at thumbnail size. If you could mix two up, change one.
+- Keep faces and the thing itself clear of the words, and everything important between y 240 and 1680: the profile grids cut off the rest.
+- New cover on a finished video: change `cover` in `st/NAME.js`, then `python3 recover.py NAME FILE.mp4` (redraws two frames, leaves the rest as it was).
 
 **Sound:** `music` `'dark'` (a hum and one far note), `'tense'` (adds a slow pulse), `'none'` just before the worst moment and for the last line. Small real sounds: `steps`, `click`, `tick`, `door`, `wind`, `breath`, `heart`. `nar:[1.1,1.02]`, natural and calm.
 
@@ -59,11 +64,22 @@ One dry, funny line per story at most, said straight.
 
 **Scary for a 10-year-old, never cruel:** waiting, rules, empty places, things slightly wrong. Nobody is shown dying or being hurt, no blood, no weapons, no hunting or shooting people, no grown-up harming a child, nothing dangerous to copy. It ends with someone safe, even if something is still out there.
 
+**What our best stories do (1 Jan 2027, The Dry House: 1,993 Instagram views, watched for 67 of 130 s).** Check every script against these before voicing it:
+1. **It is about us by the second sentence.** "It snows on every house except one. This winter, it's our house." / "Nobody ever forgets anything. Except me." The weaker ones opened on a rule about nobody ("nobody makes a sound", "a stop where nobody gets on").
+2. **Somebody might be lost, not something.** Dad four days late. A man nobody remembers. Write down the person and what they could lose before you write line one.
+3. **No explaining between seconds 5 and 20.** `quiet` fell from 24% to 8% of viewers exactly while it said "You have to understand. Everybody stops. Cars stop..." Show how the rule works through something that happens to the teller. Every sentence there is a new event or makes it worse.
+4. **The middle changes what the rule means.** "The snow only falls where somebody is still waiting. And we had stopped." Put that line at 40-55%. Until then the viewer has the wrong idea about it.
+5. **The teller does one small, brave, kind thing** you can see: a lamp in a window, a yellow note, a scream out of a window. Never a fight, never luck.
+6. **The last line is under eight words, sends you back to the start, and is not explained.** "There were two sets." "You kept my bear."
+7. **One joke in every story,** dry and early, so the sad part lands. ("I don't have a dog.")
+Read it out loud. Cut every line that only repeats the picture. If you can swap the town for any other place and nothing changes, it isn't finished.
+**`maker/scripts.json` holds finished scripts: use them first, word for word,** best first, and set `used` to true. Add any really good new ones there when there is time left over.
+
 **Every story needs** one emotional core you can say in five words, one small clue in the first ten seconds that pays off at the end, and one thing left unsaid that people will argue about in the comments.
 
-**Ideas** come from `maker/ideas.json` (set `used` to true when you take one) or from something better you think of. They are seeds: rewrite them, and drop any that has since been done by somebody else.
+**Ideas** come from `maker/scripts.json` (finished scripts) first, then `maker/ideas.json` (set `used` to true when you take one) or from something better you think of. They are seeds: rewrite them, and drop any that has since been done by somebody else.
 
-**The hero is the same every time: Benny**, the kid in the red hat (`kid`), telling the story as "I". His people: Grandma (knows more than she says, secretly the coolest person in town), Leo (best friend), Mom, the teacher, and the mayor (always guilty of something). The sheep turns up wherever it shouldn't.
+**A different person tells each story (1 Jan 2027: Ellis asked for different voices on different videos).** Set `narr:'gran'` in `meta`; it picks the voice, and nobody else in that story gets the same one. The teller is the "I" of the story, and it has to be a story only they could tell: `benny` and `benny2` (two voices for Benny), `leo` (best friend, funny, a bit of a liar), `maya`, `junie` (Benny's little sister, six), `mom`, `dad` (drives a truck), `gran`, `teach`, `driver` (the bus), `mayor`, `monster` (slow and gentle). Never the same teller twice running, and Benny tells at most two of five. It is still one town: people turn up in each other's stories. Put `"narr"` in log.json so the numbers can be compared.
 
 **Our own running joke (at most once a day now, and only where it is funny in a tense moment):** "Nope, nope, nope." said by whoever has just understood what is about to happen, while leaving. The boat is the other one: things in this town are always losing a boat.
 

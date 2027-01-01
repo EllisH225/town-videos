@@ -1,6 +1,6 @@
 // The last traffic light has been red for fifty years
-export const meta={look:'cine',title:"The last traffic light has been red for fifty years",who:{D:'mayor',K:'kid2'},nar:[1.1,1.02],tail:1,
-cover:{t:['NOBODY GOES','PAST THE LIGHT'],tag:'THE LAST LIGHT',who:'kid',face:'wor|up|flat',pose:'stand',rim:0x28ff6a,key:[-.6,.8,0xb8ffd0,1.0,.6]},
+export const meta={look:'cine',title:"The last traffic light has been red for fifty years",who:{D:'mayor',K:'kid2'},narr:'leo',nar:[1.1,1.02],tail:1,
+cover:{t:['NOBODY GOES','PAST THE LIGHT'],tag:'THE LAST LIGHT',at:84,shot:{br:1.15},lay:'low',hue:'#ffcf3a',tc:'#0b7a2c'},
 music:[[0,'dark'],[1,'none'],[2,'dark'],[7,'none'],[9,'dark'],[11,'tense'],[13,'none'],[14,'dark'],[17,'none'],[18,'tense'],[22,'none'],[23,'soft'],[26,'dark'],[27,'none']]};
 export const L=[
 ['N',"In this town, the last traffic light has been red for fifty years. {.2} Last night, it turned green.",.35],
