@@ -30,6 +30,7 @@ const H={s:'home',e:'inN',amb:1.6,key:[-.7,.9,0xffe2b8,1.05,.8]},HD={...H,amb:1.
 // Benny with the lamp on step i, going up (yaw PI) ; seen from above him
 const climb=(u,t,i,f,o={})=>{const a=floor(i),k=i-a,[y0,z0]=stY(a),[y1,z1]=stY(a+1),y=mix(y0,y1,Math.min(1,k*1.6)),z=mix(z0,z1,k);place('kid',[0,z,o.p||'walk',f,{yaw:PI,y,bf:1.45,bo:-.05,...o}],u,t);lamp(.52,y+1.28,z-.92,1,{k:.5});return[y,z]};
 const above=(i,a=3.5,b=3.1)=>{const[y,z]=stY(i);return[[.7,y+3.1,z-a-1.6],[.5,y+2.9,z-b-1.4],[0,y+1.5,z],44]};
+const near=i=>{const[y,z]=stY(i);return[[.6,y+4.0,z-3.5],[.4,y+3.8,z-3.1],[0,y+1.35,z],46]};
 const lf=i=>{const[y,z]=stY(i);return[.5,y+2.1,z-1.7,0xffb060,10]};
 const little=(L,op=0)=>door(-.75,L[0],L[1]-3.4,op,{c:0xd8a428,v:0xffdf9a,k:.66});
 const sleepers=(u,t,eyes)=>{put('sheet',0,.42,1.1,{rx:-PI/2,k:.62});place('kid',[-.55,2.3,'lie',eyes,{y:.3,nohat:1}],u,t);place('maya',[.75,2.3,'lie','neu|shut|flat',{y:.3}],u,t)};
@@ -57,7 +58,7 @@ return[
 [[8,0],Sx(26,null,[[.3,.8,6.4],[.2,1.2,4.8],[0,8,-11],54],{amb:1.9,fl:[0,12.5,-13,0xffc060,150]})],
 [[8,'So'],{...HD,fn:(u,t,d)=>{put('chair',1.6,0,-.2,{ry:-.3});place('gran',[1.6,-.1,'sit','neu|shut|flat',{y:.62,yaw:-.3,hz:.2}],u,t);place('kid',[-.9,2.2+u*.5,'walk','neu|sideR|flat',{hy:.3}],u,t);return pcam([-.1,2.2,8.6],[-.1,2.1,8.2],[.1,1.6,.6],44)(u,t,d)}}],
 [[8,'took'],{...HD,amb:1.1,fn:(u,t)=>{place('kid',[0,1.2,'stand','wor|open|flat',{bf:1.5,bo:-.35,hx:.05}],u,t);lamp(-.42,1.05,2.25,u>.45,{k:.62})},fl:(u)=>[-.4,2.0,2.9,0xffb060,u>.45?6:0],cam:['cu','kid',{d:5.2,ly:2.2,h:.1,a:.1}]}],
-[[9,0],Sx(26,(u,t)=>climb(u,t,12+u*.9,'wor|up|flat'),above(13),{amb:1.2,fl:lf(13)})],
+[[9,0],Sx(26,(u,t)=>climb(u,t,11.6+u*.8,'wor|up|flat'),near(12.9|0),{amb:1.2,fl:lf(13)})],
 [[9,4],Sx(26,(u,t)=>climb(u,t,18.6+u*1.3,'wor|open|flat'),()=>{const[y,z]=stY(20);return[[1.2,y-1.2,z+6.6],[1.0,y-.4,z+5.8],[0,y+2.2,z-1],46]},{amb:1.25,fl:lf(20)})],
 [[9,'warmer',-.4],Sx(26,(u,t)=>climb(u,t,20.5+u*.9,'neu|up|flat',{hx:-.05}),above(21.4,2.2,1.9),{amb:1.2,fl:lf(21)})],
 [[9,9],Sx(26,(u,t)=>{const[y,z]=climb(u,t,23.6+u*.9,'wor|open|flat');},()=>{const[y,z]=stY(24);return[[-1.3,y+1.6,z+5.2],[-1.2,y+1.6,z+4.4],[.1,y+1.9,z-1],44]},{amb:1.25,fl:lf(25)})],
@@ -70,7 +71,7 @@ return[
 [[12,"That's"],Sx(26,(u,t,d,L)=>{place('kid',[0,L[1]-1.2,'stand',u>.5?'one|side|flat':'neu|open|flat',{y:L[0]}],u,t)},L=>[[-.15,L[0]+2.1,L[1]-1.2+3.5],[-.1,L[0]+2.05,L[1]-1.2+3.2],[0,L[0]+1.95,L[1]-1.2],40],{key:[-.4,.1,0xffd08a,1.1,.7]})],
 [[13,0],Sx(26,(u,t,d,L)=>{little(L,1.7*S(u,.1,1.1));place('kid',[.75,L[1]-1.5,'stand','wor|open|flat',{y:L[0],yaw:PI+.35}],u,t)},L=>[[1.0,L[0]+2.3,L[1]+2.4],[.8,L[0]+2.1,L[1]+1.6],[-.4,L[0]+1.5,L[1]-3],42],{amb:1.5,fl:[-.6,stY(26)[0]+1.6,stY(26)[1]-2.4,0xffd080,20]})],
 [[13,'there'],Sx(26,(u,t,d,L)=>{place('kid',[0,L[1]-1.2,'stand',u>.8?'up|open|o':'wor|wide|flat',{y:L[0]}],u,t)},L=>[[.1,L[0]+2.0,L[1]-1.2+3.4],[.05,L[0]+2.0,L[1]-1.2+3.0],[0,L[0]+1.95,L[1]-1.2],40],{key:[-.2,-.1,0xffd890,1.5,.7]})],
-[[13,'Just'],{s:'nurs',e:'in',amb:1.5,key:[-.6,.9,0xffe2b0,1.1,.9],fn:(u,t,d)=>{put('crib',-.35,0,-1.9,{k:1.05,ry:.15});return pcam([.3,2.4,7.4],[.2,2.3,6.6],[.1,1.7,-3],46)(u,t,d)}}],
+[[13,'Just'],{s:'nurs',e:'in',amb:2.6,key:[-.6,.9,0xffe2b0,1.1,.9],fn:(u,t,d)=>{put('crib',-.35,0,-1.9,{k:1.05,ry:.15});return pcam([.3,2.4,7.4],[.2,2.3,6.6],[.1,1.7,-3],46)(u,t,d)}}],
 [[13,'window'],{s:'nurs',e:'in',wn:1,amb:1.5,key:[.6,.7,0xbcd0ff,1.0,.7],fn:(u,t,d)=>pcam([.6,2.8,1.4],[.9,2.9,.6],[1.7,3.1,-3.8],38)(u,t,d)}],
 [[13,16],{s:'nurs',e:'in',amb:1.4,key:[-.5,1.1,0xffe2b0,1.3,.6],fn:(u,t,d)=>{put('crib',0,0,-1.6,{k:1.1,ry:.2});return pcam([1.0,3.0,3.6],[.6,2.7,2.5],[0,1.1,-1.6],40)(u,t,d)}}],
 [[14,0],Sx(26,(u,t)=>{const i=17-u*6.5,a=floor(i),k=i-a,[y0,z0]=stY(a),[y1,z1]=stY(a+1);place('kid',[0,mix(z0,z1,k),'run','up|open|o',{y:mix(y0,y1,k)}],u,t)},[[.5,2.8,6.6],[.4,2.6,6.9],[0,3.4,-2],50],{amb:1.9,sh:.02})],
@@ -79,7 +80,7 @@ return[
 [[15,'She',1.5],{...H,fn:(u,t,d)=>{const k=S(u,0,.5);place('mom',[.5-.05*k,.2,'hug','neu|shut|smile',{yaw:-.6}],u,t);place('kid',[-.55+.15*k,.8,'hug','neu|shut|smile',{yaw:.9}],u,t);return pcam([.1,2.1,7.4],[0,2.1,6.9],[0,1.85,.3],42)(u,t,d)}}],
 [[16,0],{...H,fn:(u,t)=>place('gran',[0,.9,'stand',u>.5?'neu|up|smile':'neu|open|smile',{hx:-.08*S(u,.4,.9)}],u,t),cam:['cu','gran',{d:4.8,ly:2.45,a:-.1}]}],
 [[16,'making',-.25],{s:'nurs',e:'in',amb:1.6,key:[-.6,.9,0xffe2b0,1.15,.9],fn:(u,t,d)=>{put('crib',-.2,0,-2.2,{k:1.05,ry:.1});place('mom',[1.5,-.9,'stand','neu|down|smile',{yaw:-.6}],u,t);place('kid',[-1.6,-.8,'stand','neu|open|smile',{yaw:.5}],u,t);place('maya',[-1.0,-3.1,'stand','up|down|grin',{yaw:.3}],u,t);return pcam([.3,2.7,7.6],[.2,2.6,6.8],[0,1.6,-1.6],42)(u,t,d)}}],
-[[17,0],Sx(26,(u,t)=>climb(u,t,24+u*.9,'neu|open|smile'),above(25),{amb:1.4,fl:lf(25)})],
+[[17,0],Sx(26,(u,t)=>climb(u,t,24+u*.9,'neu|open|smile'),near(25),{amb:1.4,fl:lf(25)})],
 [[17,'say'],{s:'nurs',e:'inN',wn:1,amb:1.7,key:[-.6,.9,0xffdca8,1.0,.9],fn:(u,t,d)=>{put('crib',.4,0,-1.9,{k:1.05,ry:-.1});place('kid',[-1.2,-1.3,'stand','neu|down|smile',{yaw:.9,hx:.15,bf:2.6,bo:.2+.2*sin(t*9)}],u,t);return pcam([.5,2.4,5.6],[.4,2.3,5.0],[-.2,1.5,-1.7],42)(u,t,d)}}],
 [[17,'next'],Sx(26,(u,t,d,L)=>{place('kid',[-.5,L[1]-1.6,'stand',u>.7?'wor|wide|flat':'neu|open|flat',{y:L[0],yaw:.0,hy:.0+.5*S(u,.35,.8)}],u,t)},L=>[[-.3,L[0]+2.1,L[1]-1.6+3.7],[-.35,L[0]+2.05,L[1]-1.6+3.2],[-.5,L[0]+1.95,L[1]-1.6],40],{amb:1.6})],
 [[17,'there'],Sx(26,(u,t,d,L)=>{X.door(-1.5,L[0],L[1]-3.4,0,{c:0xd8a428,v:0xffdf9a,k:.5});place('kid',[-.1,L[1]-.6,'stand','wor|up|flat',{y:L[0],yaw:PI,hx:-.25}],u,t)},L=>[[.9,L[0]+1.5,L[1]+6.2],[.6,L[0]+1.6,L[1]+5.6],[0,L[0]+2.6,L[1]-3],48],{big:1,amb:2.2,fl:[-.6,stY(26)[0]+2.6,stY(26)[1]-1.0,0xffb060,26]})],

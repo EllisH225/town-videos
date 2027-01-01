@@ -60,7 +60,7 @@ return[
 [[4,'name'],AR((u,t)=>{abox(0,1.05,-1.0,{t:'JUNE 4'});place('kid',[0,0,'stand','neu|open|flat'],u,t)},[[0,0,0],[0,0,0],[0,0,0],40],{x:{s:'void',fn:(u,t,d)=>{abox(0,0,0,{t:'MR\nBELL'});return pcam(...LB)(u,t,d)},key:[-.6,.9,0xffdca0,1.0,.7]}})],
 [[5,0],BX({t:'MISS\nCLARK'},null,LB)],
 [[5,'The'],BX({t:'MAYOR'},null,LB)],
-[[5,3],BX({t:'BREAD\nLADY'},null,LB)],
+[[5,4],BX({t:'BREAD\nLADY'},null,LB)],
 [[6,0],BX((u,t)=>({t:'ROSE',lid:.1+.015*sin(t*31),glow:.35}),null,[[1.1,2.5,6.0],[.8,2.2,5.3],[0,.2,0],40],{sh:.015})],
 [[6,'I'],AR((u,t)=>{place('kid',[0,1.4,'stand',u>.5?'neu|down|flat':'wor|side|flat',{hx:.2*S(u,.4,.8),af:1.1*S(u,.3,.8),bf:1.1*S(u,.3,.8)}],u,t)},[[.2,2.3,6.3],[.1,2.25,5.7],[0,1.85,1.4],40],{key:[-.1,-.1,0xffd488,1.1,.7]})],
 [[7,0],BX((u,t)=>({t:'ROSE',nolid:1,fc:0x46584a}),(u,t)=>{const q=S(u,1.4,4.5);put('car',-.25,.08,-.35-.15*q,{k:.15,ry:PI-.25});place('maya',[.5,.25,'wave','wor|open|flat',{y:.08,k:.3,yaw:-2.4}],u,t);for(let i=0;i<70;i++){const k=(t*1.3+rnd(i))%1;pt((rnd(i+1)-.5)*2,1.5-k*1.4,(rnd(i+2)-.5)*1.5,1,'#9fb8cc',0,.012,.1,.012)}},[[.5,5.2,3.0],[.3,4.2,2.1],[0,.1,.1],38],{amb:2.6,key:[-.5,1.6,0xd8e4f0,1.2,.6]})],
