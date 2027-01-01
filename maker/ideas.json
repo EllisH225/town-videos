@@ -51,7 +51,7 @@
   "type": "forbidden",
   "rule": "You never count the stairs at school.",
   "turn": "There's one more every day, and it's the one with my name on it.",
-  "used": false
+  "used": true
  },
  {
   "type": "forbidden",
@@ -213,7 +213,7 @@
   "type": "cine",
   "rule": "Our stairs have thirteen steps. Everybody counts them out loud. Last night there were fourteen.",
   "turn": "Somebody has been standing on them, very still, waiting for one person to say goodnight.",
-  "used": false
+  "used": true
  },
  {
   "type": "cine",
@@ -237,7 +237,7 @@
   "type": "cine",
   "rule": "Every mirror in town is covered on the last night of the month. Nobody covered ours.",
   "turn": "The reflection isn't trying to get out. It's holding the door shut.",
-  "used": false
+  "used": true
  },
  {
   "type": "cine",
@@ -255,18 +255,36 @@
   "type": "cine",
   "rule": "The elevator in the library has a button with no number. Everybody says it's broken. Today it was already lit.",
   "turn": "It goes to the floor where the town keeps the days nobody wanted to remember. Benny's is a good one.",
-  "used": false
+  "used": true
  },
  {
   "type": "cine",
   "rule": "Every night one house swaps its front door with another. You have to check whose home you're walking into.",
   "turn": "Benny's door opens into Grandma's kitchen, sixty years ago, and she has been waiting for a boy in a red hat.",
-  "used": false
+  "used": true
  },
  {
   "type": "weakness",
   "rule": "Everybody in town can hold their breath for an hour. I can do nine seconds.",
   "turn": "The thing that comes with the frost follows people who don't breathe out. Nine seconds saves everyone.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "The ferry leaves at six every night with nobody on it. Tonight, my name was on the passenger list.",
+  "turn": "It isn't a list of who is leaving. It's a list of who somebody on the other side still misses.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "In this town, you never pick up a glove off the ground. I picked one up, and it was warm.",
+  "turn": "Somebody was holding on to it from the other side of a very cold night, and nobody had ever held on back.",
+  "used": false
+ },
+ {
+  "type": "cine",
+  "rule": "The weather man has never been wrong. Tonight he looked into the camera and said, Benny, stay inside.",
+  "turn": "He has been making the weather, and there is one thing he can't stop on his own.",
   "used": false
  }
 ]

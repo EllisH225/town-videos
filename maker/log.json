@@ -236,5 +236,65 @@
   "twist": "Benny puts the lamp back in the window; footprints with no owner; Dad comes home, but there are two sets of prints",
   "type": "except-me",
   "len": 130
+ },
+ {
+  "date": "2027-01-01",
+  "cap": "q",
+  "look": "cine",
+  "hook": "cold",
+  "name": "mirr",
+  "title": "My reflection shook its head at me. Then it wrote one word",
+  "premise": "mirrors are covered on the last night of the month; Benny's reflection shakes its head and writes DOOR backwards",
+  "twist": "he was never trying to get out, he was holding the door; Benny pushes his own door to help; then he looks at Benny's door",
+  "type": "forbidden",
+  "len": 80
+ },
+ {
+  "date": "2027-01-01",
+  "cap": "q",
+  "look": "cine",
+  "hook": "cold",
+  "name": "wrong",
+  "title": "I walked into the wrong kitchen, and a girl said I was late",
+  "premise": "one front door a night opens into the wrong house: a 1966 kitchen and a girl who says he is late; out before the kettle boils",
+  "twist": "the girl is Grandma; he leaves her his hat and she gives it back 60 years old; 'Benny. Did you shut the door?'",
+  "type": "missing",
+  "len": 113
+ },
+ {
+  "date": "2027-01-01",
+  "cap": "noq",
+  "look": "cine",
+  "hook": "rule",
+  "name": "step",
+  "title": "Every staircase has thirteen steps. Last night, ours had fourteen",
+  "premise": "13 steps on every staircase, ours grows every night; nobody goes up to look",
+  "twist": "a small yellow door and a crib: Mom is having a baby and the house knew first; then a second, much bigger door",
+  "type": "counter",
+  "len": 87
+ },
+ {
+  "date": "2027-01-01",
+  "cap": "q",
+  "look": "cine",
+  "hook": "cold",
+  "name": "elev",
+  "title": "The library elevator has one button with no number",
+  "premise": "an unnumbered button goes to the floor where the town keeps the days nobody wants to remember",
+  "twist": "Benny opens his: the last day with Grandpa was a good day; the whole town comes for theirs; a new box with his name, dated tomorrow",
+  "type": "forbidden",
+  "len": 130
+ },
+ {
+  "date": "2027-01-01",
+  "cap": "q",
+  "look": "cine",
+  "hook": "rule",
+  "name": "green",
+  "title": "The last traffic light was red for fifty years. Then it turned green",
+  "premise": "the last traffic light has been red for 50 years and turns green with only Benny there",
+  "twist": "the other side has a town just like ours, also waiting; Benny goes first and they shake hands; then another light further on turns green",
+  "type": "forbidden",
+  "len": 135
  }
 ]

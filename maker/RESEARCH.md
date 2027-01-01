@@ -14,6 +14,13 @@ ElevenLabs is connected on Ellis's free plan: 10,000 credits a month, 1 credit a
 - A smaller study (5,030 videos, thecontentlabs.app) found 150-300 characters best for views, but captions with a question slightly worse (0.96x against 1.08x) and no hashtags slightly better. So questions seem to help comments and may not help views. We test it.
 - Bait for likes, follows or gifts is kept off the For You feed (TikTok community guidelines from 24 Sep 2026, via creatortribune.com, viryze.com).
 
+## 1 Jan 2027 (read at 02:40)
+- **First five in the cinema look, hours old (50-97 views each):** seconds watched / still there at 3 s: lost 20.7 / 51%, call 18.5 / 49%, bus 13.7 / 38%, key that clicks 13.5 / 31%, quiet minute 6.9 / 38%. All 23 videos: 44% at 3 s. The look by itself has not fixed the opening. Too few views and too young to call.
+- The two that held best put the strange thing in Benny's hands by second 4 (his hat, his phone). `quiet` went from 13% at 10 s to 3% at 20 s: that stretch explains how the town behaves. So no explaining between 8 and 20 s; the problem has to grow there.
+- **Instagram is a different crowd:** the same four videos got 138-171 views each and were watched for 22-41 s; 31-38% left in the first 3 seconds. `quiet`, the worst on TikTok, is the best there (40.7 s). Don't drop a kind of story on TikTok's numbers alone.
+- YouTube could not be read: Windsor's daily YouTube quota was used up. The queue shows only `lost` as sent to YouTube; call, quiet and bus went to TikTok and Instagram only.
+- Trends: the "in this town" group and "the monster dances first" are both marked fading (virlo.ai, 28 Dec). In the 2,600-video group (virlo.ai, 3 Dec) the biggest hooks have a limit you can count or a thing you must never do (7.6M-9.9M views). No new format found that fits us.
+
 ## 31 Dec 2026
 - **The copy version is dying.** virlo.ai now marks its "in this town roblox story" group as fading and archived (28 Dec): 2 creators in the last 7 days against 85 the week before, top video about 130-200K. Keep the opening words, put the weight on our own town and characters.
 - TikTok's own 2027 forecast (tubefilter.com, 10 Dec) backs long sagas with their own lore. Fits Benny's town. Let small things return (the brass pipe, the empty stop, Pip in the laundry basket) without needing Part 1.

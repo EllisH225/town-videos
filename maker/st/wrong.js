@@ -1,0 +1,112 @@
+// The front door that opened into the wrong kitchen
+export const meta={look:'cine',title:"One front door a night opens into the wrong house",who:{G:'gran',P:'gg'},nar:[1.1,1.02],tail:1.1,
+cover:{t:['THAT IS NOT','MY KITCHEN'],tag:'THE WRONG DOOR',who:'kid',face:'wor|wide|flat',pose:'stand',rim:0xff8a2a},
+music:[[0,'dark'],[2,'none',3],[3,'dark'],[6,'none'],[8,'dark'],[10,'tense'],[16,'tense'],[18,'none'],[20,'soft'],[23,'heart'],[26,'none']]};
+export const L=[
+['N',"This is my front door. That is not my kitchen.",.4],
+['N',"In this town, every night, one front door opens into the wrong house. {.2} You always look before you step in.",.3],
+['N',"I didn't look. {.3} And it shut behind me.",.45],
+['N',"It was warm in there. {.15} Everything was old. {.25} But all the old things were brand new.",.35],
+['N',"There was a radio the size of a dog. {.15} The calendar on the wall said nineteen sixty six.",.35],
+['N',"And there was a girl at the table, about my age. {.2} She didn't scream. {.2} She looked at my hat.",.35],
+['P',"You're late.",.5],
+['N',"She said her grandma told her to wait. {.15} One night, a boy in a red hat comes in by the wrong door. {.25} And you have to get him out before the kettle boils.",.35],
+['N',"I asked her what happens when it boils. {.3} She didn't answer. She just looked at the kettle.",.4],
+['N',"It was already starting to hum.",.4],
+['N',"I ran back to the front door. {.2} Behind it, there was a brick wall.",.35],
+['N',"The lights got low. {.25} And outside, something was walking around the house. {.25} It was trying the windows. One by one.",.4],
+['P',"There's one more door. But you have to leave something behind.",.35],
+['N',"I looked in my pockets. {.2} I had half a cookie, and a library card. {.25} The little door didn't want those.",.4],
+['N',"The kettle got louder. {.25} The last window moved.",.35],
+['N',"So I took off my hat, and I put it on her head. {.2} It was too big for her.",.35],
+['N',"I said, come with me. {.25} She shook her head.",.25],
+['P',"Somebody has to hold the door.",.4],
+['N',"And the kettle screamed.",.9],
+['N',"I fell onto a kitchen floor. {.3} My kitchen. {.25} And my grandma was at the stove. She was pouring the tea.",.4],
+['G',"You took your time.",.5],
+['N',"She opened the bottom drawer, and she took out a hat. {.2} It was red, and it was very, very old. {.25} It had the same little rip on the side.",.45],
+['N',"I asked her if she was scared that night.",.35],
+['G',"Only until you came.",.5],
+['N',"So I put on my hat, and we drank our tea. {.2} It was the best tea I ever had.",.4],
+['N',"Then she looked over my shoulder. {.3} And she put her cup down, very slowly.",.5],
+['G',"Benny. {.3} Did you shut the door?",1.5]];
+export const sfx=[[0,0,'creak',.6],[0,7,'boom',.4],[1,8,'door',.35],[2,7,'door',.7],[4,4,'buzz',.12],[5,-1,'heart',.4],[7,-1,'bubble',.25],[9,2,'bubble',.35],[9,5,'kettle',.1],[10,1,'runs',.5],[10,7,'door',.45],[10,11,'boom',.5],[11,3,'click',.5],[11,'walking','steps',.45],[11,'windows','scratch',.25],[11,-1,'thud',.45],[13,4,'steps',.15],[14,3,'kettle',.22],[14,-1,'scratch',.35],[15,4,'whoosh',.3],[15,-1,'heart',.5],[18,2,'kettle',.6],[18,2,'boom',.5,.1],[18,3,'door',.7,.5],[19,1,'thud',.6],[19,-1,'water',.35],[21,2,'creak',.3],[21,8,'thud',.2],[21,-1,'heart',.35],[24,9,'click',.3],[25,4,'heart',.5],[25,9,'click',.5],[26,0,'heart',.5],[26,-1,'creak',.6,.55]];
+export const SH=X=>{const{sin,cos,PI,abs,rnd,put,PR,pt,place,S,mix,wt,le,cl,pcam,door,clock,noteT,orb}=X,floor=Math.floor;
+const W={c:0x8a3a2a,v:0x0a0a10},LT={c:0x4a6a4a,v:0x030303};
+// 1966: small warm kitchen. heat = how hard the kettle boils
+const K=(f,c,o={})=>({s:'k66',e:'inN',wn:1,amb:o.amb??2.1,rimI:o.rimI??1.2,sh:o.sh,key:o.key||[-.6,.9,0xffd8a0,1.15,.95],fn:(u,t,d)=>{X.k66t(!o.nt);const h=typeof o.h=='function'?o.h(u,t):o.h||0;put('kettl',-3.3,2.16+.02*h*abs(sin(t*31)),-3.75,{k:.95,ry:.4,rz:.03*h*sin(t*37)});for(let i=0;i<h*14;i++){const q=(t*.9+i/14)%1;pt(-2.75+.5*q+.15*sin(i*2+t*3),2.9+q*1.7,-3.6,.13*(1-q*.6),'#4a4e50',i,1,1,.3)}if(!o.nor)put('radio',3.0,0,-4.0,{k:1.15,ry:-.35});f&&f(u,t,d);return pcam(...c)(u,t,d)},fl:o.fl,...o.x});
+const H=(f,c,o={})=>({s:'home',e:'inN',amb:1.7,sh:o.sh,key:o.key||[-.7,.9,0xffe2b8,1.05,.8],fn:(u,t,d)=>{f&&f(u,t,d);return pcam(...c)(u,t,d)},fl:o.fl,...o.x});
+const ben=(f,u,t,o={})=>place('kid',[o.x??0,o.z??1.6,o.p||'stand',f,o],u,t);
+const girl=(f,u,t,o={})=>place('gg',[o.x??0,o.z??1.6,o.p||'stand',f,o],u,t);
+const CU=(x=0,z=1.6,a=4.9,b=4.4)=>[[x+.25,2.15,z+a],[x+.12,2.1,z+b],[x,1.92,z],40];
+const ket=[[-2.1,3.3,.4],[-2.5,3.1,-.6],[-3.25,2.55,-3.75],38];
+const front=(op,o={})=>door(1.9,0,-4.55,op,{...W,...o});
+const small=(op)=>door(2.1,0,-4.5,op,{...LT,k:.62});
+const hatOn=(x,z,y=2.17,o={})=>{if(o.g!==0&&o.k>1)X.C.gg.setHair('short');return put('bean',x,y+(o.k>1?.07:0),z-.02,{k:.9,...o,...(o.k>1?{k:1.13}:{})})};
+const OB=(f,u,t,o={})=>{X.hat2(2);return place('kid2',[o.x??0,o.z??1.2,o.p||'stand',f,o],u,t)};
+return[
+[[0,0],K((u,t)=>{door(0,0,2.6,1.75*S(u,.0,.5),{c:0x9c2f3a,v:0x000000,k:1.05}).v.visible=false;ben('neu|open|flat',u,t,{x:-.5,z:3.7,yaw:PI})},[[.6,2.5,9.2],[.35,2.4,7.9],[0,2.2,0],46],{h:.5,amb:3,nor:1,key:[-.3,.8,0xffd090,1.5,.9],fl:[-.6,4.8,-1.2,0xffb060,34]})],
+[[0,'that'],K((u,t)=>ben(u>.3?'wor|wide|flat':'neu|open|flat',u,t),CU(0,1.6,4.6,4.0),{h:.3})],
+[[1,0],{s:'road',e:'night',amb:1.7,fn:(u,t,d)=>pcam([1.0,1.8,11],[.6,2.6,7.5],[-3,3.2,-18],50)(u,t,d)}],
+[[1,'front'],{s:'yard',e:'night',amb:1.7,fn:(u,t,d)=>{door(-.4,.25,-6.55,1.5*S(u,.1,.9),{c:0x35508f,v:0xffc070,k:.9});place('f5',[.2,-3.4,'stand','neu|open|flat',{yaw:PI}],u,t);return pcam([1.8,2.3,3.4],[1.5,2.3,2.4],[-.2,2.0,-7],44)(u,t,d)},fl:[.9,3.2,-4.4,0xffb060,20]}],
+[[1,'You'],{s:'yard',e:'night',amb:1.7,fn:(u,t)=>place('f5',[-.4,-4.2,'stand',u>.9?'one|sideR|flat':'neu|side|flat',{y:.3,hx:.05}],u,t),cam:['cu','f5',{d:4.7,ly:2.45,h:-.1,a:.15}],fl:[.9,3.2,-2.4,0xffb060,10]}],
+[[2,0],K((u,t)=>{front(1.5);ben('neu|half|flat',u,t,{x:1.4,z:-3.0+u*1.1,p:'walk'})},[[-.3,2.2,4.4],[-.2,2.2,4.0],[1.2,1.9,-3],44],{h:.3,nt:1})],
+[[2,'and'],K((u,t)=>{front(1.5*(1-S(t,wt(2,'shut')-.12,wt(2,'shut')+.06)));ben(u>.5?'wor|wide|flat':'neu|side|flat',u,t,{x:.9,z:-1.9,hy:-.35})},[[.5,2.3,3.6],[.6,2.2,3.1],[1.2,1.9,-2.4],42],{h:.3,sh:.02,nt:1})],
+[[3,0],K((u,t)=>ben('wor|open|flat',u,t,{x:1.2,z:-2.2,hy:.3*sin(u)}),[[.3,3.2,8.0],[.2,3.1,7.0],[0,1.9,-2],50],{h:.35})],
+[[3,'Everything'],K(null,ket,{h:.35})],
+[[3,'But'],K((u,t)=>put('mug',.55,1.72,-.9,{k:1.1}),[[1.7,3.1,2.6],[1.2,2.8,1.8],[.5,1.9,-1],40],{h:.3})],
+[[4,0],K(null,[[0,0,0],[0,0,0],[0,0,0],40],{x:{s:'void',key:[-.6,.9,0xffd8a0,1.1,.8],fl:undefined,fn:(u,t,d)=>{put('radio',0,.9,0,{k:1.15,ry:-.25});return pcam([.6,2.3,5.4],[.4,2.1,4.7],[0,1.25,0],40)(u,t,d)}}})],
+[[4,'calendar'],K((u,t)=>{const g=put('note',0,0,0,{});g.visible=false},[[0,0,0],[0,0,0],[0,0,0],40],{x:{s:'void',key:[-.6,.9,0xffd8a0,1,.8],fl:undefined,fn:(u,t,d)=>{const g=put('note',0,2.6,0,{k:1.02});noteT(g,'1966','#cbbb96','#6a2018');return pcam([.5,2.7,7.4],[.2,2.5,6.4],[0,1.95,0],40)(u,t,d)}}})],
+[[5,0],K((u,t)=>{put('chair',.9,0,-2.9);girl('neu|open|flat',u,t,{x:.9,z:-2.75,p:'sit',y:.62})},[[.3,2.5,5.2],[.5,2.4,4.2],[.9,1.9,-2.7],42],{h:.4})],
+[[5,'She'],K((u,t)=>girl('neu|open|flat',u,t),CU(0,1.6,4.9,4.4),{h:.4})],
+[[5,'looked'],K((u,t)=>girl('neu|up|flat',u,t,{hx:-.05}),CU(0,1.6,4.2,3.6),{h:.4})],
+[[6,0],K((u,t)=>girl('one|half|flat',u,t),CU(0,1.6,4.5,4.2),{h:.4})],
+[[7,0],K((u,t)=>{girl((t*8|0)%2?'neu|open|t2':'neu|open|flat',u,t,{x:-.85,z:.4,yaw:.6});ben('wor|open|flat',u,t,{x:.9,z:.5,yaw:-.6})},[[.2,2.2,8.6],[.1,2.2,8.0],[0,1.8,.4],42],{h:.45})],
+[[7,'One'],K((u,t)=>ben('neu|up|flat',u,t,{hx:-.06}),CU(0,1.6,4.6,4.2),{h:.45})],
+[[7,'comes'],K((u,t)=>front(.25),[[1.0,2.3,1.6],[1.4,2.2,.4],[1.9,2.0,-4.6],42],{h:.45,nt:1})],
+[[7,'And'],K((u,t)=>girl((t*8|0)%2?'wor|open|t2':'wor|open|flat',u,t),CU(0,1.6,4.5,4.0),{h:.45})],
+[[7,'kettle'],K(null,[[-2.3,3.1,-.2],[-2.7,3.0,-1.4],[-3.2,2.6,-3.75],38],{h:.55,sh:.015})],
+[[8,0],K((u,t)=>ben((t*8|0)%2&&u<2?'wor|open|t2':'wor|open|flat',u,t),CU(0,1.6,5.0,4.6),{h:.5})],
+[[8,'She'],K((u,t)=>girl(u>1.5?'wor|side|flat':'wor|down|flat',u,t,{hy:-.35*S(u,1.3,1.8)}),CU(0,1.6,4.8,4.3),{h:.5})],
+[[9,0],K(null,[[-2.5,2.9,-1.0],[-2.9,2.8,-1.9],[-3.25,2.65,-3.75],36],{h:.7,sh:.02})],
+[[10,0],K((u,t)=>{front(0);ben('wor|open|o',u,t,{x:.6+1.0*S(u,0,.9),z:1-3.9*S(u,0,.9),yaw:PI,p:'run'})},[[-.2,2.2,5.8],[.2,2.2,4.8],[1.5,1.9,-4],44],{h:.7,nt:1})],
+[[10,'Behind'],K((u,t)=>{put('wallb',1.9,0,-4.62);front(1.7*S(u,0,.45)).v.visible=false;ben('wor|wide|flat',u,t,{x:.5,z:-2.3,yaw:PI-.5})},[[.2,2.4,3.2],[.5,2.3,2.2],[1.7,2.0,-4.6],44],{h:.7,nt:1,amb:2.8})],
+[[10,'brick'],K((u,t)=>ben('wor|wide|o',u,t),CU(0,1.6,4.5,3.9),{h:.7})],
+[[11,0],K((u,t)=>{ben('wor|up|flat',u,t,{x:.75,z:.4});girl('wor|up|flat',u,t,{x:-.75,z:.3})},[[.1,2.3,8.4],[.1,2.3,7.8],[0,1.9,.3],42],{h:.75,key:(u,t)=>[-.6,.9,0xffd8a0,1.15-.65*S(u,.2,1),.95],amb:1.5})],
+[[11,'And'],K((u,t)=>{},[[.9,2.9,2.4],[.5,3.1,1.0],[-.4,3.5,-4.8],42],{h:.5,amb:1.2,key:[.6,.7,0xb8ccff,.7,.8]})],
+[[11,'walking'],K((u,t)=>{const x=-2.6+u*1.6;pt(x,3.3,-4.62,1,'#05070c',0,.75,3.0,.02);pt(x,4.9,-4.62,1,'#05070c',0,.5,.8,.02)},[[.2,3.2,.6],[0,3.3,0],[-.4,3.5,-4.8],44],{h:.4,amb:1.2,key:[.6,.7,0xb8ccff,.75,.8]})],
+[[11,'trying'],K((u,t)=>{ben('wor|sideR|flat',u,t,{x:.55,z:1.4,hy:.3});girl('wor|sideR|flat',u,t,{x:-.6,z:1.4,hy:.3})},[[0,2.1,7.3],[0,2.1,6.8],[0,1.8,1.4],38],{h:.7,amb:1.3,key:[-.6,.9,0xffd8a0,.8,.95]})],
+[[11,'One'],K((u,t)=>{pt(-.4,3.4,-4.62,1,'#05070c',0,1.1,2.6,.02);orb(-.62,3.75,-4.58,.2,.2,'#c8d4e8');orb(-.18,3.75,-4.58,.2,.2,'#c8d4e8')},[[.2,3.0,1.6],[0,3.1,.8],[-.4,3.3,-4.8],42],{h:.4,amb:1.3,sh:.03,key:[.6,.7,0xb8ccff,.75,.8]})],
+[[12,0],K((u,t)=>girl('wor|open|flat',u,t),CU(0,1.6,4.5,4.1),{h:.8,key:[-.6,.9,0xffd8a0,.95,.9]})],
+[[12,'But'],K((u,t)=>{small(0);girl('wor|open|flat',u,t,{x:.5,z:-2.0,yaw:1.9,bf:1.4,bo:-.1,mute:1});ben('wor|open|flat',u,t,{x:-.6,z:-1.0,yaw:2.5})},[[.0,2.2,5.0],[.3,2.1,4.2],[1.3,1.7,-4],44],{h:.8,nt:1,nor:1})],
+[[13,0],K((u,t)=>ben('wor|down|flat',u,t,{af:.5,bf:.5,ao:-.15,bo:-.15,hx:.2}),CU(0,1.6,5.2,4.8),{h:.8,key:[-.6,.9,0xffd8a0,.95,.9]})],
+[[13,'half'],K(0,[[0,0,0],[0,0,0],[0,0,0],40],{x:{s:'void',fl:undefined,key:[-.6,1,0xffd8a0,1,.8],fn:(u,t,d)=>{const k=S(u,0,.25);const g=put('pizza',-.05,2.3,0,{k:.45,rx:1.35});g.visible=false;PR.cook&&(PR.cook.visible=true,PR.cook.position.set(-.1,2.35,0),PR.cook.rotation.set(.1,.2,.1));return pcam([.3,2.5,4.4],[.15,2.4,3.9],[0,2.05,0],40)(u,t,d)}}})],
+[[13,'library'],K(0,[[0,0,0],[0,0,0],[0,0,0],40],{x:{s:'void',fl:undefined,key:[-.6,1,0xffd8a0,1,.8],fn:(u,t,d)=>{const g=put('note',0,2.5,0,{k:.95,rz:.05});noteT(g,'LIBRARY\nBENNY','#a8c0b8','#1c2a2a');return pcam([.3,2.6,6.9],[.1,2.5,6.2],[0,1.85,0],40)(u,t,d)}}})],
+[[13,'The'],K((u,t)=>{small(0);ben('wor|open|flat',u,t,{x:1.2,z:-2.6,yaw:PI-.35,bf:1.5,bo:-.1})},[[.6,2.0,2.2],[.9,1.8,1.2],[2.0,1.4,-4.5],42],{h:.85,nt:1,nor:1})],
+[[14,0],K(null,[[-2.3,3.1,-.4],[-2.7,2.9,-1.7],[-3.2,2.7,-3.75],38],{h:1,sh:.03})],
+[[14,'The'],K((u,t)=>{pt(-.4,3.4,-4.6,1,'#05070c',0,1.3,2.9,.02);orb(-.66,3.8,-4.56,.24,.24,'#dfe8f4');orb(-.14,3.8,-4.56,.24,.24,'#dfe8f4')},[[.1,3.1,.4],[-.2,3.2,-.9],[-.4,3.4,-4.8],42],{h:.5,amb:1.3,sh:.05,key:[.6,.7,0xb8ccff,.8,.8]})],
+[[15,0],K((u,t)=>{const k=S(u,.1,.9);ben(k>.9?'neu|open|flat':'neu|up|flat',u,t,{nohat:1,af:1.2+1.3*k,bf:1.2+1.3*k,ao:-.05,bo:-.05});hatOn(0,1.6,2.17+.7*k)},CU(0,1.6,5.4,5.0),{h:.9})],
+[[15,'put'],K((u,t)=>{const k=S(u,.1,.7);girl(u>.8?'neu|up|smile':'neu|open|flat',u,t);hatOn(0,1.6,3.1-.97*k,{k:1.02});},CU(0,1.6,4.9,4.6),{h:.9})],
+[[15,'big'],K((u,t)=>{girl('neu|half|smile',u,t,{hz:.05});hatOn(0,1.63,2.05,{k:1.04,rx:.12,rz:-.05})},CU(0,1.6,4.4,4.1),{h:.9})],
+[[16,0],K((u,t)=>{small(.5);ben('wor|open|flat',u,t,{x:1.0,z:-2.2,yaw:-.9,nohat:1,bf:1.4});girl('neu|open|flat',u,t,{x:-.6,z:-1.8,yaw:.9});hatOn(-.6,-1.8,2.12,{k:1.02,ry:.9})},[[.2,2.2,5.6],[.3,2.2,5.0],[.5,1.7,-2.4],42],{h:.95,nt:1,nor:1})],
+[[16,'She'],K((u,t)=>{girl('wor|open|flat',u,t,{hy:.35*sin(u*6)});hatOn(0,1.6,2.1,{k:1.02,ry:.35*sin(u*6)})},CU(0,1.6,4.6,4.3),{h:.95})],
+[[17,0],K((u,t)=>{girl('neu|open|flat',u,t);hatOn(0,1.6,2.1,{k:1.02})},CU(0,1.6,4.2,3.6),{h:.95})],
+[[18,0],K(null,[[-2.5,3.0,-1.2],[-2.8,2.9,-2.0],[-3.2,2.75,-3.75],38],{h:1,sh:.07})],
+[[18,2],K((u,t)=>{const k=S(u,.15,.55);small(1.5-1.5*S(u,.55,.75));girl('ang|open|teeth3',u,t,{x:1.2,z:-3.0,yaw:2.4,af:1.6,bf:1.6});hatOn(1.2,-3.0,2.1,{k:1.02,ry:2.4});ben('up|wide|o',u,t,{x:1.7+.4*k,z:-3.4-1.2*k,yaw:.0,nohat:1,lean:-.3*k,af:1.5,bf:1.5,k:1-.15*k});if(k>.98)X.C.kid.root.visible=false},[[.2,2.3,2.2],[.5,2.2,1.6],[1.8,1.6,-4],44],{h:1,sh:.07,nt:1,nor:1})],
+[[19,0],H((u,t)=>{const k=S(u,0,.3);place('kid',[0,.9,'sit','wor|shut|flat',{y:.55*(1-k)+.02,nohat:1,af:.5,bf:.5}],u,t)},[[.4,2.2,6.4],[.3,2.0,5.9],[0,1.2,.9],42],{sh:.04})],
+[[19,'My'],H((u,t)=>place('kid',[0,.9,'sit','up|open|flat',{nohat:1,hy:.35*sin(u*2)}],u,t),[[.1,1.7,5.0],[.1,1.65,4.6],[0,1.35,.9],40])],
+[[19,'And'],H((u,t)=>{put('kettl',1.1,1.84,-1.5,{k:.8});place('gran',[-.2,-3.3,'stand','neu|open|flat',{yaw:PI,bf:1.1}],u,t);place('kid',[1.1,1.2,'sit','wor|open|flat',{nohat:1,yaw:PI+.35}],u,t)},[[-.3,2.5,6.6],[-.3,2.5,6.0],[0,1.9,-2],42])],
+[[19,'She'],H((u,t)=>{put('mug',0,1.84,-1.3,{k:1.3});put('kettl',-1.05+.1*S(u,0,.5),2.5,-1.3,{k:.8,rz:-.55*S(u,0,.5)});for(let i=0;i<8;i++)pt(-.08,2.75-.07*i-.1*S(u,.4,.8),-1.3,u>.5?1:0,'#8a5a30',0,.05,.09,.05)},[[.6,3.6,2.6],[.5,3.4,2.2],[-.2,2.2,-1.3],42])],
+[[20,0],H((u,t)=>place('gran',[0,.9,'stand','neu|side|flat',{hy:-.9+.5*S(u,.2,1),yaw:-.5}],u,t),[[.3,2.5,5.6],[.2,2.45,5.1],[0,2.15,.9],40])],
+[[21,0],H((u,t)=>{},[[0,0,0],[0,0,0],[0,0,0],40],{x:{s:'void',fl:undefined,amb:1.4,key:[-.5,1.3,0xffe2b8,1.0,.7],fn:(u,t,d)=>{const k=S(u,.1,.9);put('drawr',0,0,-.6+.8*k,{k:1});put('obean',0,.3+1.0*S(u,1.0,1.9),-.5+.8*k,{k:.95,ry:-.3});return pcam([.5,4.3,4.4],[.35,3.9,3.9],[0,.45,.1],38)(u,t,d)}}})],
+[[21,'red'],H((u,t)=>{place('gran',[0,.9,'hold','neu|down|smile',{hx:.15}],u,t);put('obean',0,1.75,1.85,{k:.75,ry:-.2})},[[.3,2.5,6.0],[.2,2.4,5.4],[0,1.95,.9],40])],
+[[21,'same'],H((u,t)=>{},[[0,0,0],[0,0,0],[0,0,0],40],{x:{s:'void',fl:undefined,amb:1.4,key:[-.6,1,0xffe2b8,1.0,.7],fn:(u,t,d)=>{put('obean',0,1.9,0,{k:1.3,ry:-.35});return pcam([.6,2.4,4.4],[.45,2.2,3.2],[.1,1.85,0],40)(u,t,d)}}})],
+[[22,0],H((u,t)=>place('kid',[0,1.2,'stand',(t*8|0)%2&&t<le(22)?'wor|open|t2':'wor|open|flat',{nohat:1}],u,t),[[.25,2.1,6.0],[.15,2.05,5.5],[0,1.9,1.2],40])],
+[[23,0],H((u,t)=>place('gran',[0,.9,'stand','neu|half|smile'],u,t),[[.2,2.5,5.3],[.1,2.45,4.8],[0,2.15,.9],40])],
+[[24,0],H((u,t)=>{OB('neu|happy|smile',u,t,{af:2.5*(1-S(u,.3,.9)),bf:2.5*(1-S(u,.3,.9)),ao:-.05,bo:-.05})},[[.2,2.15,6.2],[.1,2.1,5.7],[0,1.95,1.2],40])],
+[[24,'and'],H((u,t)=>{put('mug',-.7,1.84,-1.1,{k:1});put('kettl',.15,1.84,-1.9,{k:.7});put('chair',1.25,0,-3.3);place('gran',[-1.15,-3.0,'stand','neu|open|smile',{yaw:.3}],u,t);OB('neu|happy|smile',u,t,{x:1.25,z:-3.1,p:'sit',yaw:-.3,y:.68})},[[.2,3.0,6.2],[.1,2.9,5.5],[0,1.95,-2.4],42])],
+[[25,0],H((u,t)=>place('gran',[0,.9,'stand',u>.7?'neu|sideR|flat':'neu|open|smile',{hy:.15*S(u,.5,.9)}],u,t),[[.25,2.5,5.6],[.15,2.45,5.0],[0,2.15,.9],40])],
+[[25,'put'],H((u,t)=>put('mug',0,2.3-.46*S(u,0,1.1),-1.2,{k:1.25}),[[.5,3.0,2.5],[.4,2.8,2.1],[0,2.1,-1.2],40])],
+[[26,0],H((u,t)=>place('gran',[0,.9,'stand','wor|open|flat'],u,t),[[.05,2.5,5.0],[0,2.42,4.3],[0,2.2,.9],38],{key:[-.7,.8,0xffe2b8,.85,.7]})],
+[[26,'Did',.5],H((u,t)=>{OB('neu|wide|flat',u,t,{x:2.1,z:1.75,noblink:1,yaw:-1.25});door(6.2,0,1.6,.3+.6*S(u,.2,1.6),{c:0x4a6a4a,v:0x030303,k:.78,ry:-PI/2})},[[-2.6,2.3,2.9],[-2.0,2.2,2.7],[4.2,1.75,1.2],42],{key:[.5,.8,0xffe2b8,1.1,.9]})]
+]};

@@ -1,2 +1,0 @@
-export const cop=(k=.32)=>(O,u,t)=>{const r=(t*3.2%1)<.5;const g=O.createLinearGradient(0,0,1080,0);g.addColorStop(r?0:1,r?`rgba(255,20,40,${k})`:`rgba(30,80,255,${k})`);g.addColorStop(r?1:0,'rgba(0,0,0,0)');O.fillStyle=g;O.fillRect(0,0,1080,1920)};
-export const car=(put,t,x,z,ry=0)=>{const g=put('cop',x,0,z,{ry});const r=(t*3.2%1)<.5;g.a.material.color.set(r?0xff3040:0x5a1018);g.b.material.color.set(r?0x101a5a:0x4a8cff);return g};
