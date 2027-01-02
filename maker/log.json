@@ -296,5 +296,70 @@
   "twist": "the other side has a town just like ours, also waiting; Benny goes first and they shake hands; then another light further on turns green",
   "type": "forbidden",
   "len": 135
+ },
+ {
+  "date": "2027-01-02",
+  "look": "cine",
+  "name": "twoset",
+  "title": "If somebody walks next to you in the snow, don't look at them",
+  "premise": "footprints with nobody in them walk next to Dad on his way home in the snow; you must not look",
+  "twist": "he is the old man of the yellow house, whose family stopped waiting; he walks everybody home; they light a lamp for him and one set of prints goes in",
+  "type": "forbidden",
+  "len": 106,
+  "hook": "cold",
+  "cap": "q",
+  "narr": "dad"
+ },
+ {
+  "date": "2027-01-02",
+  "look": "cine",
+  "name": "moon",
+  "title": "The last person awake has to turn off the moon. Last night it was me",
+  "premise": "last person awake switches off the moon; Benny is seven and then can't see the way home",
+  "twist": "Mom works nights and turns on the sun every morning; they make the sun fifteen minutes late; a small third switch",
+  "type": "other",
+  "len": 85,
+  "hook": "rule",
+  "cap": "q",
+  "narr": "benny"
+ },
+ {
+  "date": "2027-01-02",
+  "look": "cine",
+  "name": "hers",
+  "title": "Every kid gets one monster. I was hers",
+  "premise": "a monster has three nights to make a little girl scream or the dark takes him back",
+  "twist": "she screams out of the window on purpose every night to keep him; twenty years later her son screams and she says 'You kept my bear'",
+  "type": "weakness",
+  "len": 93,
+  "hook": "rule",
+  "cap": "noq",
+  "narr": "monster"
+ },
+ {
+  "date": "2027-01-02",
+  "look": "cine",
+  "name": "fine",
+  "title": "Every lie you tell comes to your house",
+  "premise": "lies turn up at the door at six: a dog, an astronaut, a clean room",
+  "twist": "'I'm fine' turns up as a politer Leo who takes his place until he says he misses Grandpa; then Mom says she's fine and somebody knocks",
+  "type": "loophole",
+  "len": 97,
+  "hook": "cold",
+  "cap": "q",
+  "narr": "leo"
+ },
+ {
+  "date": "2027-01-02",
+  "look": "cine",
+  "name": "letter",
+  "title": "Everybody gets one letter from their future self. Mine was blank",
+  "premise": "a letter from your old self on your tenth birthday; a blank one means you never got old",
+  "twist": "he got old and mailed it blank on purpose, because the empty page is what made him brave; then Benny's is blank too",
+  "type": "except-me",
+  "len": 131,
+  "hook": "rule",
+  "cap": "q",
+  "narr": "mailman"
  }
 ]

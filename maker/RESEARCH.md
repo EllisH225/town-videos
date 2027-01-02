@@ -16,6 +16,13 @@ ElevenLabs is connected on Ellis's free plan: 10,000 credits a month, 1 credit a
 - A smaller study (5,030 videos, thecontentlabs.app) found 150-300 characters best for views, but captions with a question slightly worse (0.96x against 1.08x) and no hashtags slightly better. So questions seem to help comments and may not help views. We test it.
 - Bait for likes, follows or gifts is kept off the For You feed (TikTok community guidelines from 24 Sep 2026, via creatortribune.com, viryze.com).
 
+## 2 Jan 2027 (read at 02:45)
+- **All five videos of 1 January got 170-255 TikTok views in their first hours; the five of 31 December stopped at 50-101.** Same look, so it may be the day, the covers, or the account getting a little more trust. Watch whether 2 January keeps it.
+- Opening test, first results (TikTok, still there at 3 s / 10 s): `cold` wrong 51% / 25%, mirr 40% / 19%; `rule` step 41% / 27%. Left in the first 3 s on Instagram: wrong 38%, mirr 31%, step 31%. Nothing decided: three videos, hours old.
+- Length test, first results: the two short ones were finished by 13-14% (mirr 80 s, step 88 s), the long one from the same day by 5% (wrong 119 s). Seconds watched hardly differ: 14.0, 15.5, 17.2.
+- The Dry House is still first everywhere: TikTok 255 views, 28.4 s; Instagram 2,000 views, 67 s. Its other half (`twoset`, told by Dad) is in the queue from today: compare the two.
+- Trends: both "in this town" groups on virlo.ai still say fading (page of 28 Dec: 3 creators in 7 days, 6 the week before). que.es (30 Dec) expects New Year videos to lose their push after 2 January, so no more of those. Back to school is 4-6 January: `chair` in scripts.json fits it.
+
 ## 1 Jan 2027, evening (read at 17:40)
 - **Instagram is ahead.** The Dry House: 1,993 views, 73 likes, 3 shares, watched for 67 s. The Visitor 418 views / 44 s, quiet 322 / 42 s, bus 216 / 36 s, lost 175 / 39 s, call 144 / 23 s. Left in the first 3 s: 23% and 24% for the best two, 31-38% for the rest.
 - **TikTok agrees on the winners:** The Dry House 250 views, 24 likes, 27.9 s, 57% still there at 3 s; The Visitor 218 views, 12 likes, 21.3 s. The rest of the new look 50-98 views and 7-21 s. Both winners were also the only two posted on 1 January, so part of it may be the day.

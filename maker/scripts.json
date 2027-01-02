@@ -1,5 +1,5 @@
 {
- "note": "Finished scripts, written 1 Jan 2027. Use them word for word, first in the list first, before writing new ones. Mark used:true when a video is queued. N is the narrator named in narr, always a man. {.2} marks a pause. tones has one tone for each line of L ('-' for other people): copy both into meta. Each has its own teller and cover.",
+ "note": "Finished scripts, the unused ones written 2 Jan 2027. Use them word for word, first in the list first, before writing new ones. Mark used:true when a video is queued. N is the narrator named in narr, always a man. {.2} marks a pause. tones has one tone for each line of L ('-' for other people): copy both into meta. Each has its own teller and cover. Used ones keep only their title here: the words are in st/NAME.js or in git history.",
  "scripts": [
   {
    "name": "letter",
@@ -7,100 +7,7 @@
    "tag": "THE BLANK LETTER",
    "narr": "mailman",
    "hook": "rule",
-   "used": false,
-   "cover": "The old mailman's hand holding out one glowing white envelope in the dark, the blue cap just visible. Words: MINE WAS / BLANK. lay 'low', hue a warm gold.",
-   "caption": "In this town, you get one letter on your tenth birthday. It's from you, when you're old. Mine was blank. ✉️\n\nWhat would you want your letter to say?\n\n(The Blank Letter)\n\n#inthistown #robloxstory #robloxanimation #storytime #scarystory",
-   "look": "Told by the town's old mailman. Starts in the past: warm candle light, a small boy in a big blue mail cap that was his dad's. He goes through the ages by changing size and hair from brown to grey to white; the cap stays. Ends on Benny's front step in the morning, the mailman kneeling to hand him the letter.",
-   "L": [
-    [
-     "N",
-     "In this town, you get one letter on your tenth birthday. {.15} It's from you, when you're old."
-    ],
-    [
-     "N",
-     "Mine was blank."
-    ],
-    [
-     "N",
-     "My brother's said, don't buy the boat. {.15} My best friend's said, marry the baker. {.15} And everybody laughed."
-    ],
-    [
-     "N",
-     "Then I opened mine. {.2} And the whole room went quiet."
-    ],
-    [
-     "N",
-     "Because there's only one way to get a blank letter. {.2} You never got old enough to write it."
-    ],
-    [
-     "N",
-     "Nobody said it out loud. {.15} They were just very, very nice to me. {.15} The baker gave me free bread. Mom checked on me four times a night."
-    ],
-    [
-     "N",
-     "So I decided something. {.15} If I was going to run out of days, I wasn't going to waste one."
-    ],
-    [
-     "N",
-     "I jumped in the cold lake. {.15} I told the girl with the big ears that I liked her ears. {.15} I danced, badly, in front of everybody."
-    ],
-    [
-     "N",
-     "And every birthday, I waited for it. {.2} Eleven. {.2} Twenty. {.2} Forty."
-    ],
-    [
-     "N",
-     "Nothing came. {.15} I just got older. {.15} And I forgot to be scared."
-    ],
-    [
-     "N",
-     "I even got a job. {.15} I'm the mailman. {.15} I wanted to see everybody's face when they opened theirs."
-    ],
-    [
-     "N",
-     "Then, last week, I turned eighty. {.2} And there was one envelope left in my bag. {.15} It had an empty page in it, and a pen."
-    ],
-    [
-     "N",
-     "It was my turn to write."
-    ],
-    [
-     "N",
-     "I had seventy years of things to tell him. {.15} The broken arm. The bad winter. The girl with the big ears. {.15} She was a wonderful wife."
-    ],
-    [
-     "N",
-     "So I picked up the pen. {.2} And I thought about that little boy. {.15} The lake. The dancing. All of it."
-    ],
-    [
-     "N",
-     "He only did those things because the page was empty."
-    ],
-    [
-     "N",
-     "If I wrote one word, I would take it all away from him."
-    ],
-    [
-     "N",
-     "So I put the pen down. {.15} I folded the page. {.15} And I mailed it."
-    ],
-    [
-     "N",
-     "I thought that was the end of it. {.2} But this morning, I had one letter to deliver. {.15} It was for a kid named Benny."
-    ],
-    [
-     "N",
-     "He opened it right there, on the front step. {.2} And he looked up at me."
-    ],
-    [
-     "N",
-     "It was blank."
-    ],
-    [
-     "N",
-     "And I said, oh, Benny. {.25} You are going to have so much fun."
-    ]
-   ],
+   "used": true,
    "tones": "calm low dry tense hush warm big warm low warm dry calm low warm warm low tense big calm low hush warm"
   },
   {
@@ -109,116 +16,7 @@
    "tag": "THE POLITE ONE",
    "narr": "leo",
    "hook": "cold",
-   "used": false,
-   "cover": "Leo at his own front door at night, looking at another Leo on the step: hair combed flat, shirt tucked in, hands folded. Words: HE SAID / HE WAS ME. lay 'split', hue a cold blue.",
-   "caption": "In this town, if you tell a lie, it comes to your house. I said my dog ate my homework. I don't have a dog. 🐕\n\nWhich of your lies would you not want to meet?\n\n(The Polite One)\n\n#inthistown #robloxstory #robloxanimation #storytime #scarystory",
-   "look": "Funny and bright-ish for the first third (kitchen, warm lamp), then colder. The dog is big, brown and boxy. The astronaut has a plain white helmet and no logo. The other Leo is exactly Leo with flat hair and a tucked-in shirt. Never make him smile or stare: he is polite and sorry about it.",
-   "L": [
-    [
-     "N",
-     "I told my teacher that my dog ate my homework. {.2} I don't have a dog."
-    ],
-    [
-     "N",
-     "In this town, if you tell a lie, it comes to your house."
-    ],
-    [
-     "N",
-     "At six o'clock, something scratched at the front door. {.15} He was very big. {.15} He had paper in his teeth."
-    ],
-    [
-     "N",
-     "So now I have a dog."
-    ],
-    [
-     "N",
-     "You'd think I would stop. {.2} I did not stop."
-    ],
-    [
-     "N",
-     "I said my uncle was an astronaut. {.15} There was a man in our kitchen with a helmet on. He asked where we keep the spoons."
-    ],
-    [
-     "N",
-     "I said I already cleaned my room. {.15} My room was clean. {.15} That one was actually great."
-    ],
-    [
-     "N",
-     "Mom wasn't even mad. She just put out more plates."
-    ],
-    [
-     "N",
-     "Then, on Friday, we gave away Grandpa's chair. {.2} And Mom asked if I was okay."
-    ],
-    [
-     "N",
-     "And I said, I'm fine."
-    ],
-    [
-     "N",
-     "At six o'clock, somebody knocked. {.15} Three times. {.15} Very politely."
-    ],
-    [
-     "N",
-     "It was me."
-    ],
-    [
-     "N",
-     "His hair was combed. His shirt was tucked in. {.15} He said good evening."
-    ],
-    [
-     "N",
-     "He did the dishes. He asked Mom about her day. {.15} He never talked about Grandpa. {.15} Not once."
-    ],
-    [
-     "N",
-     "And everybody liked him so much."
-    ],
-    [
-     "N",
-     "On Saturday, there was one plate missing. {.2} It was mine."
-    ],
-    [
-     "N",
-     "On Sunday, my key didn't work. {.15} I looked in the window. {.15} He was sitting in my chair."
-    ],
-    [
-     "N",
-     "He looked at me, and he shook his head. {.15} He was very sorry about it."
-    ],
-    [
-     "N",
-     "And that's when I got it. {.15} You can't chase a lie out of your house. {.2} You have to say the true thing, out loud."
-    ],
-    [
-     "N",
-     "So I banged on the glass. {.15} And I said it."
-    ],
-    [
-     "K",
-     "I'm not fine! I miss him! I miss him every day!"
-    ],
-    [
-     "N",
-     "The door opened. {.2} And the chair was empty."
-    ],
-    [
-     "N",
-     "The dog stayed. {.15} We asked him to. {.15} So he isn't a lie anymore."
-    ],
-    [
-     "N",
-     "Mom held on to me for a long time. {.15} Then she wiped her eyes. And she said,"
-    ],
-    [
-     "M",
-     "Don't you worry about me. I'm fine."
-    ],
-    [
-     "N",
-     "And somebody knocked on the door."
-    ]
-   ],
+   "used": true,
    "tones": "dry calm low dry calm dry warm dry low calm hush big calm warm dry tense scared low warm big - low dry warm - hush"
   },
   {
@@ -227,92 +25,7 @@
    "tag": "HERS",
    "narr": "monster",
    "hook": "rule",
-   "used": false,
-   "cover": "A huge dark furry shape sitting on the floor beside a small bed, holding a tiny teddy bear very carefully, one night light. Words: I WAS / HER MONSTER. lay 'top', hue a soft pink.",
-   "caption": "In this town, every kid gets one monster. I was hers. 🧸\n\nA Roblox story told by the one under the bed.\n\n(Hers)\n\n#inthistown #robloxstory #robloxanimation #storytime #monster",
-   "look": "Told by the monster, so the camera is often low, from under the bed, looking out. He is big, dark blue, round and slow, with small kind eyes and far too many arms. The girl is five with two bunches of red hair. At the end she is a grown woman with the same red hair. Nothing in it is gory or sharp.",
-   "L": [
-    [
-     "N",
-     "In this town, every kid gets one monster. {.25} I was hers."
-    ],
-    [
-     "N",
-     "I had one job. {.15} Every night, at eight o'clock, come out from under the bed, and make her scream."
-    ],
-    [
-     "N",
-     "The first night, I came out. All the teeth. All the arms. {.15} She looked at me. And she said,"
-    ],
-    [
-     "P",
-     "Oh, good. Can you reach my bear?"
-    ],
-    [
-     "N",
-     "I reached her bear."
-    ],
-    [
-     "N",
-     "But there's a rule. {.15} If nobody screams, the dark takes the monster back. {.15} You get three nights."
-    ],
-    [
-     "N",
-     "The second night, I roared so loud that the window shook. {.2} She said, bless you."
-    ],
-    [
-     "N",
-     "The third night, I didn't even try. {.15} I sat on the floor, and I told her I had to go. {.15} And I felt the dark start to pull at my feet."
-    ],
-    [
-     "N",
-     "She thought about it. {.2} Then she got out of bed. She opened the window. {.15} And she screamed."
-    ],
-    [
-     "N",
-     "Every light on the street came on. {.15} It was the best scream I ever heard. {.2} And the dark let go."
-    ],
-    [
-     "N",
-     "She did that for me every night, for six years. {.15} Then she'd say goodnight, and I would fix her blanket."
-    ],
-    [
-     "N",
-     "But you only get your monster until you're eleven. {.15} And in the morning, you don't remember."
-    ],
-    [
-     "N",
-     "On the last night, she put the bear in my arms. {.15} She said,"
-    ],
-    [
-     "P",
-     "So you're not scared down there."
-    ],
-    [
-     "N",
-     "I waited in the dark for twenty years."
-    ],
-    [
-     "N",
-     "Then, one night, there was a light. {.15} The same window. The same bed. {.15} And a very small boy."
-    ],
-    [
-     "N",
-     "So I came out. All the teeth. All the arms. {.2} And he screamed. {.15} A real one."
-    ],
-    [
-     "N",
-     "His mother ran in. {.15} She turned on the lamp. {.2} And she looked right at me."
-    ],
-    [
-     "N",
-     "And she said, {.3}"
-    ],
-    [
-     "M",
-     "You kept my bear."
-    ]
-   ],
+   "used": true,
    "tones": "low calm dry - dry tense big low calm warm warm low hush - low hush scared tense hush -"
   },
   {
@@ -321,84 +34,7 @@
    "tag": "THE MOON SWITCH",
    "narr": "benny",
    "hook": "rule",
-   "used": false,
-   "cover": "Tiny Benny in rain boots and a blanket cape, standing on a lunch box, reaching up to a big switch on a pole, an enormous moon behind her. Words: I TURNED OFF / THE MOON. lay 'tilt', hue pale blue.",
-   "caption": "In this town, the last person awake has to turn off the moon. Last night, it was me. I'm seven. 🌙\n\nWould you press the third switch?\n\n(The Moon Switch)\n\n#inthistown #robloxstory #robloxanimation #storytime #bedtimestory",
-   "look": "One hill, one pole, one very big moon. Blue night light, then almost black after the click (keep a rim light so she can be seen), then a slow gold sunrise. Benny when he was seven: smaller, no hat yet, yellow rain boots, a red blanket worn as a cape. Mom wears plain work clothes.",
-   "L": [
-    [
-     "N",
-     "In this town, the last person awake has to turn off the moon. {.2} Last night, it was me. {.15} I'm seven."
-    ],
-    [
-     "N",
-     "There's a switch, on a pole, at the top of the hill. {.15} It's usually the baker. {.15} But the baker was asleep. I checked."
-    ],
-    [
-     "N",
-     "Everybody was asleep. {.15} And the moon was starting to buzz."
-    ],
-    [
-     "N",
-     "So I put my boots on. {.15} And I took my blanket, for being brave."
-    ],
-    [
-     "N",
-     "The switch was too high. {.15} So I stood on my lunch box. {.2} And I turned off the moon."
-    ],
-    [
-     "N",
-     "Nobody told me the next part. {.15} When the moon is off, you can't see the way home."
-    ],
-    [
-     "N",
-     "I sat down. I didn't cry. {.2} My blanket cried a little bit."
-    ],
-    [
-     "N",
-     "Then I heard shoes. {.15} Coming up the hill. {.15} Slow ones."
-    ],
-    [
-     "N",
-     "And I thought, if the last person awake turns off the moon, {.15} then the first person awake has to turn on the sun."
-    ],
-    [
-     "N",
-     "I always wondered who that was."
-    ],
-    [
-     "N",
-     "The shoes stopped. {.2} And somebody said,"
-    ],
-    [
-     "M",
-     "Benny?"
-    ],
-    [
-     "N",
-     "It was my mom. {.15} She works nights. She comes home when I'm asleep. {.15} I only get her on Sundays."
-    ],
-    [
-     "N",
-     "She does the sun every single morning, on her way home. {.15} She never told anybody. She was too tired."
-    ],
-    [
-     "N",
-     "So she sat down next to me, and we put the blanket on both of us. {.15} And we just stayed there, in the dark, and talked."
-    ],
-    [
-     "N",
-     "The sun was fifteen minutes late today. {.15} If anybody asks, it was broken."
-    ],
-    [
-     "N",
-     "There's a third switch, by the way. {.2} It's very small. {.15} It doesn't say what it's for."
-    ],
-    [
-     "N",
-     "So tonight, {.15} I'm bringing a taller box."
-    ]
-   ],
+   "used": true,
    "tones": "calm dry low warm big tense dry hush low calm tense - warm calm warm dry low hush"
   },
   {
@@ -407,97 +43,372 @@
    "tag": "TWO SETS OF FOOTPRINTS",
    "narr": "dad",
    "hook": "cold",
+   "used": true,
+   "tones": "hush low calm low tense scared dry low - calm low calm warm big low low warm calm hush calm hush"
+  },
+  {
+   "name": "chair",
+   "title": "Every class has one chair nobody sits in. Today, the new kid did",
+   "tag": "THE EMPTY CHAIR",
+   "narr": "benny2",
+   "hook": "rule",
    "used": false,
-   "cover": "From behind and above: one man walking in deep snow at night, and beside his footprints a second line of footprints with nobody in them. Words: WHO IS / NEXT TO ME?. lay 'stack', hue ice blue.",
-   "caption": "In this town, if somebody walks next to you in the snow, you don't look at them. I looked. ❄️ The other half of The Dry House.\n\nWould you have looked?\n\n(Two Sets of Footprints)\n\n#inthistown #robloxstory #robloxanimation #storytime #scarystory",
-   "look": "The same night as The Dry House (st/snow.js: same street, yellow house on the corner, one lamp in Benny's window), told by Dad. Reuse its snow, its footprints and its houses. Mostly blue and white with one small gold light far away. The old man has snow on his shoulders that never melts and a plain, kind, tired face. He is never a threat once we see him. It must make sense to somebody who never saw The Dry House.",
+   "cover": "An empty school chair in one pool of light, an orange on the desk, everybody else in the dark behind it. Words: NOBODY / SITS HERE. Warm orange second line.",
+   "caption": "In this town, every class has one chair that nobody sits in. This morning, the new kid sat in it. 🪑 A Roblox story about an orange and a name we all forgot.\n\nWould you sit in it, or find another chair?\n\n(The Empty Chair)\n\n#inthistown #robloxstory #robloxanimation #storytime #scarystory",
+   "look": "Good for back to school (Jan 4-6). Classroom, low winter light from one side. The chair looks like all the others but is always lit. Oliver is only ever seen in a photo, from behind. The new kid is calm and a little shy, never creepy.",
    "L": [
     [
      "N",
-     "Crunch. Crunch. {.2} That was me. {.3} Crunch. {.25} That wasn't."
+     "In this town, every class has one chair that nobody sits in. {.2} This morning, the new kid sat in it."
     ],
     [
      "N",
-     "In this town, if somebody walks next to you in the snow, you don't look at them. {.25} I looked."
+     "Nobody had told her. {.15} She just put her bag down."
     ],
     [
      "N",
-     "My truck died nine miles from home. {.15} No phone. No road. Just white."
+     "The whole room stopped. {.15} Somebody dropped a pencil, and we all heard it roll."
     ],
     [
      "N",
-     "I kept my eyes on the ground, like they teach you. {.15} There were my boots. {.15} And right next to them, footprints. {.15} One at a time. With nobody in them."
+     "My teacher looked at the chair for a long time. {.15} Then she opened the register, and she read out a name."
+    ],
+    [
+     "M",
+     "Oliver?"
     ],
     [
      "N",
-     "Everybody here knows the rule. {.15} You say good evening, and you keep walking. {.15} Because if you look at him, he asks you something."
+     "The new kid's name was Ruth."
     ],
     [
      "N",
-     "Then I fell. {.2} And something picked me up by the coat."
+     "At lunch, there was one tray too many. {.15} At home, I got out our class photo. Twenty three kids. {.2} And twenty four coats."
     ],
     [
      "N",
-     "And I thought, that's a funny way for a monster to behave. {.2} So I looked."
+     "And I kept nearly remembering something. {.15} It smelled like oranges."
     ],
     [
      "N",
-     "He was old. {.15} There was snow on his shoulders, and it wasn't melting. {.15} And he asked me,"
-    ],
-    [
-     "B",
-     "Is there a light on at my house?"
+     "My dad said, you don't sit in that chair, because it's sad. {.2} But nobody ever said who it was sad about."
     ],
     [
      "N",
-     "I knew that face. {.15} He was from the yellow house on the corner. {.15} He went out in a storm, last winter. And after a while, his family stopped waiting."
+     "So the next day, I brought an orange. {.15} I put it on the desk. And I said, hi, Oliver."
     ],
     [
      "N",
-     "I didn't know what to say. {.15} So I said, let's go and see."
+     "And all of us remembered him at once."
     ],
     [
      "N",
-     "We walked all night. {.15} He knew the way much better than I did."
+     "He wasn't a ghost. {.15} He moved away, in second grade. {.15} He was my best friend. We all promised that we would never forget him."
     ],
     [
      "N",
-     "And then, far away, there was one light. {.2} It was in my window. {.15} My son was holding it."
+     "We forgot by Friday."
     ],
     [
      "N",
-     "I ran the last part. {.15} I had my arms around my whole family before I remembered him."
+     "The chair didn't."
     ],
     [
      "N",
-     "I turned around. {.15} He was standing in front of the yellow house. {.2} It was dark."
+     "So we wrote him a letter. All twenty three of us. {.15} I put the orange in the box."
     ],
     [
      "N",
-     "He nodded, like that was fair. {.15} And he walked back out into the snow, to look for somebody else."
+     "Then I asked Ruth what her old school was like. {.15} She said it was nice. She said there was only one strange thing."
     ],
     [
      "N",
-     "He does that every night. {.15} He walks everybody home. {.2} And nobody ever waited up for him."
-    ],
-    [
-     "N",
-     "So we put a lamp in the window of the yellow house. {.15} And we sat down, and we waited."
-    ],
-    [
-     "N",
-     "One night. {.2} Two. {.2} Nine."
-    ],
-    [
-     "N",
-     "On the tenth morning, there was snow on the yellow house. {.15} And there were footprints, going up to the front door."
-    ],
-    [
-     "N",
-     "Just one set. {.3} They only went in."
+     "There was a boy who kept the chair next to him empty. Every day, for years. {.25} He said it was for Benny."
     ]
    ],
-   "tones": "hush low calm low tense scared dry low - calm low calm warm big low low warm calm hush calm hush"
+   "tones": "low calm hush low - dry tense warm low hush big warm dry hush calm low hush"
+  },
+  {
+   "name": "bell",
+   "title": "A bell rings when somebody thinks about you. Mine has never rung",
+   "tag": "THE QUIET BELL",
+   "narr": "mayor",
+   "hook": "cold",
+   "used": false,
+   "cover": "A tiny brass bell on a dark wall, one hand almost touching it, the mayor's tall hat just a shape. Words: IT HAS / NEVER RUNG. Brass yellow second line.",
+   "caption": "In this town, a bell rings every time somebody thinks about you. I'm the mayor, and mine has never rung. 🔔 A Roblox story about two o'clock in the morning.\n\nWhose bell would you make ring right now?\n\n(The Quiet Bell)\n\n#inthistown #robloxstory #robloxanimation #storytime #scarystory",
+   "look": "Told by the mayor: proud, silly, then not. Every kitchen has a small brass bell on a hook. His house is huge and tidy and has one plate. The old lady lives in the last house on the road, one lamp, a very long list. Use `gran` for nobody else in it: she needs her own look (grey plait, blue shawl).",
+   "L": [
+    [
+     "N",
+     "My bell has never rung. {.2} Not once. {.15} I am the mayor."
+    ],
+    [
+     "N",
+     "In this town, there's a bell in every kitchen. {.15} It rings when somebody thinks about you."
+    ],
+    [
+     "N",
+     "The new baby's bell rang so much that they put a sock in it."
+    ],
+    [
+     "N",
+     "I had mine repaired. {.15} Four times. {.15} The man said there was nothing wrong with it. He wouldn't look at me."
+    ],
+    [
+     "N",
+     "So I made a law. {.15} At noon, everybody had to think about the mayor."
+    ],
+    [
+     "N",
+     "I stood in my kitchen. {.2} Noon. {.3} One minute past."
+    ],
+    [
+     "N",
+     "It turns out, you can't make people."
+    ],
+    [
+     "N",
+     "I stopped sleeping. {.15} And that is the only reason I heard it. {.25} Two in the morning. One ring. Very small."
+    ],
+    [
+     "N",
+     "The next night, it rang again. {.15} Two o'clock. One ring."
+    ],
+    [
+     "N",
+     "So I put a coat on over my pajamas, and I walked down every road in town, looking for somebody awake."
+    ],
+    [
+     "N",
+     "There was one light. {.15} The last house. {.15} A very old lady, at a table, reading names out loud from a list."
+    ],
+    [
+     "N",
+     "It was everybody. {.2} The whole town. {.15} She said each name once, and she waited a moment, and then she said the next one."
+    ],
+    [
+     "N",
+     "I asked her why. {.15} She said,"
+    ],
+    [
+     "G",
+     "Well, somebody should."
+    ],
+    [
+     "N",
+     "All those years, I thought the bell was for important people. {.2} It was only ever for people who are missed."
+    ],
+    [
+     "N",
+     "And then I saw hers. {.15} It was on the wall, behind the coats. {.25} It was covered in dust."
+    ],
+    [
+     "N",
+     "I walked home. {.15} I sat down in my kitchen. And I thought about her as hard as I could."
+    ],
+    [
+     "N",
+     "And at the far end of town, somebody dropped a teacup."
+    ],
+    [
+     "N",
+     "I do the second half of the list now. {.15} She does A to M. It goes much faster."
+    ],
+    [
+     "N",
+     "Last night, at two o'clock, my bell rang. {.25} And then it rang again."
+    ],
+    [
+     "N",
+     "She only says my name once."
+    ]
+   ],
+   "tones": "low calm dry low big tense hush low tense calm hush warm low - big hush warm dry calm low hush"
+  },
+  {
+   "name": "glove",
+   "title": "Never pick up a glove off the ground. This one was warm",
+   "tag": "THE RED GLOVE",
+   "narr": "driver",
+   "hook": "cold",
+   "used": false,
+   "cover": "One small red glove standing up in the snow under a street light, fingers spread as if waving, the bus lights behind. Words: IT WAS / STILL WARM. Red second line.",
+   "caption": "In this town, you never pick up a glove off the ground. This one was red, and it was warm. 🧤 A Roblox story told by the bus driver.\n\nWould you hold on, or drive away?\n\n(The Red Glove)\n\n#inthistown #robloxstory #robloxanimation #storytime #scarystory",
+   "look": "One place: the empty night bus stopped under a street light in the snow (sets bus and lane). The glove is a small red knitted one that stands up by itself. Nothing ever comes out of it. Driver = grandpa with the cap. One of the short ones.",
+   "L": [
+    [
+     "N",
+     "The glove was warm. {.2} It was ten below, and there was nobody on the street."
+    ],
+    [
+     "N",
+     "In this town, you never pick up a glove off the ground. {.15} I drive the night bus. I see forty every winter. I go around them."
+    ],
+    [
+     "N",
+     "But this one was small. {.15} And it was red. {.2} And it was waving."
+    ],
+    [
+     "N",
+     "Only a little. {.15} Like somebody who doesn't want to be a bother."
+    ],
+    [
+     "N",
+     "So I stopped the bus. {.15} And I put my hand in it."
+    ],
+    [
+     "N",
+     "And something inside held on."
+    ],
+    [
+     "N",
+     "You know how a child holds your hand to cross the road? {.15} It was exactly like that."
+    ],
+    [
+     "N",
+     "I said, are you lost? {.2} It squeezed."
+    ],
+    [
+     "N",
+     "I said, is it dark where you are? {.25} It squeezed twice."
+    ],
+    [
+     "N",
+     "And I understood why they tell you to leave them alone. {.2} If you pick one up, you can't put it down again."
+    ],
+    [
+     "N",
+     "So I said, all right. I'm not going anywhere."
+    ],
+    [
+     "N",
+     "I missed eleven stops. {.15} I told the radio that the bus was having some feelings."
+    ],
+    [
+     "N",
+     "All night, I talked. {.15} I told it where the road goes. The bridge. The bakery. The yellow house. {.15} I told it the way home."
+    ],
+    [
+     "N",
+     "At six o'clock, the sun came up. {.2} It squeezed three times. {.25} And it let go."
+    ],
+    [
+     "N",
+     "The glove was just a glove."
+    ],
+    [
+     "N",
+     "I did my first stop, like always. {.15} And there was a little boy there, who I had never seen before. {.15} Red hat. Red scarf."
+    ],
+    [
+     "N",
+     "He held up one cold hand."
+    ]
+   ],
+   "tones": "low calm tense dry hush big warm hush low tense warm dry calm hush low calm hush"
+  },
+  {
+   "name": "card",
+   "title": "The weather man has never been wrong. Tonight he said my name",
+   "tag": "STAY INSIDE",
+   "narr": "benny",
+   "hook": "cold",
+   "used": false,
+   "cover": "An old TV glowing in a dark living room, the weather man leaning right up to the glass, one finger raised. Words: HE SAID / MY NAME. Static blue second line.",
+   "caption": "In this town, the weather man has never been wrong. Tonight, he looked into the camera and said, Benny, stay inside. 📺 A Roblox story about a card he wasn't supposed to change.\n\nWould you stay inside, or go and ask him why?\n\n(Stay Inside)\n\n#inthistown #robloxstory #robloxanimation #storytime #scarystory",
+   "look": "Starts in the living room lit only by the TV. The station is one small lit window on the hill. The weather man: grey suit, tired, kind, very neat hair. Cards come out of a slot in the wall with nobody behind it. The storm is one black cloud that hangs still over Benny's house. Nobody is in danger from lightning on screen: wind and dark only.",
+   "L": [
+    [
+     "N",
+     "The weather man looked at me, and he said my name."
+    ],
+    [
+     "Y",
+     "Benny. Stay inside tomorrow."
+    ],
+    [
+     "N",
+     "In this town, the weather man has never been wrong. {.15} Not one time. {.15} If he says four o'clock, you open your umbrella at three fifty nine."
+    ],
+    [
+     "N",
+     "Mom turned off the TV. {.2} She locked the door. {.15} Then she put a chair against it."
+    ],
+    [
+     "N",
+     "In the morning, it was sunny. {.15} Everywhere. {.2} Except over our house. There was one black cloud, and it wasn't moving."
+    ],
+    [
+     "N",
+     "It waited there all day, like a dog outside a shop."
+    ],
+    [
+     "N",
+     "At night, the wind tried the windows. One at a time. {.2} And Mom sat on the stairs, and she didn't sleep."
+    ],
+    [
+     "N",
+     "So I did what he told me not to do. {.15} I climbed out, and I ran up the hill to the TV station."
+    ],
+    [
+     "N",
+     "It's only one room. {.15} One camera. One man. He was sitting on the floor in his nice suit."
+    ],
+    [
+     "N",
+     "He said, I don't make the weather, Benny. {.15} I just read the cards. They come out of the wall."
+    ],
+    [
+     "N",
+     "He had forty years of them, in boxes. {.15} And one in his hand, that he had never read out."
+    ],
+    [
+     "N",
+     "It said, tomorrow, a storm. {.2} And Benny goes outside."
+    ],
+    [
+     "N",
+     "He had never been wrong. {.25} He lied. {.15} For me."
+    ],
+    [
+     "N",
+     "And a storm that has been told the wrong day doesn't go away. {.15} It just waits at your door."
+    ],
+    [
+     "N",
+     "I read the card again. {.15} It said that I go outside. {.2} It didn't say that I go alone."
+    ],
+    [
+     "N",
+     "So I stood in front of the camera. My hat was on sideways. {.15} And I said, hi. It's Benny. I have to go outside now. Does anybody want to come?"
+    ],
+    [
+     "N",
+     "And one door opened. {.2} And then all of them."
+    ],
+    [
+     "N",
+     "The whole town stood in our road, holding on to each other's coats. {.15} And the storm came down, and it looked at us."
+    ],
+    [
+     "N",
+     "There were too many of us. {.2} It rained a little bit. {.15} It seemed embarrassed."
+    ],
+    [
+     "N",
+     "The weather man let me keep the card. {.15} He sleeps now. Somebody else does Sundays."
+    ],
+    [
+     "N",
+     "But last night, I turned it over. {.25} There was something on the back."
+    ],
+    [
+     "N",
+     "It said, the day after. {.2} Leo."
+    ]
+   ],
+   "tones": "hush - calm tense low dry hush scared low calm tense low big hush warm dry big tense dry warm low hush"
   }
  ]
 }

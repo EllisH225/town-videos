@@ -69,7 +69,7 @@
   "type": "forbidden",
   "rule": "There's one chair in class nobody sits in.",
   "turn": "The new kid sits in it, and everyone finally remembers who it belonged to.",
-  "used": false
+  "used": true
  },
  {
   "type": "loophole",
@@ -141,7 +141,7 @@
   "type": "counter",
   "rule": "A bell rings every time somebody thinks about you.",
   "turn": "Nobody's ever rings much, until the week I'm off sick and it won't stop.",
-  "used": false
+  "used": true
  },
  {
   "type": "counter",
@@ -279,12 +279,12 @@
   "type": "cine",
   "rule": "In this town, you never pick up a glove off the ground. I picked one up, and it was warm.",
   "turn": "Somebody was holding on to it from the other side of a very cold night, and nobody had ever held on back.",
-  "used": false
+  "used": true
  },
  {
   "type": "cine",
   "rule": "The weather man has never been wrong. Tonight he looked into the camera and said, Benny, stay inside.",
   "turn": "He has been making the weather, and there is one thing he can't stop on his own.",
-  "used": false
+  "used": true
  }
 ]
