@@ -1,0 +1,105 @@
+// If somebody walks next to you in the snow, don't look at them
+export const meta={look:'cine',title:"If somebody walks next to you in the snow, don't look at them",who:{"B": "walker"},narr:'dad',tones:'hush low calm low tense scared dry low - calm low calm warm big low low warm calm hush calm hush',nar:[1.1,1.02],tail:1,
+cover:{t:['WHO IS WALKING','NEXT TO ME?'],tag:'TWO SETS OF FOOTPRINTS',at:[1,'walks',.4],shot:{br:1.35},lay:'top',hue:'#8fd8ff',tc:'#1f5f8a'},
+music:[[0,'none'],[1,'dark'],[4,'tense'],[5,'none',4],[6,'dark'],[8,'none'],[9,'dark'],[11,'soft'],[13,'heart'],[14,'none'],[15,'dark'],[17,'soft'],[19,'heart'],[20,'none']]};
+export const L=[["N", "Crunch. Crunch. {.2} That was me. {.3} Crunch. {.25} That wasn't.", 0.4],
+["N", "In this town, if somebody walks next to you in the snow, you don't look at them. {.25} I looked.", 0.45],
+["N", "My truck died nine miles from home. {.15} No phone. No road. Just white.", 0.35],
+["N", "I kept my eyes on the ground, like they teach you. {.15} There were my boots. {.15} And right next to them, footprints. {.15} One at a time. With nobody in them.", 0.35],
+["N", "Everybody here knows the rule. {.15} You say good evening, and you keep walking. {.15} Because if you look at him, he asks you something.", 0.35],
+["N", "Then I fell. {.2} And something picked me up by the coat.", 0.5],
+["N", "And I thought, that's a funny way for a monster to behave. {.2} So I looked.", 0.5],
+["N", "He was old. {.15} There was snow on his shoulders, and it wasn't melting. {.15} And he asked me,", 0.3],
+["B", "Is there a light on at my house?", 0.5],
+["N", "I knew that face. {.15} He was from the yellow house on the corner. {.15} He went out in a storm, last winter. And after a while, his family stopped waiting.", 0.35],
+["N", "I didn't know what to say. {.15} So I said, let's go and see.", 0.35],
+["N", "We walked all night. {.15} He knew the way much better than I did.", 0.35],
+["N", "And then, far away, there was one light. {.2} It was in my window. {.15} My son was holding it.", 0.45],
+["N", "I ran the last part. {.15} I had my arms around my whole family before I remembered him.", 0.4],
+["N", "I turned around. {.15} He was standing in front of the yellow house. {.2} It was dark.", 0.4],
+["N", "He nodded, like that was fair. {.15} And he walked back out into the snow, to look for somebody else.", 0.45],
+["N", "He does that every night. {.15} He walks everybody home. {.2} And nobody ever waited up for him.", 0.4],
+["N", "So we put a lamp in the window of the yellow house. {.15} And we sat down, and we waited.", 0.35],
+["N", "One night. {.2} Two. {.2} Nine.", 0.4],
+["N", "On the tenth morning, there was snow on the yellow house. {.15} And there were footprints, going up to the front door.", 0.45],
+["N", "Just one set. {.3} They only went in.", 1.4]];
+export const sfx=[[0,0,'crunch',.8],[0,1,'crunch',.8],[0,5,'crunch',.9],[0,6,'heart',.5],[1,0,'wind',.4],[1,18,'boom',.4],[2,1,'truck',.3],[2,2,'down',.15],[2,7,'click',.4],[2,11,'wind',.45],[3,'boots','crunch',.5],[3,'footprints','crunch',.6],[3,'One','crunch',.65],[3,'time','crunch',.65],[3,26,'crunch',.7],[4,5,'steps',.2],[4,13,'wind',.3],[5,2,'thud',.7],[5,5,'whoosh',.4],[5,10,'boom',.35],[6,13,'heart',.5],[7,3,'wind',.35],[9,7,'door',.2],[9,15,'wind',.5],[9,27,'click',.7],[11,0,'crunch',.45],[11,2,'crunch',.45],[12,7,'sparkle',.15],[13,1,'runs',.45],[13,6,'door',.35],[14,12,'heart',.4],[15,8,'crunch',.5],[15,10,'crunch',.4],[15,12,'crunch',.3],[16,13,'wind',.4],[17,4,'click',.7],[18,0,'tick',.7],[18,2,'tick',.7],[18,3,'tick',.7],[19,6,'sparkle',.16],[20,2,'heart',.4],[20,6,'door',.55,.25]];
+export const SH=X=>{const{sin,cos,PI,abs,rnd,put,PR,pt,place,S,mix,wt,le,cl,pcam,cell,lamps,ourS,yS,snowf,print1,lamp,env}=X,floor=Math.floor;
+const B=[-.7,1.0,0xcfdcff,1.0,.95];
+// wild = the white nowhere; ST = our street; LN = the lane; SI = looking in through a window
+const W=(f,c,o={})=>({s:'wild',e:'night',amb:o.amb??1.7,rimI:o.rimI,sh:o.sh,key:o.key||B,fl:o.fl,fn:(u,t,d)=>{if(o.sn!==0)snowf(t,{n:150,w:26,d:22,...(o.sf||{})});f(u,t,d);return(typeof c=='function'?c(u,t,d):pcam(...c)(u,t,d))}});
+const ST=(f,o={})=>({s:'snowst',e:o.e||'night',amb:o.amb??1.7,rimI:o.rimI??1.5,key:o.key||B,fl:o.fl,fn:(u,t,d)=>{lamps(o.us??1,o.ot??(i=>i!=1));ourS(o.our??1);yS(o.ys||0);if(o.sn!==0)snowf(t,o.sf||{});return f(u,t,d)},...o.x});
+const LN=(f,o={})=>({s:'lane',e:'night',amb:o.amb??1.7,key:o.key||B,fn:(u,t,d)=>{lamps(1,o.ot??1);snowf(t,{c:[0,0,-4],w:26,d:26});return f(u,t,d)}});
+const SI=(f,c,o={})=>({s:'sill',e:'night',amb:o.amb??1.2,rimI:0,key:[-.6,.5,0xa9c0ee,o.on?.42:.8,.6],fn:(u,t,d)=>{if(!o.nol)lamp(1.12,1.12,-.75,typeof o.on=='function'?o.on(u,t):o.on,{k:1});f&&f(u,t,d);return pcam(...c)(u,t,d)},fl:o.fl||((u,t)=>[.9,2.4,-.2,0xffb060,(typeof o.on=='function'?o.on(u,t):o.on)?15:0])});
+const H={s:'home',e:'inN',amb:1.7,key:[-.7,.9,0xffe2b8,1.05,.8]};
+// footprints on a fixed grid along z, up to where the walker is. dir 1 = towards us
+const pr=(x,z1,n,dir=1,o={})=>{const st=1.05,k1=floor((z1*dir+60)/st);for(let k=k1-n;k<=k1;k++){const s=k%2?1:-1;print1(x+s*.27,(k*st-60)*dir,dir>0?0:PI,o.k||1.25,o.y||.04,o.c||'#4c5a74')}};
+const ice=(x,y,z,n=16)=>{for(let i=0;i<n;i++)pt(x+(rnd(i)-.5)*1.5,y+rnd(i+3)*.9,z+.05*rnd(i),1,'#dfe9f8',i,.1,.08,.05)};
+const dadW=(x,z,f,u,t,o={})=>place('dad',[x,z,o.p||'walk',f,o],u,t),old=(x,z,f,u,t,o={})=>place('walker',[x,z,o.p||'stand',f,o],u,t);
+const ease=(a,b,u,t0,t1)=>mix(a,b,S(u,t0,t1));
+return[
+[[0,0],W((u,t)=>{const z=u*1.5;pr(0,z-.2,9);dadW(0,z,'neu|down|flat',u,t)},(u)=>({p:[1.6,.7,5.6+u*1.3],l:[.1,.1,u*1.5],f:40,roll:.05}))],
+[[0,'was',-.25],W((u,t)=>{dadW(0,u*1.2,'neu|down|flat',u,t,{hx:.12});ice(0,2.3,u*1.2+.42,0)},(u)=>({p:[.5,2.45,5.0+u*1.1],l:[0,2.55,u*1.2],f:38}))],
+[[0,5,-.12],W((u,t)=>{pr(.4,-4.5,10);pr(2.0,-4.5+(u>.1?1.1:0),9,1,{c:'#3c4860'});dadW(.4,-3.9,'neu|down|flat',u,t,{p:'stand'})},[[1.9,3.4,2.0],[2.0,3.1,1.6],[1.6,0,-4.0],46],{amb:1.9})],
+[[0,6],W((u,t)=>dadW(0,0,u>.25?'wor|side|flat':'neu|down|flat',u,t,{p:'stand',hx:.05}),[[.3,2.5,4.9],[.2,2.55,4.1],[0,2.6,0],38])],
+[[1,0],W((u,t)=>{const z=-2-u*1.1;pr(-.55,z+.6,16,-1);pr(1.35,z+.9,16,-1,{c:'#3c4860'});dadW(-.55,z,'neu|down|flat',u,t,{yaw:PI,hx:.1})},(u)=>({p:[1.7,5.2,8.2-u*.9],l:[.35,2.3,-3.2-u*1.0],f:46}),{amb:1.9})],
+[[1,'you',-.05],W((u,t)=>{const z=-1+u*.9;dadW(-.6,z,'neu|open|flat',u,t);pr(-.6,z-.3,9);pr(1.3,z-.1,9,1,{c:'#3c4860'})},(u)=>({p:[1.1,1.3,8.2+u*.6],l:[.25,1.7,-.5+u*.8],f:42}))],
+[[1,'look',-.1],W((u,t)=>dadW(0,0,'wor|down|flat',u,t,{p:'stand',hx:.1}),[[-.3,2.5,4.7],[-.2,2.5,4.3],[0,2.55,0],38])],
+[[1,17],W((u,t)=>dadW(0,0,u>.35?'wor|wide|flat':'wor|side|flat',u,t,{p:'stand',hy:-.75*S(u,.2,.6)}),[[.1,2.6,4.2],[0,2.6,3.5],[0,2.65,0],38])],
+[[2,0],W((u,t)=>{put('truck',-.5,-.1,-4,{ry:.42});dadW(2.5,-.6,'wor|side|flat',u,t,{p:'stand',hy:-.5});const on=t<wt(2,'died');if(on)for(const s of[-1,1])pt(-.5+2.78*sin(.42)+s*.95,1.25,-1.15-s*.42,1,'#fff2c0',0,.5,.36,.1)},[[1.2,1.7,9.0],[1.0,1.7,8.2],[.4,2.1,-3],46],{fl:(u,t)=>[1.0,1.6,1.4,0xffe2a0,t<wt(2,'died')?26:0]})],
+[[2,'nine'],W((u,t)=>{put('truck',-2.2,-.1,-9,{ry:.3});dadW(.9,.2+u*.6,'wor|open|flat',u,t);pr(.9,u*.6,7)},[[-.3,1.5,10.5],[-.2,1.5,10],[-.2,2.3,-4],46])],
+[[2,'phone',-.15],W((u,t)=>{cell(0,2.0,1,'NO\nSIGNAL','#131c28',{k:1.05,rz:.05,rx:-.1,fg:'#8fa4bc'})},[[.25,2.2,5.5],[.15,2.1,4.8],[0,1.95,1],40],{amb:1.9})],
+[[2,9],W((u,t)=>{const z=-2-u*.8;dadW(0,z,'neu|down|flat',u,t,{yaw:PI});pr(0,z+.5,22,-1)},[[2,15,16],[2,17,18],[0,0,-3],46],{amb:1.9,sf:{n:220,w:34}})],
+[[3,0],W((u,t)=>dadW(0,u*.9,'neu|down|flat',u,t,{hx:.22}),(u)=>({p:[-.7,1.7,5.4+u*.8],l:[0,2.45,u*.9],f:38}))],
+[[3,'There'],W((u,t)=>{const z=-u*1.1;pr(0,z+.3,8,-1);dadW(0,z,'neu|down|flat',u,t,{yaw:PI})},(u)=>({p:[.3,2.0,4.2-u*1.0],l:[.1,.25,-.3-u*1.1],f:42}),{amb:1.9})],
+[[3,'right'],W((u,t)=>{const z=-u*1.0;pr(-.7,z+.3,10,-1);pr(1.1,z+.9,10,-1,{c:'#39455c'});dadW(-.7,z,'neu|down|flat',u,t,{yaw:PI})},(u)=>({p:[.9,4.6,4.4-u*.9],l:[.25,.1,.2-u*1.0],f:44}),{amb:1.9})],
+[[3,'One'],W((u,t)=>{const n=[wt(3,'One'),wt(3,'at'),wt(3,'time')].filter(q=>t>q-.03).length;pr(0,-4.6+n*1.05,6,1,{c:'#36425a',k:1.5})},[[.9,1.5,3.6],[.7,1.3,3.1],[0,.1,-1.6],42],{amb:1.9})],
+[[3,'With'],W((u,t)=>{const z=-2+u*1.0;pr(-.9,z-.3,12);pr(1.2,z+.2,12,1,{c:'#39455c'});dadW(-.9,z,'wor|down|flat',u,t,{hx:.15})},(u)=>({p:[.5,2.6,8.6+u*.7],l:[.25,1.5,-1.4+u],f:42}),{amb:1.9})],
+[[4,0],LN((u,t,d)=>{const z=-3+u*1.0;pr(-.9,z-.3,11);pr(1.1,z+.1,11,1,{c:'#39455c'});place('f3',[-.9,z,'walk','neu|down|flat',{hx:.1}],u,t);return pcam([.6,2.3,8.6],[.5,2.3,8.0],[.1,1.7,-3],46)(u,t,d)})],
+[[4,5],LN((u,t,d)=>{place('f3',[0,0,'walk',(t*9|0)%2&&u<1?'neu|open|t2':'neu|open|flat'],u,t);return pcam([.5,2.3,5.2],[.4,2.3,4.8],[0,2.4,0],40)(u,t,d)})],
+[[4,'Because'],W((u,t)=>{const z=1.2;pr(0,z-.4,12);const n=floor(u*2.2);pr(1.7,-4.4+Math.min(n,4)*1.05,10,1,{c:'#39455c'});dadW(0,z,'wor|down|flat',u,t,{p:'stand',hx:.1})},[[-1.3,2.3,7.4],[-1.1,2.2,6.9],[.6,1.5,-.5],44],{amb:1.9})],
+[[4,'asks'],W((u,t)=>dadW(0,0,'wor|side|flat',u,t,{p:'stand',hx:.05}),[[.2,2.5,4.5],[.15,2.55,3.9],[0,2.6,0],38])],
+[[5,0],W((u,t)=>{const k=S(u,.05,.55);dadW(0,-.4,'wor|shut|o',u,t,{p:'stand',lean:1.5*k,y:.12*k,af:1.9*k,bf:1.6*k});if(u>.45)for(let i=0;i<26;i++){const q=u-.45;pt((rnd(i)-.5)*(2+3*q),.2+rnd(i+2)*2.4*q-2.2*q*q,2.2+rnd(i+4)*1.6*q,.16,'#dfe8f6',i)}},[[7.4,1.9,2.6],[7.0,1.7,2.4],[0,1.0,1.2],44],{amb:1.9,sh:u=>u>.45&&u<.8?.06:.012})],
+[[5,'And'],W((u,t)=>{const k=S(u,.45,1.5);dadW(-.25,.3,u>.5?'wor|wide|o':'wor|shut|flat',u,t,{p:'stand',lean:1.15*(1-k),y:.1+.35*k,af:.3+.7*(1-k),bf:.3+.7*(1-k),hx:-.15});old(1.25,-1.5,'neu|shut|flat',u,t,{yaw:-.6,bf:1.35,bo:.25,k:1.12})},[[-1.2,1.5,8.6],[-.9,1.8,8.0],[0,1.9,0],42],{amb:.8,key:[-.9,.3,0xcfdcff,.75,.3],rimI:3})],
+[[6,0],W((u,t)=>{dadW(0,0,u>.9?'one|side|flat':'wor|open|flat',u,t,{p:'stand'});ice(0,2.5,.44,14)},[[.35,2.5,5.0],[.25,2.55,4.4],[0,2.6,0],38])],
+[[6,'funny'],W((u,t)=>{dadW(0,0,'one|side|sly',u,t,{p:'stand',hz:.06});ice(0,2.5,.44,14)},[[-.2,2.55,4.3],[-.15,2.55,4.0],[0,2.65,0],38])],
+[[6,'So',-.05],W((u,t)=>{dadW(-.4,0,'neu|sideR|flat',u,t,{p:'stand',hy:.9*S(u,.1,.8),yaw:.25*S(u,.3,.9)});ice(-.4,2.5,.44,10)},[[.5,2.5,5.2],[.5,2.55,4.7],[-.25,2.6,0],38])],
+[[7,0],W((u,t)=>old(0,0,'neu|half|flat',u,t),[[-.9,1.5,7.2],[-.6,1.6,6.2],[0,1.95,0],42],{amb:1.6,rimI:2.4})],
+[[7,'snow'],W((u,t)=>old(0,0,'neu|down|flat',u,t),[[1.5,3.0,3.7],[1.2,2.9,3.3],[.25,2.35,0],36],{amb:1.6,rimI:2.4})],
+[[7,'it'],W((u,t)=>old(0,0,'neu|half|flat',u,t),[[.1,2.55,4.6],[.05,2.55,4.1],[0,2.6,0],38],{amb:1.6,rimI:2.4})],
+[[7,14,-.25],W((u,t)=>{old(1.0,-.3,'neu|open|flat',u,t,{yaw:-.5});dadW(-1.0,.3,'neu|open|flat',u,t,{p:'stand',yaw:.7})},[[.1,2.2,9.2],[.05,2.2,8.7],[0,2.0,0],42])],
+[[8,0],W((u,t)=>old(0,0,'wor|open|flat',u,t),[[-.2,2.5,4.6],[-.1,2.55,3.7],[0,2.6,0],38],{amb:1.6,rimI:2.4})],
+[[9,0],W((u,t)=>{dadW(0,0,'wor|open|flat',u,t,{p:'stand'});ice(0,2.5,.44,8)},[[.3,2.5,4.7],[.2,2.55,4.2],[0,2.6,0],38])],
+[[9,'yellow',-.35],ST(pcam([-23.4,2.0,8],[-23.9,2.0,6.4],[-27.4,3.4,-8],52),{key:[-.7,1.0,0xffd070,1.35,.95],sf:{c:[-26,0,0]}})],
+[[9,'He',1.9],ST((u,t,d)=>{old(-27.3,-3.0+u*1.1,'neu|open|flat',u,t,{p:'walk',y:1.0});lamps(1,1);return pcam([-25.6,3.1,8.4],[-25.5,3.1,8.9],[-27.2,2.6,-5],46)(u,t,d)},{ys:1,sf:{c:[-26,0,2],n:330,d:16},key:[-.7,1.0,0xffd9a0,1.1,.95]})],
+[[9,'last'],LN((u,t,d)=>{const z=-9-u*2.0;old(0,z,'neu|open|flat',u,t,{p:'walk',yaw:PI});pr(0,z+.5,14,-1);return pcam([.5,2.4,5],[.4,2.4,3.4],[0,1.9,-12],44)(u,t,d)},{amb:1.3})],
+[[9,'after'],ST((u,t,d)=>{const on=t<wt(9,'stopped');lamps(1,i=>i!=1||on);return pcam([-23.9,3.2,2.2],[-24.0,3.2,1.2],[-24.1,3.0,-7],44)(u,t,d)},{sf:{c:[-25,0,-1]},amb:1.3,key:[-.7,1.0,0xffd070,1.1,.95]})],
+[[10,0],W((u,t)=>{old(1.1,-.2,'wor|open|flat',u,t,{yaw:-.5});dadW(-1.0,.2,'wor|down|flat',u,t,{p:'stand',yaw:.35,hx:.15})},[[-.4,2.1,8.6],[-.3,2.1,8.0],[0,2.0,0],42])],
+[[10,'So'],W((u,t)=>{dadW(0,0,t<le(10)&&(t*9|0)%2?'neu|open|t2':'neu|open|smile',u,t,{p:'stand',hy:.3});ice(0,2.5,.44,8)},[[.4,2.5,4.9],[.3,2.55,4.5],[0,2.6,0],38])],
+[[11,0],W((u,t)=>{const z=-6-u*1.3;dadW(-.9,z,'neu|open|flat',u,t,{yaw:PI});old(1.1,z-.4,'neu|open|flat',u,t,{p:'walk',yaw:PI});pr(-.9,z+.5,18,-1);pr(1.1,z+.1,18,-1)},[[1.2,5.2,10],[1.0,5.0,8.6],[.1,1.2,-7],46],{amb:1.9,sf:{n:200,w:30}})],
+[[11,'knew'],W((u,t)=>{old(1.0,.9+u*.9,'neu|half|flat',u,t,{p:'walk'});dadW(-1.1,-1.6+u*.9,'wor|side|flat',u,t,{hy:.5*sin(u*2.2)})},(u)=>({p:[.1,1.5,8.8+u*.8],l:[0,1.9,u*.8],f:42}))],
+[[12,0],LN((u,t,d)=>{lamp(0,2.0,-42,1,{k:2.4});dadW(-.9,1.0-u*1.1,'neu|open|flat',u,t,{yaw:PI});old(1.1,.7-u*1.1,'neu|open|flat',u,t,{p:'walk',yaw:PI});return pcam([.1,2.9,9.6],[.1,2.9,8.0],[0,2.4,-20],46)(u,t,d)},{ot:0,amb:1.5})],
+[[12,'window',-.55],ST((u,t,d)=>pcam([1.6,2.4,11],[1.9,2.5,8.6],[2.6,2.9,-7],46)(u,t,d),{ot:0,amb:1.3})],
+[[12,'My',.02],SI((u,t)=>{place('kid',[-.45,-1.75,'stand','wor|open|flat',{y:.55,bf:2.2,bo:-.05}],u,t);lamp(-1.25,2.75,-1.05,1,{k:.72})},[[-.3,2.6,4.8],[-.35,2.65,4.3],[-.75,2.6,-1],42],{on:1,nol:1,fl:[-1.0,3.8,.1,0xffb060,17]})],
+[[13,0],LN((u,t,d)=>{const z=-12+u*4.5;dadW(0,z,'up|open|o',u,t,{p:'run'});pr(0,z-.4,9);return pcam([.9,1.0,3.5],[.8,1.0,3.9],[0,2.0,-8],46)(u,t,d)},{ot:0,amb:1.9})],
+[[13,'arms',-.25],{...H,key:[-.7,.9,0xffd8a0,1.15,.85],fn:(u,t,d)=>{place('dad',[0,-.3,'hug','neu|shut|smile',{hx:.1,ao:-.1,bo:-.1}],u,t);place('kid',[-.75,.6,'hug','neu|shut|smile',{yaw:2.3,nohat:0}],u,t);place('maya',[.8,.6,'hug','neu|shut|smile',{yaw:-2.3}],u,t);place('mom',[1.25,-.9,'stand','wor|tear|smile',{yaw:-.7}],u,t);return pcam([.2,2.3,8.2],[.1,2.3,7.5],[.1,2.0,0],42)(u,t,d)}}],
+[[13,'before'],{...H,fn:(u,t)=>{place('dad',[0,.9,'stand',u>.35?'up|open|flat':'neu|shut|smile'],u,t);ice(0,2.6,1.38,8)},cam:['cu','dad',{d:4.7,ly:2.45,a:.1,push:.12}]}],
+[[14,0],ST((u,t,d)=>{place('dad',[-.4,-4.1,'stand','wor|open|flat',{y:.3,hy:-.7*S(u,.1,.6)}],u,t);return pcam([.5,2.3,1.6],[.4,2.3,1.2],[-.4,2.75,-4.1],42)(u,t,d)},{sn:0,key:[-.7,.8,0xffe0b4,1.1,.8]})],
+[[14,'He'],ST((u,t,d)=>{old(-26.6,-.6,'neu|open|flat',u,t,{y:1.0,yaw:.25});return pcam([-22.6,2.9,9.6],[-23.3,2.9,8.2],[-26.6,3.1,-5],46)(u,t,d)},{sf:{c:[-26,0,2]},key:[-.7,1.0,0xffd98a,1.1,.95]})],
+[[14,'It',-.1],ST((u,t,d)=>{return pcam([-24.0,3.1,2.0],[-24.0,3.1,.6],[-24.0,2.9,-7],44)(u,t,d)},{sf:{c:[-25,0,-1]},amb:1.3,key:[-.7,1.0,0xffd070,1.1,.95]})],
+[[15,0],ST((u,t,d)=>{old(-26.6,-.6,'wor|half|flat',u,t,{y:1.0,hx:.2*S(u,.25,.6)-.2*S(u,.75,1.1)});return pcam([-26.3,3.5,4.2],[-26.4,3.5,3.7],[-26.6,3.55,-.6],40)(u,t,d)},{sf:{c:[-26,0,-4],d:8},key:[-.7,.8,0xffe4b8,1.05,.7]})],
+[[15,'walked',-.2],LN((u,t,d)=>{const z=-5-u*1.5;old(0,z,'neu|open|flat',u,t,{p:'walk',yaw:PI});pr(0,z+.5,12,-1);return pcam([-.5,2.2,4.2],[-.4,2.3,4.6],[0,1.9,-9],44)(u,t,d)},{ot:0,amb:1.4})],
+[[15,'look'],W((u,t)=>{const z=-9-u*1.2;old(0,z,'neu|open|flat',u,t,{p:'walk',yaw:PI});pr(0,z+.5,20,-1)},[[.8,3.4,8],[.9,3.8,9],[0,2.2,-10],46],{amb:1.3,sf:{n:260}})],
+[[16,0],W((u,t)=>{const z=-1+u*.9;old(1.1,z,'neu|half|flat',u,t,{p:'walk'});place('f1',[-1.0,z,'walk','neu|down|flat',{hx:.1}],u,t);pr(-1,z-.3,10);pr(1.1,z-.3,10)},(u)=>({p:[-.2,2.0,9+u*.7],l:[0,1.9,-.4+u*.8],f:42}))],
+[[16,'He',1.3],LN((u,t,d)=>{const z=1-u*.9;old(.8,z,'neu|open|flat',u,t,{p:'walk',yaw:PI});place('leo',[-.8,z,'walk','neu|open|flat',{yaw:PI}],u,t);pr(.8,z+.4,6,-1);return pcam([.6,2.2,8.4],[.5,2.2,7.8],[0,1.9,-5],44)(u,t,d)})],
+[[16,'nobody',-.25],W((u,t)=>old(0,0,'wor|half|flat',u,t,{hx:.06}),[[.9,2.1,6.4],[.5,2.3,4.9],[0,2.45,0],40],{amb:1.4,rimI:2.4})],
+[[17,0],SI((u,t)=>{const k=S(t,wt(17,'lamp')-.3,wt(17,'lamp')+.5);place('kid',[-.75,-1.85,'stand','neu|down|flat',{y:.55,hy:.3}],u,t);place('dad',[.55,-3.0,'stand','neu|down|flat',{y:-.35}],u,t)},[[.4,2.7,5.2],[.3,2.7,4.7],[0,2.6,-1],42],{on:(u,t)=>t>wt(17,'lamp')-.05})],
+[[17,'window'],ST(pcam([-22.6,3.0,9.2],[-23.2,3.0,7.6],[-26.0,3.5,-7],48),{ot:i=>i==1,sf:{c:[-25,0,0]},key:[-.7,1.0,0xffd98a,1.0,.95],amb:1.5})],
+[[17,'And'],{...H,amb:1.3,fl:[0,3.6,.2,0xffb060,16],key:[-.7,.9,0xffe2b8,.6,.8],fn:(u,t,d)=>{lamp(0,1.84,-1.4,1,{k:.95});place('dad',[1.5,-3.0,'sit','neu|open|flat',{y:.72,yaw:-.25}],u,t);place('kid',[-1.5,-2.9,'sit','neu|open|flat',{y:1.05,yaw:.25}],u,t);place('mom',[0,-3.6,'sit','neu|open|flat',{y:.75}],u,t);return pcam([.3,2.7,7.0],[.2,2.7,6.4],[0,2.2,-2],42)(u,t,d)}}],
+...[0,2,3].map((w,i)=>[[18,w,i?0:-.03],i==1?SI((u,t)=>place('kid',[-.45,-1.75,'stand','neu|half|flat',{y:.55,hz:.1,hx:.12}],u,t),[[-.4,2.6,4.6],[-.3,2.6,4.2],[0,2.5,-1],40],{on:1}):i?{...H,amb:1.2,fl:[0,3.6,.2,0xffb060,16],key:[-.7,.9,0xffe2b8,.5,.8],fn:(u,t,d)=>{lamp(0,1.84,-1.4,1,{k:.95});place('dad',[1.5,-3.0,'sit','neu|open|flat',{y:.72,yaw:-.25}],u,t);place('kid',[-1.5,-2.9,'sit','neu|shut|flat',{y:1.05,yaw:.25,hx:.25,hz:.1}],u,t);place('mom',[0,-3.6,'sit','neu|shut|flat',{y:.75,hx:.2}],u,t);return pcam([-.2,2.7,6.6],[-.1,2.7,6.2],[0,2.2,-2],42)(u,t,d)}}:ST(pcam([-23.6,3.0,5.4],[-23.8,3.0,4.6],[-24.6,3.0,-7],46),{ot:i=>i==1,sf:{c:[-25,0,0]},amb:1.4,key:[-.7,1.0,0xffd070,1.1,.95]})]),
+[[19,0],ST(pcam([-21.6,3.6,13],[-22.4,3.6,11],[-26.6,4.6,-7],52),{e:'sunset',ys:1,ot:i=>i==1,sn:0,key:[-.7,.9,0xffd9ae,1.2,.95]})],
+[[19,'snow'],ST(pcam([-24.0,4.4,5],[-24.3,4.7,3.8],[-26.9,7.4,-8],50),{e:'sunset',ys:1,ot:i=>i==1,sn:0,key:[-.7,.9,0xffd9ae,1.2,.95]})],
+[[19,'And'],ST((u,t,d)=>{for(let i=0;i<9;i++)print1(-27.2+(i%2?.25:-.25)-.02*i,3.6-i*1.0,PI,1.2,1.05,'#6b6470');return pcam([-25.9,3.6,7.6],[-26.2,3.4,6.0],[-27.3,1.7,-4],46)(u,t,d)},{e:'sunset',ys:1,ot:i=>i==1,sn:0,key:[-.7,.9,0xffd9ae,1.1,.95],amb:1.6})],
+[[20,0],ST((u,t,d)=>{for(let i=0;i<9;i++)print1(-27.2+(i%2?.25:-.25)-.02*i,3.6-i*1.0,PI,1.2,1.05,'#6b6470');return pcam([-26.7,5.4,4.6],[-26.9,4.9,3.4],[-27.25,1.0,-.2],42)(u,t,d)},{e:'sunset',ys:1,ot:i=>i==1,sn:0,key:[-.7,.9,0xffd9ae,1.1,.95],amb:1.6})],
+[[20,'They'],ST((u,t,d)=>{for(let i=0;i<9;i++)print1(-27.2+(i%2?.25:-.25)-.02*i,3.6-i*1.0,PI,1.2,1.05,'#6b6470');return pcam([-25.0,3.4,8.0],[-25.4,3.2,4.6],[-26.1,2.5,-5],48)(u,t,d)},{e:'sunset',ys:1,ot:i=>i==1,sn:0,key:[-.7,.9,0xffd9ae,1.1,.95],amb:1.5})]
+]};

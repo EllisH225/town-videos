@@ -1,0 +1,112 @@
+// Every lie you tell comes to your house
+export const meta={look:'cine',title:"Every lie you tell comes to your house",who:{"K": "leo", "M": "lmom"},narr:'leo',tones:'dry calm low dry calm dry warm dry low calm hush big calm warm dry tense scared low warm big - low dry warm - hush',nar:[1.1,1.02],tail:1,
+cover:{t:['HE SAID','HE WAS ME'],tag:'THE POLITE ONE',at:[11,'me',.15],shot:{br:1.15},lay:'split',hue:'#8fc4ff',tc:'#2a5a9a'},
+music:[[0,'none'],[1,'dark'],[3,'soft'],[6,'soft'],[8,'heart'],[9,'none'],[10,'dark'],[13,'dark'],[16,'tense'],[18,'dark'],[19,'none'],[21,'heart'],[24,'none']]};
+export const L=[["N", "I told my teacher that my dog ate my homework. {.2} I don't have a dog.", 0.35],
+["N", "In this town, if you tell a lie, it comes to your house.", 0.35],
+["N", "At six o'clock, something scratched at the front door. {.15} He was very big. {.15} He had paper in his teeth.", 0.35],
+["N", "So now I have a dog.", 0.4],
+["N", "You'd think I would stop. {.2} I did not stop.", 0.35],
+["N", "I said my uncle was an astronaut. {.15} There was a man in our kitchen with a helmet on. He asked where we keep the spoons.", 0.35],
+["N", "I said I already cleaned my room. {.15} My room was clean. {.15} That one was actually great.", 0.3],
+["N", "Mom wasn't even mad. She just put out more plates.", 0.35],
+["N", "Then, on Friday, we gave away Grandpa's chair. {.2} And Mom asked if I was okay.", 0.3],
+["N", "And I said, I'm fine.", 0.5],
+["N", "At six o'clock, somebody knocked. {.15} Three times. {.15} Very politely.", 0.5],
+["N", "It was me.", 0.6],
+["N", "His hair was combed. His shirt was tucked in. {.15} He said good evening.", 0.35],
+["N", "He did the dishes. He asked Mom about her day. {.15} He never talked about Grandpa. {.15} Not once.", 0.35],
+["N", "And everybody liked him so much.", 0.45],
+["N", "On Saturday, there was one plate missing. {.2} It was mine.", 0.45],
+["N", "On Sunday, my key didn't work. {.15} I looked in the window. {.15} He was sitting in my chair.", 0.45],
+["N", "He looked at me, and he shook his head. {.15} He was very sorry about it.", 0.45],
+["N", "And that's when I got it. {.15} You can't chase a lie out of your house. {.2} You have to say the true thing, out loud.", 0.35],
+["N", "So I banged on the glass. {.15} And I said it.", 0.4],
+["K", "I'm not fine! I miss him! I miss him every day!", 0.6],
+["N", "The door opened. {.2} And the chair was empty.", 0.55],
+["N", "The dog stayed. {.15} We asked him to. {.15} So he isn't a lie anymore.", 0.35],
+["N", "Mom held on to me for a long time. {.15} Then she wiped her eyes. And she said,", 0.3],
+["M", "Don't you worry about me. I'm fine.", 0.6],
+["N", "And somebody knocked on the door.", 1.2]];
+export const sfx=[[0,0,'scratch',.3],[0,7,'scratch',.3],[1,8,'steps',.25],[2,0,'tick',.6],[2,4,'scratch',.75],[2,9,'creak',.5],[2,11,'thud',.4],[2,15,'scratch',.3],[3,3,'bark',.35],[5,7,'thud',.3],[5,19,'click',.3],[6,9,'sparkle',.16],[7,6,'click',.45],[7,8,'click',.45],[7,9,'click',.45],[8,4,'scratch',.2],[9,3,'heart',.4],[10,0,'tick',.6],[10,4,'thud',.5],[10,5,'thud',.55],[10,6,'thud',.6],[11,2,'boom',.45],[13,3,'water',.3],[13,15,'heart',.35],[15,3,'click',.4],[16,1,'lock',.55],[16,5,'click',.5],[16,15,'boom',.4],[18,2,'heart',.4],[19,1,'thud',.6],[19,2,'thud',.65],[19,4,'thud',.6],[21,1,'lock',.5],[21,2,'creak',.45],[22,2,'bark',.3],[25,2,'thud',.6],[25,2,'thud',.6,.35],[25,2,'thud',.6,.7]];
+export const SH=X=>{const{sin,cos,PI,abs,rnd,put,PR,pt,place,S,mix,wt,le,cl,pcam,clock,photo,door,lamp,dish,dog,noteT,C}=X,floor=Math.floor;
+const WK=[-.6,.8,0xffe2b8,1.45,.9],CK=[-.55,.7,0xc4d4fa,1.75,.9];
+const H=(f,c,o={})=>({s:'home',e:'inN',amb:o.amb??(o.cold?2.7:2.2),rimI:o.rimI,key:o.key||(o.cold?CK:WK),fl:o.fl,sh:o.sh,post:o.post,sat:o.sat,br:o.br,fn:(u,t,d)=>{f(u,t,d);return(typeof c=='function'?c(u,t,d):pcam(...c)(u,t,d))}});
+const V=(f,c,o={})=>({s:'void',e:'inN',amb:o.amb??1.2,rimI:o.rimI??1.6,sh:o.sh,key:o.key||[-.6,.9,0xffe2b8,1,.7],fl:o.fl,fn:(u,t,d)=>{f(u,t,d);return pcam(...c)(u,t,d)}});
+const K=(f,c,o={})=>({s:'class',e:'in',amb:1.7,sign:{class:' '},fn:(u,t,d)=>{f(u,t,d);return pcam(...c)(u,t,d)},...o});
+const Y=(f,c,o={})=>({s:'yard',e:'night',amb:o.amb??2.5,rimI:o.rimI,sh:o.sh,key:o.key||[-.55,.7,0xc4d4fa,1.6,.9],fl:o.fl,fn:(u,t,d)=>{f(u,t,d);return pcam(...c)(u,t,d)}});
+const tk=(t,i,b='flat',a='t2')=>t<le(i)&&(t*9|0)%2?a:b;
+const mth=(x,y,z,o={})=>{const g=put('note',x,y,z,{k:.42,...o});noteT(g,'MATH\n2+2=5','#e8e0cc','#3a3a4a');return g};
+const dg=(x,z,t,o={})=>{const k=o.k||1.35,w=o.yaw||0;dog(x,z,{t,...o});if(o.p)mth(x+sin(w)*1.45*k+(o.px||0),(o.y||0)+1.27*k,z+cos(w)*1.45*k,{ry:w+.1,rz:.12+.1*sin(t*9)*(o.chew||0)})};
+// the front door, seen from inside: a dark room, one door, light underneath
+const D=(f,c,o={})=>V((u,t,d)=>{pt(0,-.06,-1,1,'#1b130d',0,14,.1,9);door(0,0,-.4,typeof o.open=='function'?o.open(u,t):o.open||0,{c:0x8a4a3a,v:o.v||0x1a2a4a});if(!o.open)pt(0,.04,-.22,1,'#8fb0ff',0,1.9,.05,.05);f&&f(u,t,d)},c,{amb:2.8,...o});
+const SI=(f,c,o={})=>({s:'sill',e:'night',amb:o.amb??2.3,rimI:o.rimI??.6,sh:o.sh,key:o.key||[-.5,.4,0xc4d4fa,1.25,.8],fn:(u,t,d)=>{f(u,t,d);return pcam(...c)(u,t,d)},fl:o.fl||[.4,3.6,-1.6,0xffb868,26]});
+const P=[[-1.75,.45],[-.6,.6],[.6,.6],[1.75,.45],[0,-.65]];
+const fam=(u,t,o={})=>{place('lmom',[1.55,-3.1,'sit','neu|open|smile',{y:.72,yaw:-.3,...o.m}],u,t);place(o.who||'leo',[0,-3.3,'sit',o.f||'neu|open|flat',{y:1.05,...o.l}],u,t)};
+return[
+[[0,0],V((u,t)=>{dg(0,-1.2,t,{p:1,chew:1,hz:.1*sin(t*9),hx:.06*sin(t*12)})},[[.9,2.1,4.9],[.6,2.1,4.3],[0,1.45,.4],42],{amb:2})],
+[[0,'teacher',-.05],K((u,t)=>{place('leo',[-1.0,-2.2,'stand',tk(t,0,'flat'),{yaw:.9}].map((q,i)=>i==3?'neu|open|'+q:q),u,t);place('teach',[1.1,-2.4,'stand','neu|half|flat',{yaw:-.8,hx:.15}],u,t)},[[.3,2.1,7.6],[.2,2.1,7.0],[0,1.9,-2.2],42])],
+[[0,'ate'],K((u,t)=>place('teach',[0,-2.4,'stand','one|half|flat',{}],u,t),[[.3,2.6,2.7],[.2,2.6,2.2],[0,2.6,-2.4],38])],
+[[0,10],K((u,t)=>place('leo',[0,-2.2,'stand',u>1?'neu|side|flat':'neu|open|'+tk(t,0),{}],u,t),[[-.2,2.0,1.9],[-.1,2.0,1.5],[0,1.98,-2.2],38])],
+[[1,0],Y((u,t)=>{dg(.6,3.6-u*1.5,t,{yaw:PI,w:t*9})},[[2.2,1.3,11.5],[1.9,1.3,10.8],[0,2.9,-4],48])],
+[[1,'tell',-.1],H((u,t)=>place('leo',[0,1,'stand','neu|side|flat',{hy:-.3*S(u,.2,.6)}],u,t),[[.3,2.0,5.2],[.2,2.0,4.7],[0,1.95,1],38],{cold:1})],
+[[1,'comes'],D(null,[[.9,1.6,7.4],[.6,1.6,6.2],[0,1.9,-.4],42],{open:0})],
+[[2,0],H((u,t)=>clock(-.3,4.6,-5.4,6,0,t),[[.3,4.0,-1.8],[.1,4.2,-2.6],[-.3,4.5,-5.4],42])],
+[[2,'scratched',-.1],D((u,t)=>{},[[1.5,1.2,4.4],[1.2,1.1,3.9],[.2,1.1,-.4],42],{sh:.05})],
+[[2,'He'],D((u,t)=>{dg(0,-1.3+.5*S(u,0,.8),t,{k:1.75});place('leo',[-1.5,2.6,'stand','neu|open|flat',{yaw:PI-.5}],u,t)},[[.5,2.0,10.2],[.4,2.0,9.4],[-.1,1.9,0],44],{open:1.9,v:0x22365c})],
+[[2,'paper',-.25],V((u,t)=>{dg(0,-1.2,t,{p:1,k:1.6,hz:.08*sin(t*3)})},[[-.7,2.5,5.2],[-.5,2.5,4.7],[0,1.75,.4],42],{amb:1.7})],
+[[3,0],H((u,t)=>{dg(.95,.4,t,{k:1.35,yaw:-.1});place('leo',[-1.0,.9,'stand','neu|open|flat'],u,t)},[[.1,1.8,9.0],[.05,1.8,8.6],[.05,1.7,.5],42])],
+[[4,0],H((u,t)=>place('leo',[0,1,'stand','neu|open|flat'],u,t),[[.2,2.0,5.2],[.15,2.0,4.9],[0,1.95,1],38])],
+[[4,'I5',0],0].map((q,i)=>i?H((u,t)=>place('leo',[0,1,'stand','one|side|sly'],u,t),[[-.15,2.0,4.6],[-.1,2.0,4.3],[0,1.98,1],38]):[4,5]),
+[[5,0],K((u,t)=>{place('leo',[-.9,-2.2,'stand','neu|open|'+((t*9|0)%2?'t2':'smile'),{yaw:.6,bf:.9,bo:.3}],u,t);place('maya',[1.0,-2.3,'stand','up|open|o',{yaw:-.7}],u,t)},[[0,2.0,5.0],[0,2.0,4.5],[0,1.75,-2.2],42])],
+[[5,'There'],H((u,t)=>{place('astro',[.75,-.1,'stand','neu|open|flat',{yaw:-.15}],u,t);place('leo',[-1.35,1.3,'stand','neu|wide|flat',{yaw:1.9}],u,t)},[[-.1,2.1,9.4],[0,2.1,8.7],[-.1,2.0,0],42])],
+[[5,'He'],H((u,t)=>place('astro',[0,0,'stand','wor|open|'+tk(t,5),{hz:.05*sin(t*2)}],u,t),[[.3,2.7,5.2],[.2,2.7,4.7],[0,2.75,0],40])],
+[[5,'spoons',-.25],H((u,t)=>place('leo',[0,1,'stand','one|open|flat',{af:1.5*S(u,0,.3),ao:.35}],u,t),[[.1,1.9,6.2],[.1,1.9,5.9],[.1,1.8,1],38])],
+[[6,0],{s:'bed',e:'in',amb:1.6,fn:(u,t,d)=>{place('lmom',[1.5,.0,'stand','neu|half|flat',{yaw:-.9,af:.5,bf:.5}],u,t);place('leo',[-.5,.6,'stand','neu|open|'+tk(t,6),{yaw:.9}],u,t);return pcam([.5,2.2,7.4],[.5,2.2,7.0],[.4,1.95,0],42)(u,t,d)}}],
+[[6,'room8',0],0].map((q,i)=>i?{s:'bed',e:'in',amb:1.9,key:[-.6,.9,0xffe6c0,1.2,.95],fn:(u,t,d)=>{for(let i=0;i<14;i++){const k=(t*.5+rnd(i))%1;pt(-3+6*rnd(i+2),.6+4*rnd(i+5),-3+2*rnd(i+8),.09*sin(k*PI),'#fff2c0',t)}return pcam([.9,3.4,6.6],[.6,3.2,5.6],[0,1.7,-3],46)(u,t,d)}}:[6,7]),
+[[6,'That'],{s:'bed',e:'in',amb:1.7,fn:(u,t)=>place('leo',[.3,.6,'proud',u>1?'neu|open|sly':'up|open|smile'],u,t),cam:['cu','leo',{d:5.4,ly:2.3,a:.1}]}],
+[[7,0],H((u,t)=>place('lmom',[0,.9,'stand','neu|half|flat'],u,t),[[.2,2.6,5.6],[.15,2.6,5.2],[0,2.6,.9],38])],
+[[7,'She'],H((u,t)=>{fam(u,t,{});place('astro',[-1.6,-3.1,'sit','neu|open|smile',{y:.72,yaw:.3}],u,t);dg(-2.1,.6,t,{yaw:.6,k:1.0});const n=[wt(7,6),wt(7,7),wt(7,8)].filter(q=>t>q).length;dish(1.84,-1.6,P.slice(0,2+n))},[[.3,3.1,7.6],[.2,3.1,7.0],[-.05,2.0,-2],46])],
+[[8,0],H((u,t)=>{const x=-1.2+u*.9;put('achair',x,.35,0,{ry:.15,k:.95});place('lmom',[x+1.7,-.2,'carry','neu|down|flat',{yaw:-PI/2+.5,lean:-.1}],u,t)},[[-.3,2.3,9.4],[-.1,2.3,8.9],[.1,1.7,0],42],{cold:1})],
+[[8,"Grandpa's",-.3],H((u,t)=>{put('achair',0,0,-.6,{});place('lgp',[0,-.35,'sit','neu|happy|smile',{y:.95}],u,t);place('leo',[1.55,.1,'stand','neu|happy|grin',{yaw:-.3,k:.8}],u,t)},[[.2,2.4,7.6],[.15,2.4,7.0],[.2,2.1,-.4],42],{post:O=>photo(O,'Grandpa'),sat:.6,br:1.15})],
+[[8,'And'],H((u,t)=>{place('lmom',[.85,.1,'stand','wor|open|'+tk(t,8),{yaw:-.5,hx:.12}],u,t);place('leo',[-.9,.8,'stand','neu|down|flat',{yaw:.3,hx:.12}],u,t)},[[.1,2.1,8.4],[.05,2.1,7.8],[0,1.9,.4],42],{cold:1})],
+[[9,0],H((u,t)=>place('leo',[0,1,'stand','neu|open|'+(t>wt(9,3)?tk(t,9):'flat')],u,t),[[.1,2.0,4.9],[.05,2.0,4.3],[0,1.98,1],38],{cold:1})],
+[[10,0],H((u,t)=>clock(-.3,4.6,-5.4,6,0,t),[[-.9,4.0,-1.8],[-.7,4.2,-2.6],[-.3,4.5,-5.4],42],{cold:1})],
+[[10,'somebody'],D(null,[[-.5,1.9,6.6],[-.35,1.9,5.6],[0,2.0,-.4],42],{open:0,key:CK})],
+[[10,'Very'],D((u,t)=>place('leo',[-.2,3.0-u*.9,'walk','neu|open|flat',{yaw:PI}],u,t),[[1.1,2.2,8.8],[.9,2.2,8.2],[0,1.9,0],42],{open:0,key:CK})],
+[[11,0],D((u,t)=>{place('leop',[0,-.55,'stand','neu|open|flat',{af:.75,bf:.75,ao:-.5,bo:-.5}],u,t)},[[.35,1.7,6.6],[.2,1.75,5.4],[0,1.75,-.5],42],{open:2.0,v:0x1a2c50,key:CK,amb:2.8})],
+[[12,0],D((u,t)=>place('leop',[0,-.5,'stand','neu|half|flat'],u,t),[[.6,2.5,3.6],[.4,2.4,3.2],[0,2.1,-.5],36],{open:2.0,v:0x1a2c50,key:CK})],
+[[12,'His4',0],0].map((q,i)=>i?D((u,t)=>place('leop',[0,-.5,'stand','neu|half|flat',{af:.75,bf:.75,ao:-.5,bo:-.5}],u,t),[[-.5,1.3,3.6],[-.3,1.4,3.2],[0,1.15,-.5],38],{open:2.0,v:0x1a2c50,key:CK}):[12,4]),
+[[12,'He'],D((u,t)=>place('leop',[0,-.5,'stand','neu|open|'+(t>wt(12,'good')?tk(t,12):'flat'),{hx:.15*S(u,.1,.5)}],u,t),[[.1,2.1,3.7],[.05,2.1,3.2],[0,2.0,-.5],36],{open:2.0,v:0x1a2c50,key:CK})],
+[[13,0],H((u,t)=>{dish(1.84,-1.6,[[0,.5],[.05,.52],[-.05,.5]]);place('leop',[0,-3.1,'stand','neu|down|flat',{y:.35,af:1.1+.15*sin(t*7),bf:1.1-.15*sin(t*7),ao:-.3,bo:-.3}],u,t)},[[.9,2.9,4.6],[.7,2.8,4.2],[0,2.1,-2.6],42],{cold:1})],
+[[13,'He4',0],0].map((q,i)=>i?H((u,t)=>{place('leop',[-.9,.6,'stand','neu|open|'+tk(t,13,'smile'),{yaw:.8,af:.75,bf:.75,ao:-.5,bo:-.5}],u,t);place('lmom',[.9,.2,'stand','neu|happy|smile',{yaw:-.6}],u,t);place('leo',[-1.9,-4.2,'stand','wor|open|flat',{yaw:.4}],u,t)},[[.1,2.2,8.2],[.05,2.2,7.7],[-.1,1.95,0],42],{cold:1}):[13,4]),
+[[13,'never',-.15],H((u,t)=>place('leop',[0,1,'stand','neu|open|flat'],u,t),[[-.2,2.0,4.7],[-.1,2.0,4.2],[0,1.98,1],38],{cold:1})],
+[[13,'Not'],H((u,t)=>place('leo',[.9,.3,'stand','wor|down|flat',{yaw:-.4,hx:.2}],u,t),[[-1.4,4.0,7.2],[-1.2,3.9,6.8],[0,1.0,.2],42],{cold:1})],
+[[14,0],H((u,t)=>{fam(u,t,{who:'leop',f:'neu|open|smile'});place('astro',[-1.6,-3.1,'sit','neu|happy|smile',{y:.72,yaw:.3}],u,t);place('leo',[1.5,1.9,'stand','wor|side|flat',{yaw:PI+.5}],u,t);dish(1.84,-1.6,P.slice(0,4))},[[-.5,2.9,8.2],[-.4,2.9,7.7],[0,2.1,-2],46],{cold:1})],
+[[15,0],H((u,t)=>{dish(1.84,-1.6,[[-.95,-.55],[.95,-.55],[-.95,.6]])},[[.2,6.8,.6],[.1,6.4,.2],[0,1.8,-1.1],44],{cold:1,amb:2.3})],
+[[15,'It'],H((u,t)=>place('leo',[0,1,'stand','wor|down|flat'],u,t),[[.15,2.0,4.9],[.1,2.0,4.4],[0,1.98,1],38],{cold:1})],
+[[16,0],Y((u,t)=>{door(-.4,.1,-6.55,0,{c:0x8a4a3a,k:.92});place('leo',[-.2,-4.9,'stand','wor|down|flat',{yaw:PI+.3,y:.1,bf:1.3+.08*sin(t*22),bo:-.1}],u,t)},[[1.9,2.1,-.4],[1.7,2.1,-.9],[-.3,1.8,-5.8],44],{fl:[1.4,3.4,-4.6,0xffc070,9]})],
+[[16,'looked',-.15],SI((u,t)=>{place('leo',[.5,1.5,'stand','wor|open|flat',{yaw:PI,y:.1}],u,t);place('leop',[-.6,-3.0,'sit','neu|open|flat',{y:1.5}],u,t)},[[1.4,2.5,7.0],[1.1,2.5,6.2],[0,2.5,-1],44])],
+[[16,11],SI((u,t)=>{put('chair',0,.55,-2.5,{k:.95});place('leop',[0,-2.35,'sit','neu|open|flat',{y:1.25}],u,t)},[[.3,2.7,4.0],[.15,2.7,2.9],[0,2.55,-2.4],42])],
+[[17,0],SI((u,t)=>place('leop',[0,-1.5,'stand','neu|open|flat',{y:.6}],u,t),[[-.2,2.7,3.6],[-.1,2.7,3.1],[0,2.6,-1.5],38])],
+[[17,'shook'],SI((u,t)=>place('leop',[0,-1.5,'stand','wor|half|flat',{y:.6,hy:.32*sin(u*5)*(u<1.5?1:0)}],u,t),[[.1,2.7,2.9],[.05,2.7,2.4],[0,2.65,-1.5],38])],
+[[18,0],Y((u,t)=>place('leo',[0,0,'stand','wor|side|flat'],u,t),[[.3,2.0,4.5],[.2,2.0,4.0],[0,1.98,0],38])],
+[[18,'You'],SI((u,t)=>{place('leo',[.9,1.6,'stand','wor|open|flat',{yaw:PI+.1,y:.1}],u,t);place('leop',[-.5,-1.6,'stand','wor|open|flat',{y:.6}],u,t)},[[1.6,2.4,6.6],[1.3,2.4,6.0],[.1,2.3,-.6],42])],
+[[18,15],Y((u,t)=>place('leo',[0,0,'stand',u>1?'ang|open|flat':'wor|down|flat'],u,t),[[-.2,2.0,4.3],[-.1,2.0,3.6],[0,1.98,0],38])],
+[[19,0],SI((u,t)=>{const b=abs(sin(u*9));place('leo',[.2,1.25,'stand','ang|open|flat',{yaw:PI,y:.1,af:2.1+.35*b,bf:2.1+.35*b}],u,t);place('leop',[-.3,-2.2,'stand','wor|open|flat',{y:.6}],u,t)},[[1.3,2.3,5.6],[1.1,2.3,5.1],[0,2.3,-.4],42],{sh:.04})],
+[[19,'And'],Y((u,t)=>place('leo',[0,0,'stand','wor|shut|flat'],u,t),[[.1,2.0,4.0],[.05,2.0,3.7],[0,2.0,0],38])],
+[[20,0],Y((u,t)=>place('leo',[0,0,'stand','wor|tear|flat',{hx:-.05,dy:.01*sin(t*35)}],u,t),[[.15,2.0,4.1],[.1,2.0,3.6],[0,2.0,0],38],{key:[-.5,.5,0xffd8a0,1.5,.8]})],
+[[20,'miss',-.15],SI((u,t)=>place('leop',[0,-1.5,'stand','wor|tear|flat',{y:.6}],u,t),[[.1,2.7,3.3],[.05,2.7,2.9],[0,2.65,-1.5],38])],
+[[20,6],Y((u,t)=>place('leo',[0,0,'stand','wor|tear|flat',{hx:-.08,dy:.012*sin(t*38)}],u,t),[[-.1,2.0,3.7],[-.05,2.0,3.2],[0,2.02,0],38],{key:[-.5,.5,0xffd8a0,1.5,.8]})],
+[[21,0],Y((u,t)=>{door(-.4,.1,-6.55,1.7*S(u,.1,.9),{c:0x8a4a3a,v:0xffd9a0,k:.92});place('leo',[-.2,-4.3,'stand','wor|open|flat',{yaw:PI,y:.1}],u,t)},[[1.1,1.9,.2],[.9,1.9,-.5],[-.3,1.9,-5.8],44],{fl:u=>[-.4,2.0,-5.6,0xffc878,16*S(u,.1,.9)]})],
+[[21,'And'],H((u,t)=>put('chair',0,0,.2,{ry:.35}),[[.8,2.6,7.4],[.5,2.4,6.2],[0,1.3,.2],42])],
+[[22,0],H((u,t)=>dg(0,.2,t,{k:1.35,hz:.12*sin(t*2)}),[[.5,2.0,6.6],[.35,2.0,6.0],[0,1.6,.6],42])],
+[[22,'We'],H((u,t)=>{dg(.85,-.2,t,{k:1.3,yaw:-.7});place('leo',[-.85,.7,'hug','neu|shut|smile',{yaw:1.1}],u,t)},[[.1,1.9,7.8],[.05,1.9,7.3],[0,1.6,.2],42])],
+[[22,'So'],H((u,t)=>dg(0,.2,t,{k:1.5}),[[-.3,2.3,5.4],[-.2,2.3,4.9],[0,2.0,1],40])],
+[[23,0],H((u,t)=>{const k=S(u,0,.6);place('lmom',[.5,.1,'hug','wor|shut|smile',{yaw:-.6,hx:.2}],u,t);place('leo',[-.55+.15*k,.7,'hug','wor|shut|smile',{yaw:.9}],u,t)},[[.1,2.2,7.6],[0,2.2,6.9],[0,1.95,.3],42])],
+[[23,'Then'],H((u,t)=>place('lmom',[0,.9,'stand',u<.9?'wor|shut|flat':'wor|down|flat',{bf:2.35*(1-S(u,.8,1.3)),bo:-.42*(1-S(u,.8,1.3))}],u,t),[[.2,2.6,5.6],[.15,2.6,5.0],[0,2.6,.9],38])],
+[[24,0],H((u,t)=>place('lmom',[0,.9,'stand','wor|open|smile'],u,t),[[-.1,2.6,5.2],[-.05,2.6,4.7],[0,2.62,.9],38])],
+[[24,"I'm"],H((u,t)=>{place('lmom',[.75,0,'stand','neu|open|smile',{yaw:-.15}],u,t);place('leo',[-.85,.8,'stand',u>.45?'wor|sideR|flat':'neu|open|flat',{hy:.5*S(u,.4,.8),hx:-.1}],u,t)},[[.1,2.2,7.6],[.05,2.2,7.1],[0,2.0,.4],42],{cold:1})],
+[[25,0],H((u,t)=>{const k=S(u,.1,.4);place('lmom',[.85,-.1,'stand',k>.5?'neu|sideR|flat':'neu|open|smile',{hy:.7*k}],u,t);place('leo',[-.55,.9,'stand',k>.5?'wor|sideR|flat':'wor|open|flat',{hy:.8*k}],u,t);dg(-1.9,-.8,t,{k:1.05,yaw:.3,hy:.7*k})},[[0,2.1,8.6],[0,2.1,8.3],[-.1,1.9,.2],44],{cold:1})],
+[[25,'on',0],D(null,[[.5,1.9,7.2],[.15,1.9,4.9],[0,2.0,-.4],42],{open:0,key:CK})]
+]};

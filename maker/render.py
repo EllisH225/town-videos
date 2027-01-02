@@ -6,7 +6,7 @@ srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,director
 PAGE=os.environ.get('PAGE','index.html');mode=sys.argv[1];SD='sh_'+os.environ['ST']
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
-    g=b.new_page(viewport={'width':1080,'height':1920});g.on('console',lambda m:print(m.text) if m.type=='error' else 0);g.on('pageerror',lambda e:print('ERR',e))
+    g=b.new_page(viewport={'width':1080,'height':1920});g.on('console',lambda m:print(m.text) if m.type=='error' else 0);g.on('pageerror',lambda e:print('ERR',e,(e.stack or '')[:500]))
     g.goto(f'http://127.0.0.1:{srv.server_port}/index.html?s={os.environ["ST"]}');g.wait_for_function('window.ready',timeout=60000)
     def fr(t):return base64.b64decode(g.evaluate("t=>{frame(t);return document.getElementById('o').toDataURL('image/jpeg',.93).split(',')[1]}",t))
     if mode=='p':
